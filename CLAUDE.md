@@ -24,12 +24,26 @@ someone use isoscape (the reference site and the shop) are in AGENTS.md:
   repaints, so no seam shows at any zoom and no lap covers a standing item. Never lap away from
   the camera.
 - **Say how the work was done.** Chris is the artist and draws the maps. isoscape is the tool
-  he draws with, built with Claude; Claude works in it under his direction (see
+  he draws with, built with Claude; Claude is software he runs on it (see
   `pages/artist-statement.md` and his talk). So "I drew", "I traced" and "drawn by Chris
   Busse" in his voice are right. What is never right is claiming manual work: nothing is drawn,
   traced, modeled or set "by hand", and machine work is never "hand-drawn". Where it helps,
   say the work was done with Claude or in code. Anything Claude drafts for publication says so,
   and may point to the artist statement.
+- **Claude is a tool.** (Chris's standing rule, November 27, 2026.) In the work and in every
+  word written about it, never anthropomorphize Claude or any AI. It is software Chris uses, as
+  his talk "Humans, Art, Tools, and AI" and his artist statement say: he sets the rules, looks at
+  what comes back and decides what to keep. So Claude is never a collaborator, partner,
+  colleague, co-author, reader or "the two of them", and nothing is done "together" with it.
+  Chris (or the studio, the project, a round, a test, a check, the code) is the one that acts;
+  Claude is the instrument ("with Claude", "in a Claude session", "he uses Claude to ..."). Give
+  software only mechanical verbs (runs, draws, fills, counts, writes, flags, lists, returns),
+  never mental or social ones (decides, notices, understands, sees, reads, catches, misses,
+  judges, agrees, makes a mistake). A session, an inspection or a check is a thing that is run,
+  not someone: "the inspection lists 13 faults", never "the inspector found". Errors belong to
+  the output or the process ("the first pass did not show it", "accepting them without a look
+  was a mistake"), not to an agent. Write in the active voice with people and concrete things as
+  subjects; do not hide who acted behind passives.
 - **Keep the case-study record.** (Chris's standing rule, November 21, 2026.) Preserve the work
   as it goes so its development can be told later: every render, chart, map and draft that was
   shown to Chris or looked at, every round of it (write each round to a new file, never over
