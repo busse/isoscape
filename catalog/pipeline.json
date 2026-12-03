@@ -1,7 +1,7 @@
 {
  "about": "The production board: one entry per design or piece of work. The scheme is README \"Stages and the board\"; edit it with `tools/release/board.py set`; `board.py check` validates it.",
  "scheme": "README.md#stages-and-the-board",
- "updated": "2026-11-26",
+ "updated": "2026-12-03",
  "sources": "backfilled November 18, 2026 from catalog/plates.json, releases/ (latest record per design) and the storefront (https://chrisbusse.com/products.json: 39 products live). Orders are \"unknown\" until the store's orders.py has been run.",
  "items": {
   "broad-street-1943-01-ay-tower": {
@@ -3699,6 +3699,33 @@
    "links": [],
    "log": [
     "2026-11-26: rough draft -> in work"
+   ]
+  },
+  "research-richmond-underground": {
+   "title": "Richmond Underground: what lies under the city (research brief)",
+   "plate": null,
+   "kind": "research",
+   "stage": "research",
+   "status": "active",
+   "asset_version": null,
+   "published_version": null,
+   "live_version": null,
+   "on_sale": false,
+   "orders": null,
+   "rounds": 0,
+   "waiting_on": "owner",
+   "decision": "Choose a form (or none) from drafts/richmond-underground/research/report.md and answer research/for-chris.md, including the sensitive items (burial grounds, the well, Lumpkin’s Jail, the tunnel).",
+   "accepted_faults": [],
+   "planned_edition": null,
+   "last_inspected": null,
+   "branch": "research/richmond-underground",
+   "worktree": null,
+   "links": [
+    "drafts/richmond-underground/research/report.md",
+    "drafts/richmond-underground/research/for-chris.md"
+   ],
+   "log": [
+    "2026-12-03: research started (brief from the owner)"
    ]
   }
  }

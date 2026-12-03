@@ -1,0 +1,73 @@
+# Richmond Underground: case-study log
+
+The running record of the research for a possible "Richmond Underground" piece. One dated,
+numbered folder per step beside this file. Board entry: `research-richmond-underground`.
+Times are Eastern. Research done with Claude (Opus 5.5) in a cloud session, working alone from
+Chris's written brief; Chris was offline and was asked nothing.
+
+## 2026-12-03
+
+### 01. Brief and setup (15:24 to 15:30) · `2026-12-03-01-setup-and-brief/`
+
+- Brief received as a text file (`brief.txt`). Read CLAUDE.md, AGENTS.md, the README's stages
+  and board sections, How it's made ("Measured, inferred, guessed"), the floods page and the
+  floods research notes (Shockoe Creek watershed, the arch and box, the retention basin), and
+  the existing history file (`history/richmond-downtown.json`: Great Basin, canal, open
+  Shockoe Creek, Church Hill Tunnel approach), all reused rather than redone.
+- **Push refused.** Attaching the repository with push access was denied by the session's
+  safety check; read access worked. The branch was built locally and is delivered as a git
+  bundle (see `../research/for-chris.md`, item 12). Nothing touched main, cloudflare,
+  cf-preview, the site or the store.
+- Overpass (four mirrors) failed; OSM below-grade ways were pulled from isoscape's own caches
+  (`../research/tools/osm_below_grade.py`, 136 ways).
+- No cloud browser was available; the desktop bridge came and went. All work by web search,
+  page fetch and direct downloads.
+
+### 02. Broad pass (15:30 to about 15:40 of tool time) · `2026-12-03-02-broad-pass/`
+
+- About 20 web searches across the brief's leads. First list of 22 features, committed
+  (`feature-list.md`).
+
+### 03. Feature research (to about 16:00 of tool time) · `2026-12-03-03-feature-research/`
+
+- **City ArcGIS org found** (services1.arcgis.com/k3vhq11XkBNeeOfM, 857 services). Useful
+  layers: "Tunnel" (the Hampton/McCloy CSO tunnel centerline, a CAD import with shaft
+  entities, which were dropped), Stream_Lines, CSO_Outfalls, the Shockoe Hill district, the
+  1930 trolley map. No license stated on any.
+- **DPU documents**: Final Plan Report 2024, 2025 Integrated Report, 2022 General Assembly
+  report: capacities, the tunnel's 5,400 ft and 14 ft, 15 MG in-line in the arch and box.
+- **HAER VA-23** data pages and 8 drawings (public domain): lock sizes, 13.8 ft lift, measured
+  lengths on sheet 2 (`haer-va23-sheet2-section-elevation.png`, contact sheet).
+- **HAER VA-67** (Fifth Street Viaduct): the Shockoe sewer program under Saville, 1921-25,
+  and the enclosed Bacon's Quarter Branch under the valley floor.
+- **The Fed**: the Bank's 1975 and 1976 annual reports on FRASER give three levels below grade
+  plus a garage and a hole 40-50 ft deep (`frb-richmond-ar-1975-p17.png`, the page image for
+  the record).
+- **Church Hill Tunnel**: Richmond Planet, Oct. 10, 1925 (Library of Congress ALTO OCR, kept
+  here) gives the engine about 75 ft from the 18th Street entrance. Ground profile along the
+  OSM line from the cached 3DEP grid (`church-hill-tunnel-ground-profile-r1.png`, data JSON):
+  ground rises to about 51 m against 24 and 26 m at the portals. Rail grade unknown.
+- **Burial grounds and the well**: DHR's validation report (fill 8-10 ft plus 7-10 ft), the
+  2022 NR nomination for the Shockoe Hill district (more than 22,000 burials), the EMSW
+  Family Representative Council report (over 50 people; 25-30 ft; about 10 ft unexcavated).
+- **Brewery cellars**: NR nomination with vault sizes and coordinates.
+- **Coal basin**: Virginia Energy's AML service (842 points in the basin box); raw points kept
+  out of git; a 0.02-degree count grid made instead.
+- **Dead ends**: HathiTrust 403 (Engineering News-Record 1917); Lumpkin's report PDF 504;
+  FEMA FIS URL 404 (copy already on the Mac); Chronicling America OCR 403 (ALTO worked);
+  gis.richmondgov.com no answer; no source for surviving streetcar rails; Connection Railroad
+  tunnel only as a lead.
+
+### 04. Writing and checks · `../research/`
+
+- `features.json` (24 features) and `features.geojson` (17 with geometry) built by
+  `research/tools/build_features.py`; `sources.md`, `report.md`, `for-chris.md`,
+  `legends.md`, `data/README.md`.
+- Self-check (see step folder 04 notes in this log): GeoJSON loads, all vertices inside
+  -77.8..-77.3, 37.3..37.75; no feature cites Wikipedia or an enthusiast site as the source of
+  a number (Virginia Places is marked "lead only" wherever it appears); no access or security
+  detail; report numbers traced to features.json.
+- Board: `research-richmond-underground` added; `board.py check` passes.
+- `board.py page` was run and then reverted: pages/board.md on main was stale (last written
+  November 26), so regenerating it pulled in other entries' changes too. Left for the
+  coordinator to regenerate on main.
