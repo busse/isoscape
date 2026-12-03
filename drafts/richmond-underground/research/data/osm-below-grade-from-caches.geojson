@@ -1,0 +1,4064 @@
+{
+"type": "FeatureCollection",
+"license": "ODbL 1.0, (c) OpenStreetMap contributors",
+"features": [
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4400608,
+37.5368106
+],
+[
+-77.4391845,
+37.536271
+]
+]
+},
+"properties": {
+"osm": "way/37961317",
+"highway": "motorway",
+"lanes": "2",
+"layer": "-1",
+"maxspeed": "55 mph",
+"name": "Downtown Expressway",
+"oneway": "yes",
+"ref": "VA 195",
+"sidewalk": "no",
+"start_date": "1975",
+"surface": "asphalt",
+"toll": "yes",
+"tunnel": "yes",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4374526,
+37.5354001
+],
+[
+-77.4388731,
+37.5362402
+]
+]
+},
+"properties": {
+"osm": "way/37961320",
+"highway": "motorway",
+"lanes": "2",
+"layer": "-1",
+"maxspeed": "55 mph",
+"name": "Downtown Expressway",
+"oneway": "yes",
+"ref": "VA 195",
+"sidewalk": "no",
+"start_date": "1975",
+"surface": "asphalt",
+"toll": "yes",
+"tunnel": "yes",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4389583,
+37.5361392
+],
+[
+-77.4375542,
+37.5352992
+]
+]
+},
+"properties": {
+"osm": "way/185937427",
+"highway": "motorway",
+"lanes": "2",
+"layer": "-1",
+"maxspeed": "55 mph",
+"name": "Downtown Expressway",
+"oneway": "yes",
+"ref": "VA 195",
+"sidewalk": "no",
+"start_date": "1975",
+"surface": "asphalt",
+"toll": "yes",
+"tunnel": "yes",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4391845,
+37.536271
+],
+[
+-77.4389583,
+37.5361392
+]
+]
+},
+"properties": {
+"osm": "way/185937429",
+"highway": "motorway",
+"lanes": "2",
+"layer": "-1",
+"maxspeed": "55 mph",
+"name": "Downtown Expressway",
+"oneway": "yes",
+"ref": "VA 195",
+"sidewalk": "no",
+"start_date": "1975",
+"surface": "asphalt",
+"toll": "yes",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4388731,
+37.5362402
+],
+[
+-77.4391223,
+37.5363901
+]
+]
+},
+"properties": {
+"osm": "way/185937430",
+"highway": "motorway",
+"lanes": "2",
+"layer": "-1",
+"maxspeed": "55 mph",
+"name": "Downtown Expressway",
+"oneway": "yes",
+"ref": "VA 195",
+"sidewalk": "no",
+"start_date": "1975",
+"surface": "asphalt",
+"toll": "yes",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4391223,
+37.5363901
+],
+[
+-77.4399444,
+37.5368809
+]
+]
+},
+"properties": {
+"osm": "way/185937434",
+"highway": "motorway",
+"lanes": "2",
+"layer": "-1",
+"maxspeed": "55 mph",
+"name": "Downtown Expressway",
+"oneway": "yes",
+"ref": "VA 195",
+"sidewalk": "no",
+"start_date": "1975",
+"surface": "asphalt",
+"toll": "yes",
+"tunnel": "yes",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4320159,
+37.537163
+],
+[
+-77.4321232,
+37.5371417
+],
+[
+-77.4322948,
+37.5371864
+],
+[
+-77.4324558,
+37.5368397
+],
+[
+-77.4317772,
+37.5365291
+],
+[
+-77.4314741,
+37.5365632
+],
+[
+-77.431281,
+37.5367993
+],
+[
+-77.4313105,
+37.536929
+],
+[
+-77.4319488,
+37.5368567
+],
+[
+-77.4320159,
+37.537163
+]
+]
+},
+"properties": {
+"osm": "way/224601762",
+"access": "private",
+"amenity": "parking",
+"layer": "-1",
+"name": "Virginia Dept. of Health Parking",
+"parking": "underground",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4295748,
+37.5395755
+],
+[
+-77.4290932,
+37.5400543
+]
+]
+},
+"properties": {
+"osm": "way/263140126",
+"highway": "tertiary",
+"maxspeed": "25 mph",
+"name": "North 13th Street",
+"sidewalk:both": "separate",
+"tunnel": "yes",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4360866,
+37.5337625
+],
+[
+-77.4350737,
+37.53367
+]
+]
+},
+"properties": {
+"osm": "way/273392085",
+"boat": "no",
+"layer": "-1",
+"name": "Haxall Canal",
+"name:etymology:wikidata": "Q66011854",
+"name:etymology:wikipedia": "en:Bolling Walker Haxall",
+"tunnel": "culvert",
+"waterway": "canal",
+"wikidata": "Q137797620",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4303426,
+37.5322927
+],
+[
+-77.4304606,
+37.5321608
+],
+[
+-77.4305511,
+37.5319592
+],
+[
+-77.4307093,
+37.5316571
+],
+[
+-77.4308591,
+37.5313383
+],
+[
+-77.4309647,
+37.5311373
+]
+]
+},
+"properties": {
+"osm": "way/302946242",
+"layer": "-1",
+"tunnel": "yes",
+"waterway": "drain",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4299054,
+37.5322608
+],
+[
+-77.4303902,
+37.5320911
+],
+[
+-77.4305119,
+37.5320039
+],
+[
+-77.4305511,
+37.5319592
+]
+]
+},
+"properties": {
+"osm": "way/302946243",
+"layer": "-1",
+"tunnel": "yes",
+"waterway": "drain",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4420937,
+37.5288018
+],
+[
+-77.4420991,
+37.5287103
+],
+[
+-77.4421334,
+37.5285576
+],
+[
+-77.4421368,
+37.5284295
+],
+[
+-77.4421392,
+37.5283429
+]
+]
+},
+"properties": {
+"osm": "way/304580844",
+"tunnel": "yes",
+"waterway": "drain",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4310119,
+37.5260262
+],
+[
+-77.4307437,
+37.526826
+]
+]
+},
+"properties": {
+"osm": "way/307148062",
+"tunnel": "yes",
+"waterway": "drain",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4302289,
+37.5318849
+],
+[
+-77.4301202,
+37.5317563
+],
+[
+-77.4299948,
+37.5316032
+]
+]
+},
+"properties": {
+"osm": "way/307765822",
+"boat": "no",
+"culvert": "yes",
+"layer": "-1",
+"name": "James River and Kanawha Canal",
+"tunnel": "yes",
+"waterway": "canal",
+"wikidata": "Q2936081",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4423411,
+37.5422251
+],
+[
+-77.4422834,
+37.542187
+],
+[
+-77.4421593,
+37.542105
+],
+[
+-77.4421294,
+37.5420735
+],
+[
+-77.4421173,
+37.5420508
+],
+[
+-77.4421069,
+37.5419915
+]
+]
+},
+"properties": {
+"osm": "way/321384780",
+"highway": "service",
+"layer": "-1",
+"service": "drive-through",
+"surface": "asphalt",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4338729,
+37.534705
+],
+[
+-77.433921,
+37.5344556
+]
+]
+},
+"properties": {
+"osm": "way/466547245",
+"highway": "unclassified",
+"name": "Shockoe Slip",
+"tunnel": "yes",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4473754,
+37.5375924
+],
+[
+-77.4471639,
+37.5375879
+],
+[
+-77.4471629,
+37.5375424
+],
+[
+-77.4471582,
+37.537325
+],
+[
+-77.4475222,
+37.5369457
+],
+[
+-77.447672,
+37.5369426
+],
+[
+-77.4476732,
+37.5370314
+],
+[
+-77.4475775,
+37.5370314
+],
+[
+-77.4475802,
+37.537165
+],
+[
+-77.4478834,
+37.5371666
+],
+[
+-77.4478874,
+37.53729
+],
+[
+-77.4473926,
+37.5372887
+],
+[
+-77.4473716,
+37.5373038
+],
+[
+-77.4473754,
+37.5375924
+]
+]
+},
+"properties": {
+"osm": "way/822396324",
+"amenity": "parking",
+"layer": "-1",
+"parking": "underground",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4299083,
+37.54047
+],
+[
+-77.4295157,
+37.5402314
+]
+]
+},
+"properties": {
+"osm": "way/822816389",
+"covered": "no",
+"highway": "service",
+"layer": "-1",
+"oneway": "yes",
+"surface": "asphalt",
+"tunnel": "yes",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.438273,
+37.5344287
+],
+[
+-77.4382371,
+37.5344561
+],
+[
+-77.4382892,
+37.5344807
+]
+]
+},
+"properties": {
+"osm": "way/1023087730",
+"highway": "service",
+"oneway": "yes",
+"tunnel": "building_passage",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.429175,
+37.5351847
+],
+[
+-77.4290703,
+37.5351488
+],
+[
+-77.4284747,
+37.5347884
+],
+[
+-77.4284088,
+37.5347437
+]
+]
+},
+"properties": {
+"osm": "way/1029111480",
+"bicycle": "yes",
+"foot": "designated",
+"highway": "pedestrian",
+"layer": "-1",
+"surface": "paved",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4363469,
+37.527015
+],
+[
+-77.4366204,
+37.5270634
+]
+]
+},
+"properties": {
+"osm": "way/1065955901",
+"highway": "service",
+"tunnel": "building_passage",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4378508,
+37.5343363
+],
+[
+-77.4379356,
+37.534383
+],
+[
+-77.4380629,
+37.5343042
+]
+]
+},
+"properties": {
+"osm": "way/1065959580",
+"highway": "service",
+"tunnel": "building_passage",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4324558,
+37.5406225
+],
+[
+-77.4318315,
+37.5402134
+]
+]
+},
+"properties": {
+"osm": "way/1212435487",
+"highway": "service",
+"oneway": "yes",
+"tunnel": "building_passage",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4351549,
+37.5338259
+],
+[
+-77.434731,
+37.5335723
+]
+]
+},
+"properties": {
+"osm": "way/1226808442",
+"bicycle": "yes",
+"highway": "footway",
+"layer": "-1",
+"name": "Canal Walk",
+"surface": "paved",
+"tunnel": "yes",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4420936,
+37.5419025
+],
+[
+-77.4420908,
+37.5418826
+],
+[
+-77.4421007,
+37.5418555
+],
+[
+-77.4421433,
+37.5418102
+],
+[
+-77.4421987,
+37.5417512
+]
+]
+},
+"properties": {
+"osm": "way/1226877928",
+"highway": "service",
+"layer": "-1",
+"service": "drive-through",
+"surface": "asphalt",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4288879,
+37.5394394
+],
+[
+-77.428854,
+37.5394437
+],
+[
+-77.4288039,
+37.5394205
+],
+[
+-77.4287585,
+37.5393918
+],
+[
+-77.4287369,
+37.5393405
+],
+[
+-77.4287554,
+37.5393032
+],
+[
+-77.4288617,
+37.5391982
+],
+[
+-77.4289195,
+37.5391634
+]
+]
+},
+"properties": {
+"osm": "way/1338894460",
+"footway": "sidewalk",
+"highway": "footway",
+"layer": "-1",
+"surface": "paving_stones",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4377475,
+37.5245706
+],
+[
+-77.437544,
+37.5246433
+]
+]
+},
+"properties": {
+"osm": "way/1346664216",
+"access": "permissive",
+"highway": "footway",
+"tunnel": "building_passage",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4380132,
+37.5247387
+],
+[
+-77.4378285,
+37.5245417
+]
+]
+},
+"properties": {
+"osm": "way/1346698598",
+"access": "permissive",
+"highway": "footway",
+"layer": "-1",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4326505,
+37.5333752
+],
+[
+-77.4324627,
+37.5340454
+],
+[
+-77.4324467,
+37.5341101
+],
+[
+-77.4324445,
+37.5341193
+],
+[
+-77.4323711,
+37.534414
+],
+[
+-77.4323502,
+37.5343971
+],
+[
+-77.4318264,
+37.5340737
+],
+[
+-77.4312714,
+37.5337383
+],
+[
+-77.431268,
+37.5337266
+],
+[
+-77.4314836,
+37.5335098
+],
+[
+-77.4319959,
+37.5329945
+]
+]
+},
+"properties": {
+"osm": "way/1422377342",
+"footway": "sidewalk",
+"highway": "footway",
+"layer": "-1",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4338173,
+37.5401029
+],
+[
+-77.4339514,
+37.5399488
+],
+[
+-77.4337098,
+37.5395191
+],
+[
+-77.4340725,
+37.5391361
+],
+[
+-77.4341406,
+37.5386997
+],
+[
+-77.4339973,
+37.5385736
+]
+]
+},
+"properties": {
+"osm": "way/1423806294",
+"highway": "footway",
+"layer": "-1",
+"location": "underground",
+"tunnel": "yes",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4332033,
+37.5385939
+],
+[
+-77.4331546,
+37.5385639
+],
+[
+-77.432694,
+37.5386631
+],
+[
+-77.43265,
+37.5386369
+],
+[
+-77.4323065,
+37.5384324
+]
+]
+},
+"properties": {
+"osm": "way/1423806296",
+"access": "private",
+"highway": "footway",
+"layer": "-1",
+"location": "underground",
+"tunnel": "yes",
+"width": "2",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4320833,
+37.539076
+],
+[
+-77.4321183,
+37.5390391
+],
+[
+-77.4322404,
+37.5389106
+],
+[
+-77.4325559,
+37.5387368
+],
+[
+-77.43265,
+37.5386369
+],
+[
+-77.4327156,
+37.5385672
+],
+[
+-77.4326562,
+37.5381347
+],
+[
+-77.4327559,
+37.5380333
+],
+[
+-77.4327778,
+37.538011
+]
+]
+},
+"properties": {
+"osm": "way/1423806297",
+"access": "private",
+"highway": "footway",
+"layer": "-1",
+"location": "underground",
+"tunnel": "yes",
+"width": "2",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4327559,
+37.5380333
+],
+[
+-77.4324456,
+37.5378563
+],
+[
+-77.4324525,
+37.5378486
+]
+]
+},
+"properties": {
+"osm": "way/1423806298",
+"access": "private",
+"highway": "footway",
+"layer": "-1",
+"tunnel": "yes",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4321183,
+37.5390391
+],
+[
+-77.4320651,
+37.5390324
+],
+[
+-77.4315214,
+37.5387155
+],
+[
+-77.4312317,
+37.5386123
+],
+[
+-77.4310489,
+37.5385116
+],
+[
+-77.4308062,
+37.5382761
+]
+]
+},
+"properties": {
+"osm": "way/1423806299",
+"access": "private",
+"highway": "footway",
+"layer": "-1",
+"location": "underground",
+"tunnel": "yes",
+"width": "2",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4310489,
+37.5385116
+],
+[
+-77.4309516,
+37.5386538
+],
+[
+-77.4307606,
+37.5388635
+],
+[
+-77.4305762,
+37.5389648
+],
+[
+-77.429886,
+37.5396962
+],
+[
+-77.4296912,
+37.5397088
+],
+[
+-77.4296666,
+37.5397317
+]
+]
+},
+"properties": {
+"osm": "way/1423806300",
+"access": "private",
+"highway": "footway",
+"layer": "-1",
+"location": "underground",
+"tunnel": "yes",
+"width": "2",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4309516,
+37.5386538
+],
+[
+-77.4310053,
+37.5386884
+]
+]
+},
+"properties": {
+"osm": "way/1423806301",
+"access": "private",
+"highway": "footway",
+"layer": "-1",
+"tunnel": "yes",
+"width": "2",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.434666,
+37.5383384
+],
+[
+-77.4346401,
+37.5382806
+],
+[
+-77.4346165,
+37.5382278
+],
+[
+-77.434587,
+37.5382352
+],
+[
+-77.4345814,
+37.5382212
+],
+[
+-77.4344554,
+37.5382519
+],
+[
+-77.4344469,
+37.538231
+],
+[
+-77.4342368,
+37.5382828
+],
+[
+-77.4342246,
+37.5382567
+],
+[
+-77.4337815,
+37.5383679
+],
+[
+-77.4336316,
+37.5385341
+],
+[
+-77.4338812,
+37.5386835
+],
+[
+-77.4339973,
+37.5385736
+],
+[
+-77.4340147,
+37.538557
+],
+[
+-77.4343129,
+37.5384866
+],
+[
+-77.4343019,
+37.5384613
+],
+[
+-77.4345087,
+37.5384094
+],
+[
+-77.4345013,
+37.5383907
+],
+[
+-77.4346398,
+37.5383555
+],
+[
+-77.4346363,
+37.5383439
+],
+[
+-77.434666,
+37.5383384
+]
+]
+},
+"properties": {
+"osm": "way/1423807274",
+"building:part": "yes",
+"level": "-1",
+"location": "underground",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4353042,
+37.5338166
+],
+[
+-77.4350737,
+37.53367
+],
+[
+-77.4348054,
+37.5334993
+]
+]
+},
+"properties": {
+"osm": "way/1467678743",
+"boat": "no",
+"layer": "-1",
+"name": "James River and Kanawha Canal",
+"waterway": "canal",
+"wikidata": "Q2936081",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4291409,
+37.5400931
+],
+[
+-77.4295747,
+37.5396634
+]
+]
+},
+"properties": {
+"osm": "way/1490194792",
+"footway": "sidewalk",
+"highway": "footway",
+"incline": "up",
+"tunnel": "yes",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4290496,
+37.5400449
+],
+[
+-77.4294539,
+37.5395922
+]
+]
+},
+"properties": {
+"osm": "way/1510463527",
+"footway": "sidewalk",
+"highway": "footway",
+"tunnel": "yes",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4288629,
+37.5340323
+],
+[
+-77.4283326,
+37.5346022
+]
+]
+},
+"properties": {
+"osm": "way/1510729383",
+"footway": "sidewalk",
+"highway": "footway",
+"layer": "-1",
+"surface": "paving_stones",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4304222,
+37.5396513
+],
+[
+-77.4303284,
+37.5395973
+]
+]
+},
+"properties": {
+"osm": "way/1567215096",
+"handrail": "yes",
+"handrail:left": "yes",
+"handrail:right": "yes",
+"highway": "steps",
+"incline": "down",
+"step_count": "18",
+"surface": "concrete",
+"tactile_paving": "no",
+"tunnel": "building_passage",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4304717,
+37.53967
+],
+[
+-77.4304437,
+37.539653
+]
+]
+},
+"properties": {
+"osm": "way/1567215097",
+"handrail": "yes",
+"handrail:left": "yes",
+"handrail:right": "yes",
+"highway": "steps",
+"incline": "down",
+"step_count": "9",
+"surface": "concrete",
+"tactile_paving": "no",
+"tunnel": "building_passage",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4304437,
+37.539653
+],
+[
+-77.4304332,
+37.5396466
+],
+[
+-77.4304261,
+37.5396535
+]
+]
+},
+"properties": {
+"osm": "way/1567215098",
+"footway": "sidewalk",
+"handrail": "yes",
+"handrail:right": "yes",
+"highway": "footway",
+"material": "brick",
+"surface": "paving_stones",
+"tunnel": "building_passage",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4304644,
+37.5396755
+],
+[
+-77.4304369,
+37.5396597
+]
+]
+},
+"properties": {
+"osm": "way/1567215099",
+"handrail": "yes",
+"handrail:left": "yes",
+"handrail:right": "yes",
+"highway": "steps",
+"incline": "down",
+"step_count": "9",
+"surface": "concrete",
+"tactile_paving": "no",
+"tunnel": "building_passage",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4304713,
+37.5396752
+],
+[
+-77.4304717,
+37.53967
+]
+]
+},
+"properties": {
+"osm": "way/1567215100",
+"footway": "sidewalk",
+"highway": "footway",
+"material": "brick",
+"surface": "paving_stones",
+"tunnel": "building_passage",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4304713,
+37.5396752
+],
+[
+-77.4304644,
+37.5396755
+]
+]
+},
+"properties": {
+"osm": "way/1567215101",
+"footway": "sidewalk",
+"highway": "footway",
+"material": "brick",
+"surface": "paving_stones",
+"tunnel": "building_passage",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4304369,
+37.5396597
+],
+[
+-77.4304261,
+37.5396535
+],
+[
+-77.4304222,
+37.5396513
+]
+]
+},
+"properties": {
+"osm": "way/1567215102",
+"footway": "sidewalk",
+"handrail": "yes",
+"handrail:left": "yes",
+"highway": "footway",
+"material": "brick",
+"surface": "paving_stones",
+"tunnel": "building_passage",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4301583,
+37.5393556
+],
+[
+-77.4299689,
+37.5392415
+]
+]
+},
+"properties": {
+"osm": "way/1567215104",
+"footway": "sidewalk",
+"handrail": "yes",
+"handrail:left": "yes",
+"handrail:right": "yes",
+"highway": "footway",
+"incline": "down",
+"material": "brick",
+"surface": "paving_stones",
+"tunnel": "building_passage",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4299609,
+37.5392368
+],
+[
+-77.4299466,
+37.5392281
+]
+]
+},
+"properties": {
+"osm": "way/1567215105",
+"footway": "sidewalk",
+"highway": "footway",
+"material": "brick",
+"surface": "paving_stones",
+"tunnel": "building_passage",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4299689,
+37.5392415
+],
+[
+-77.4299609,
+37.5392368
+]
+]
+},
+"properties": {
+"osm": "way/1567215106",
+"handrail": "yes",
+"handrail:center": "yes",
+"handrail:left": "yes",
+"handrail:right": "yes",
+"highway": "steps",
+"incline": "down",
+"step_count": "4",
+"surface": "concrete",
+"tactile_paving": "no",
+"tunnel": "building_passage",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4299466,
+37.5392281
+],
+[
+-77.429938,
+37.539223
+]
+]
+},
+"properties": {
+"osm": "way/1567215107",
+"handrail": "yes",
+"handrail:center": "yes",
+"handrail:left": "yes",
+"handrail:right": "yes",
+"highway": "steps",
+"incline": "down",
+"step_count": "4",
+"surface": "concrete",
+"tactile_paving": "no",
+"tunnel": "building_passage",
+"_from": "data/richmond-downtown/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4948115,
+37.5076704
+],
+[
+-77.4948482,
+37.5077906
+]
+]
+},
+"properties": {
+"osm": "way/765896386",
+"highway": "service",
+"tunnel": "building_passage",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.488845,
+37.5122047
+],
+[
+-77.4886155,
+37.512329
+],
+[
+-77.4885343,
+37.5123933
+]
+]
+},
+"properties": {
+"osm": "way/1226864959",
+"layer": "-1",
+"name": "Reedy Creek",
+"tunnel": "culvert",
+"waterway": "stream",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4789311,
+37.5068546
+],
+[
+-77.4789552,
+37.5068137
+]
+]
+},
+"properties": {
+"osm": "way/802985206",
+"highway": "service",
+"tunnel": "building_passage",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4363975,
+37.5135125
+],
+[
+-77.4365165,
+37.5136345
+]
+]
+},
+"properties": {
+"osm": "way/689253346",
+"highway": "service",
+"tunnel": "building_passage",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4465566,
+37.5050902
+],
+[
+-77.4464786,
+37.5050965
+]
+]
+},
+"properties": {
+"osm": "way/1154490183",
+"highway": "service",
+"tunnel": "building_passage",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4294679,
+37.5163857
+],
+[
+-77.4292986,
+37.5164143
+]
+]
+},
+"properties": {
+"osm": "way/1450151792",
+"highway": "service",
+"layer": "-1",
+"tunnel": "yes",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4145597,
+37.5164208
+],
+[
+-77.4145542,
+37.5165047
+]
+]
+},
+"properties": {
+"osm": "way/1065902633",
+"highway": "service",
+"tunnel": "building_passage",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4148642,
+37.5134108
+],
+[
+-77.4149063,
+37.5132397
+]
+]
+},
+"properties": {
+"osm": "way/1429282268",
+"highway": "service",
+"lanes": "2",
+"tunnel": "building_passage",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4147883,
+37.514102
+],
+[
+-77.4147916,
+37.5139387
+]
+]
+},
+"properties": {
+"osm": "way/1429282270",
+"highway": "service",
+"lanes": "2",
+"tunnel": "building_passage",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4905155,
+37.52208
+],
+[
+-77.4906879,
+37.5218703
+],
+[
+-77.4902221,
+37.5216455
+],
+[
+-77.4901221,
+37.5217608
+],
+[
+-77.4900825,
+37.5218124
+],
+[
+-77.4900591,
+37.5218421
+]
+]
+},
+"properties": {
+"osm": "way/1065370004",
+"footway": "sidewalk",
+"highway": "footway",
+"layer": "-1",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4698547,
+37.5235401
+],
+[
+-77.4696643,
+37.5239506
+]
+]
+},
+"properties": {
+"osm": "way/304108941",
+"bicycle": "no",
+"highway": "path",
+"informal": "yes",
+"layer": "-1",
+"tunnel": "yes",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4697856,
+37.5235415
+],
+[
+-77.4695951,
+37.5239472
+]
+]
+},
+"properties": {
+"osm": "way/305179278",
+"designation": "Reedy Creek",
+"name": "Reedy Creek",
+"tunnel": "yes",
+"waterway": "stream",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4704886,
+37.5229788
+],
+[
+-77.4702629,
+37.5231171
+]
+]
+},
+"properties": {
+"osm": "way/305179575",
+"name": "Reedy Creek",
+"tunnel": "yes",
+"waterway": "stream",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4726419,
+37.5194752
+],
+[
+-77.472555,
+37.5194538
+]
+]
+},
+"properties": {
+"osm": "way/1041749411",
+"intermittent": "yes",
+"layer": "-1",
+"tunnel": "culvert",
+"waterway": "stream",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4752105,
+37.519924
+],
+[
+-77.4750752,
+37.51989
+]
+]
+},
+"properties": {
+"osm": "way/1041749413",
+"intermittent": "yes",
+"layer": "-1",
+"tunnel": "culvert",
+"waterway": "stream",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4704527,
+37.5230008
+],
+[
+-77.4703246,
+37.5230796
+]
+]
+},
+"properties": {
+"osm": "way/1073335547",
+"highway": "path",
+"layer": "-1",
+"tunnel": "yes",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4704836,
+37.5229818
+],
+[
+-77.4704527,
+37.5230008
+]
+]
+},
+"properties": {
+"osm": "way/1073335549",
+"highway": "path",
+"layer": "-1",
+"tunnel": "yes",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4539795,
+37.5278264
+],
+[
+-77.4539932,
+37.5278455
+]
+]
+},
+"properties": {
+"osm": "way/304107397",
+"highway": "path",
+"informal": "yes",
+"surface": "compacted",
+"tunnel": "yes",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4554872,
+37.5245095
+],
+[
+-77.4552768,
+37.5245859
+]
+]
+},
+"properties": {
+"osm": "way/775847267",
+"highway": "service",
+"oneway": "yes",
+"tunnel": "building_passage",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.456436,
+37.521351
+],
+[
+-77.4565499,
+37.5215401
+]
+]
+},
+"properties": {
+"osm": "way/1065977488",
+"highway": "service",
+"service": "driveway",
+"tunnel": "building_passage",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4572904,
+37.5237706
+],
+[
+-77.4572456,
+37.5237566
+],
+[
+-77.4572033,
+37.5237434
+]
+]
+},
+"properties": {
+"osm": "way/1066528385",
+"bicycle": "designated",
+"crossing": "marked",
+"crossing:markings": "lines",
+"cycleway": "crossing",
+"foot": "designated",
+"highway": "cycleway",
+"layer": "-2",
+"name": "Buttermilk Trail",
+"operator": "City of Richmond",
+"operator:wikidata": "Q136502539",
+"sidewalk": "no",
+"surface": "ground;dirt",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4215475,
+37.5260337
+],
+[
+-77.4218144,
+37.5259347
+]
+]
+},
+"properties": {
+"osm": "way/1025252915",
+"layer": "-1",
+"tunnel": "culvert",
+"waterway": "stream",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4219841,
+37.5287775
+],
+[
+-77.421802,
+37.5286707
+]
+]
+},
+"properties": {
+"osm": "way/1288456214",
+"highway": "footway",
+"tunnel": "building_passage",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4232528,
+37.5361438
+],
+[
+-77.4154295,
+37.5284114
+],
+[
+-77.4152753,
+37.5281995
+],
+[
+-77.4151335,
+37.5279387
+],
+[
+-77.4148935,
+37.5271926
+]
+]
+},
+"properties": {
+"osm": "way/6036486",
+"name": "Church Hill Tunnel",
+"old_railway_operator": "C&O",
+"railway": "abandoned",
+"tunnel": "yes",
+"wikidata": "Q5116620",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4163391,
+37.5226993
+],
+[
+-77.4165284,
+37.5227431
+],
+[
+-77.4167062,
+37.5227257
+],
+[
+-77.4170764,
+37.522593
+],
+[
+-77.4172789,
+37.5224783
+]
+]
+},
+"properties": {
+"osm": "way/273392319",
+"boat": "no",
+"name": "Gillies Creek",
+"surface": "concrete",
+"swimming": "no",
+"tunnel": "culvert",
+"waterway": "stream",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4120619,
+37.522752
+],
+[
+-77.41244,
+37.5223844
+]
+]
+},
+"properties": {
+"osm": "way/273392402",
+"boat": "no",
+"name": "Gillies Creek",
+"surface": "concrete",
+"swimming": "no",
+"tunnel": "culvert",
+"waterway": "stream",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4199555,
+37.5170249
+],
+[
+-77.418283,
+37.5170578
+],
+[
+-77.4180335,
+37.5170473
+]
+]
+},
+"properties": {
+"osm": "way/302775221",
+"designation": "Richmond Sewage Treatment Plant Outflow",
+"layer": "-1",
+"tunnel": "yes",
+"waterway": "drain",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4169112,
+37.5219804
+],
+[
+-77.4169919,
+37.522123
+],
+[
+-77.4171395,
+37.5223838
+]
+]
+},
+"properties": {
+"osm": "way/1065955891",
+"highway": "service",
+"motor_vehicle": "no",
+"surface": "asphalt",
+"tunnel": "building_passage",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.406751,
+37.5305467
+],
+[
+-77.4067432,
+37.5305543
+]
+]
+},
+"properties": {
+"osm": "way/1523665894",
+"highway": "footway",
+"layer": "-1",
+"level": "0",
+"surface": "concrete",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4900875,
+37.5372268
+],
+[
+-77.4900603,
+37.5372061
+]
+]
+},
+"properties": {
+"osm": "way/308292060",
+"tunnel": "culvert",
+"waterway": "drain",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4856156,
+37.5363908
+],
+[
+-77.4857097,
+37.5362588
+]
+]
+},
+"properties": {
+"osm": "way/1212547156",
+"intermittent": "no",
+"layer": "-1",
+"lock": "no",
+"name": "Kanawha Canal",
+"tunnel": "culvert",
+"waterway": "canal",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.484555,
+37.5361815
+],
+[
+-77.4850032,
+37.5356054
+]
+]
+},
+"properties": {
+"osm": "way/1215598695",
+"layer": "-1",
+"tunnel": "culvert",
+"waterway": "stream",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4798649,
+37.5375611
+],
+[
+-77.4798098,
+37.5376572
+],
+[
+-77.4797873,
+37.5376706
+],
+[
+-77.4797688,
+37.5376816
+],
+[
+-77.4796738,
+37.5377381
+],
+[
+-77.4795867,
+37.5377599
+],
+[
+-77.4792248,
+37.5378601
+],
+[
+-77.4792047,
+37.5379014
+]
+]
+},
+"properties": {
+"osm": "way/235766352",
+"bicycle": "no",
+"highway": "footway",
+"layer": "-1",
+"surface": "asphalt",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4740556,
+37.5408533
+],
+[
+-77.4742151,
+37.5407304
+]
+]
+},
+"properties": {
+"osm": "way/266860014",
+"tunnel": "culvert",
+"waterway": "drain",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4812044,
+37.5343946
+],
+[
+-77.481197,
+37.5342674
+]
+]
+},
+"properties": {
+"osm": "way/676649311",
+"layer": "-1",
+"tunnel": "culvert",
+"waterway": "stream",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4813168,
+37.5346752
+],
+[
+-77.4812438,
+37.5345753
+]
+]
+},
+"properties": {
+"osm": "way/676649312",
+"layer": "-1",
+"tunnel": "culvert",
+"waterway": "stream",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4798998,
+37.5375508
+],
+[
+-77.479939,
+37.5375636
+],
+[
+-77.4800303,
+37.5375954
+],
+[
+-77.480108,
+37.5376224
+]
+]
+},
+"properties": {
+"osm": "way/1415784653",
+"bicycle": "no",
+"highway": "footway",
+"layer": "-1",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.479949,
+37.5377408
+],
+[
+-77.4799735,
+37.5377054
+],
+[
+-77.4800303,
+37.5375954
+],
+[
+-77.4800861,
+37.5374872
+],
+[
+-77.4799504,
+37.5374435
+]
+]
+},
+"properties": {
+"osm": "way/1415784654",
+"bicycle": "no",
+"highway": "footway",
+"layer": "-1",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+-77.4796745,
+37.5375066
+],
+[
+-77.4798649,
+37.5375611
+],
+[
+-77.4798913,
+37.5375687
+],
+[
+-77.4798998,
+37.5375508
+],
+[
+-77.4799504,
+37.5374435
+],
+[
+-77.4799577,
+37.537428
+],
+[
+-77.4799418,
+37.53742
+],
+[
+-77.4799268,
+37.5374125
+],
+[
+-77.4797376,
+37.5373699
+],
+[
+-77.479731,
+37.5373842
+],
+[
+-77.4796745,
+37.5375066
+]
+]
+]
+},
+"properties": {
+"osm": "way/1415784659",
+"area": "yes",
+"highway": "pedestrian",
+"layer": "-1",
+"surface": "asphalt",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4813168,
+37.5346752
+],
+[
+-77.4818825,
+37.5341046
+]
+]
+},
+"properties": {
+"osm": "way/1526523092",
+"tunnel": "culvert",
+"waterway": "stream",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4812986,
+37.5338814
+],
+[
+-77.4814931,
+37.5336438
+]
+]
+},
+"properties": {
+"osm": "way/1526523094",
+"tunnel": "culvert",
+"waterway": "stream",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4532319,
+37.5342799
+],
+[
+-77.4531862,
+37.5341445
+]
+]
+},
+"properties": {
+"osm": "way/307736192",
+"designation": "Kanawha Canal Drain",
+"name": "Kanawha Canal",
+"tunnel": "yes",
+"waterway": "drain",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4531211,
+37.5339741
+],
+[
+-77.4530756,
+37.5338549
+]
+]
+},
+"properties": {
+"osm": "way/965667832",
+"designation": "Kanawha Canal Drain",
+"layer": "-1",
+"name": "Kanawha Canal",
+"tunnel": "culvert",
+"waterway": "drain",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4518778,
+37.5340732
+],
+[
+-77.4518821,
+37.5341145
+]
+]
+},
+"properties": {
+"osm": "way/1065955896",
+"highway": "service",
+"tunnel": "building_passage",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4449385,
+37.5442896
+],
+[
+-77.444936,
+37.5442724
+],
+[
+-77.4449173,
+37.5442489
+],
+[
+-77.4447601,
+37.5441511
+]
+]
+},
+"properties": {
+"osm": "way/321388378",
+"highway": "service",
+"layer": "-1",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4449521,
+37.5444192
+],
+[
+-77.4449385,
+37.5442896
+]
+]
+},
+"properties": {
+"osm": "way/1032407936",
+"covered": "yes",
+"highway": "service",
+"layer": "-1",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+-77.4230438,
+37.5379068
+],
+[
+-77.4235332,
+37.5373972
+],
+[
+-77.4237237,
+37.5375048
+],
+[
+-77.4236756,
+37.5375564
+],
+[
+-77.4236412,
+37.537536
+],
+[
+-77.4236005,
+37.5375797
+],
+[
+-77.4236399,
+37.537603
+],
+[
+-77.4235676,
+37.5376806
+],
+[
+-77.4235279,
+37.5376571
+],
+[
+-77.4232259,
+37.5379811
+],
+[
+-77.4231688,
+37.5381741
+],
+[
+-77.4229778,
+37.5381348
+],
+[
+-77.4230438,
+37.5379068
+]
+]
+]
+},
+"properties": {
+"osm": "way/266953810",
+"amenity": "parking",
+"building": "parking",
+"layer": "-1",
+"parking": "multi-storey",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4220295,
+37.5373164
+],
+[
+-77.4220311,
+37.5373358
+],
+[
+-77.4220352,
+37.5374682
+]
+]
+},
+"properties": {
+"osm": "way/822691565",
+"highway": "service",
+"layer": "-1",
+"service": "parking_aisle",
+"surface": "asphalt",
+"tunnel": "yes",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.425899,
+37.5353335
+],
+[
+-77.4260085,
+37.5353985
+]
+]
+},
+"properties": {
+"osm": "way/1184991241",
+"highway": "service",
+"oneway": "yes",
+"service": "drive-through",
+"tunnel": "building_passage",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4277672,
+37.5372501
+],
+[
+-77.4279182,
+37.5370861
+]
+]
+},
+"properties": {
+"osm": "way/1286647391",
+"highway": "footway",
+"layer": "-1",
+"tunnel": "yes",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4264453,
+37.5340152
+],
+[
+-77.4259582,
+37.5345243
+],
+[
+-77.4253846,
+37.5341817
+]
+]
+},
+"properties": {
+"osm": "way/1510730056",
+"footway": "sidewalk",
+"highway": "footway",
+"layer": "-1",
+"surface": "paving_stones",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4253539,
+37.5341633
+],
+[
+-77.4252155,
+37.5340784
+]
+]
+},
+"properties": {
+"osm": "way/1510730057",
+"footway": "sidewalk",
+"highway": "footway",
+"layer": "-1",
+"surface": "paving_stones",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4253846,
+37.5341817
+],
+[
+-77.4253788,
+37.5341782
+],
+[
+-77.4253539,
+37.5341633
+]
+]
+},
+"properties": {
+"osm": "way/1510730058",
+"crossing": "unmarked",
+"crossing:island": "no",
+"crossing:markings": "no",
+"footway": "crossing",
+"highway": "footway",
+"layer": "-1",
+"surface": "concrete",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.426663,
+37.5337877
+],
+[
+-77.4264704,
+37.533989
+]
+]
+},
+"properties": {
+"osm": "way/1510730061",
+"footway": "sidewalk",
+"highway": "footway",
+"layer": "-1",
+"surface": "paving_stones",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4264704,
+37.533989
+],
+[
+-77.4264453,
+37.5340152
+]
+]
+},
+"properties": {
+"osm": "way/1510730062",
+"footway": "sidewalk",
+"highway": "footway",
+"layer": "-1",
+"surface": "unhewn_cobblestone",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4273144,
+37.5333688
+],
+[
+-77.4281429,
+37.5338689
+]
+]
+},
+"properties": {
+"osm": "way/1510734130",
+"footway": "sidewalk",
+"highway": "footway",
+"layer": "-1",
+"surface": "paving_stones",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4267909,
+37.5336576
+],
+[
+-77.4274846,
+37.5329332
+]
+]
+},
+"properties": {
+"osm": "way/1510734135",
+"footway": "sidewalk",
+"highway": "footway",
+"layer": "-1",
+"surface": "paving_stones",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4263678,
+37.5328571
+],
+[
+-77.4260331,
+37.5332038
+],
+[
+-77.4267909,
+37.5336576
+]
+]
+},
+"properties": {
+"osm": "way/1510734148",
+"footway": "sidewalk",
+"highway": "footway",
+"layer": "-1",
+"surface": "paving_stones",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4065137,
+37.5402863
+],
+[
+-77.406574,
+37.540219
+],
+[
+-77.4065859,
+37.5401988
+]
+]
+},
+"properties": {
+"osm": "way/771013364",
+"highway": "service",
+"service": "parking_aisle",
+"tunnel": "building_passage",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.407109,
+37.5396096
+],
+[
+-77.4072392,
+37.5396878
+]
+]
+},
+"properties": {
+"osm": "way/771013367",
+"highway": "service",
+"oneway": "yes",
+"service": "driveway",
+"tunnel": "building_passage",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.415988,
+37.5338251
+],
+[
+-77.4160601,
+37.5337508
+]
+]
+},
+"properties": {
+"osm": "way/908687881",
+"highway": "service",
+"tunnel": "building_passage",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4167536,
+37.5374848
+],
+[
+-77.4166824,
+37.5374861
+],
+[
+-77.4166141,
+37.5374876
+]
+]
+},
+"properties": {
+"osm": "way/1419275954",
+"highway": "service",
+"layer": "-1",
+"service": "driveway",
+"surface": "concrete",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4175538,
+37.5378861
+],
+[
+-77.4177884,
+37.5378866
+]
+]
+},
+"properties": {
+"osm": "way/1419275959",
+"footway": "sidewalk",
+"highway": "footway",
+"layer": "-1",
+"surface": "concrete",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4057445,
+37.5349479
+],
+[
+-77.4042841,
+37.5364608
+]
+]
+},
+"properties": {
+"osm": "way/1426109734",
+"footway": "sidewalk",
+"highway": "footway",
+"layer": "-1",
+"surface": "concrete",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.405983,
+37.5346972
+],
+[
+-77.4059619,
+37.5347178
+],
+[
+-77.4057735,
+37.5349157
+]
+]
+},
+"properties": {
+"osm": "way/1426109735",
+"footway": "sidewalk",
+"highway": "footway",
+"layer": "-1",
+"surface": "concrete",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4057735,
+37.5349157
+],
+[
+-77.4057589,
+37.5349318
+],
+[
+-77.4057445,
+37.5349479
+]
+]
+},
+"properties": {
+"osm": "way/1426109736",
+"crossing": "unmarked",
+"crossing:island": "no",
+"crossing:markings": "no",
+"footway": "crossing",
+"highway": "footway",
+"layer": "-1",
+"surface": "concrete",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4102456,
+37.5406207
+],
+[
+-77.4100575,
+37.5407615
+]
+]
+},
+"properties": {
+"osm": "way/1451466668",
+"footway": "sidewalk",
+"highway": "footway",
+"layer": "-1",
+"mapillary": "2500870256770098",
+"surface": "paving_stones",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4068301,
+37.5309406
+],
+[
+-77.4067954,
+37.5309181
+]
+]
+},
+"properties": {
+"osm": "way/1517799511",
+"access": "private",
+"covered": "yes",
+"footway": "path",
+"highway": "footway",
+"layer": "-1",
+"surface": "wood",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4068757,
+37.5308896
+],
+[
+-77.4068443,
+37.5308688
+]
+]
+},
+"properties": {
+"osm": "way/1517799520",
+"covered": "yes",
+"highway": "footway",
+"layer": "-1",
+"surface": "wood",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4067664,
+37.5310025
+],
+[
+-77.4067449,
+37.5309895
+]
+]
+},
+"properties": {
+"osm": "way/1517799527",
+"covered": "yes",
+"highway": "footway",
+"layer": "-1",
+"surface": "wood",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4069161,
+37.5308338
+],
+[
+-77.4068974,
+37.5308212
+]
+]
+},
+"properties": {
+"osm": "way/1517877819",
+"covered": "yes",
+"highway": "footway",
+"layer": "-1",
+"surface": "wood",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4326722,
+37.5465031
+],
+[
+-77.4326015,
+37.5464608
+],
+[
+-77.432529,
+37.5464174
+],
+[
+-77.4323116,
+37.5462872
+],
+[
+-77.4318515,
+37.5460117
+],
+[
+-77.4317644,
+37.5459595
+]
+]
+},
+"properties": {
+"osm": "way/321367955",
+"highway": "service",
+"layer": "-1",
+"oneway": "yes",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4483697,
+37.5461269
+],
+[
+-77.4484649,
+37.5461811
+]
+]
+},
+"properties": {
+"osm": "way/823304433",
+"highway": "service",
+"layer": "-1",
+"tunnel": "yes",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4539429,
+37.5457797
+],
+[
+-77.4537462,
+37.5456217
+],
+[
+-77.4535186,
+37.5454389
+],
+[
+-77.4531601,
+37.5451508
+],
+[
+-77.4529138,
+37.5451508
+]
+]
+},
+"properties": {
+"osm": "way/823401525",
+"highway": "footway",
+"layer": "-1",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4547707,
+37.545396
+],
+[
+-77.4550625,
+37.5456774
+],
+[
+-77.4551795,
+37.5457746
+]
+]
+},
+"properties": {
+"osm": "way/823401530",
+"highway": "footway",
+"layer": "-1",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4552019,
+37.5457921
+],
+[
+-77.4551795,
+37.5457746
+],
+[
+-77.4549263,
+37.545782
+],
+[
+-77.454157,
+37.5457823
+]
+]
+},
+"properties": {
+"osm": "way/823401531",
+"footway": "sidewalk",
+"highway": "footway",
+"layer": "-1",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4546991,
+37.5459368
+],
+[
+-77.4548934,
+37.5459351
+]
+]
+},
+"properties": {
+"osm": "way/1125007574",
+"footway": "sidewalk",
+"highway": "footway",
+"layer": "-1",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4546608,
+37.5458514
+],
+[
+-77.4549773,
+37.5458527
+]
+]
+},
+"properties": {
+"osm": "way/1125007575",
+"access": "yes",
+"bicycle": "yes",
+"cycleway": "no",
+"foot": "yes",
+"highway": "primary",
+"lanes": "2",
+"layer": "-1",
+"maxspeed": "25 mph",
+"name": "West Main Street",
+"oneway": "yes",
+"ref": "VA 147",
+"sidewalk:both": "separate",
+"surface": "asphalt",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4992279,
+37.5463748
+],
+[
+-77.4993227,
+37.5463104
+]
+]
+},
+"properties": {
+"osm": "way/1216866928",
+"layer": "-1",
+"tunnel": "culvert",
+"waterway": "stream",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.5005228,
+37.5461338
+],
+[
+-77.5005722,
+37.5458976
+]
+]
+},
+"properties": {
+"osm": "way/1216866934",
+"layer": "-1",
+"tunnel": "culvert",
+"waterway": "stream",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4214325,
+37.5449121
+],
+[
+-77.4213602,
+37.5448599
+],
+[
+-77.4212473,
+37.5448516
+]
+]
+},
+"properties": {
+"osm": "way/1426094267",
+"highway": "footway",
+"layer": "-1",
+"surface": "concrete",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4206886,
+37.5451132
+],
+[
+-77.420574,
+37.5451852
+],
+[
+-77.4203057,
+37.5455219
+]
+]
+},
+"properties": {
+"osm": "way/1426094273",
+"highway": "footway",
+"layer": "-1",
+"surface": "concrete",
+"_from": "data/richmond-i195-rocketts/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4432646,
+37.5485633
+],
+[
+-77.4431349,
+37.5486961
+],
+[
+-77.4430692,
+37.5486582
+],
+[
+-77.4430485,
+37.5486789
+],
+[
+-77.443017,
+37.5486604
+],
+[
+-77.442963,
+37.5487089
+],
+[
+-77.4429351,
+37.5486896
+],
+[
+-77.4429108,
+37.5485091
+],
+[
+-77.4429288,
+37.5485191
+],
+[
+-77.4429477,
+37.5484998
+],
+[
+-77.443017,
+37.5485405
+],
+[
+-77.4430899,
+37.5484627
+],
+[
+-77.4432646,
+37.5485633
+]
+]
+},
+"properties": {
+"osm": "way/321397255",
+"access": "private",
+"amenity": "parking",
+"layer": "-1",
+"parking": "underground",
+"_from": "data/broad-belvidere/osm.json"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+-77.4521009,
+37.5510764
+],
+[
+-77.4518481,
+37.551335
+]
+]
+},
+"properties": {
+"osm": "way/1230391617",
+"highway": "footway",
+"tunnel": "building_passage",
+"_from": "data/broad-belvidere/osm.json"
+}
+}
+]
+}
