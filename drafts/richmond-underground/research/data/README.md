@@ -13,3 +13,10 @@
 | va-energy-aml-summary-grid-0.02deg.geojson | counts per 0.02-degree cell from https://energy.virginia.gov/gis/rest/services/AML/AML/MapServer/1; raw points not kept | none stated (state) |
 
 City layers are queried with `query?where=1=1&outFields=*&outSR=4326&f=geojson`; their native CRS is EPSG:2284 (Virginia South, US ft) except where the service says 3857.
+| city-tunnel-cso4-5-full-layer.geojson | the whole City "Tunnel" layer, shaft and structure entities included | none stated |
+| va-energy-aml-points-raw.geojson | all 842 Virginia Energy AML points in the basin box, with their comments | none stated (state) |
+| usgs-nhd-james-and-basin-streams.geojson | NHD flowlines for the James and basin creeks, simplified (maxAllowableOffset 0.0003) | public domain |
+
+The two "raw" files were added on December 3, 2026 (15:47) at Chris's direction ("total coverage";
+everything here is from public sources; redaction is decided later). They are what the agencies
+publish. They are marked sensitive in the map and in `../for-chris.md`.

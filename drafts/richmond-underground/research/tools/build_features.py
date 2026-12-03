@@ -73,6 +73,17 @@ SOURCES = {
  'hmdb-chapel': ('Historical Marker Database', '"Richmond Dock / Chapel Island" marker (Virginia Capital Trail, 2011), HMdb 47430', 'https://www.hmdb.org/marker.asp?MarkerID=47430', 'Transcription of a public marker.'),
  'accesswater-srb': ('Water Environment Federation (Access Water)', '"Sampling, Cleaning and Disposal of Accumulated Debris in the Shockoe CSO Retention Basin" (abstract)', 'https://www.accesswater.org/?id=-297481', 'Abstract only.'),
  'structurae-hm': ('Structurae (abstract of a 2004 journal article)', '"Light at the end of the tunnel" (abstract)', 'https://structurae.net/en/literature/journal-article/light-at-the-end-of-the-tunnel', 'Abstract; lead.'),
+ 'vcu-nursing-2023': ('VCU School of Nursing', '"Beneath these crowded streets," VCU School of Nursing news, July 12, 2023', 'https://blogs.vcu.edu/nursing/2023/07/12/beneath-these-crowded-streets/', 'University page; its photos are not for reuse without asking.'),
+ 'wtvr-2017-tunnels': ('WTVR CBS 6', '"Discover the long and storied history of the Capitol Square tunnel," June 8, 2017', 'https://wtvr.com/2017/06/08/capitol-square-tunnel', 'Copyright; facts only.'),
+ 'trc-vcu-steam': ('TRC Companies', 'VCU Adult Outpatient Pavilion project page', 'https://trccompanies.com/projects/vcu-adult-outpatient-pavilion-project', 'Contractor page; facts only.'),
+ 'vcu-maps-steam': ('VCU', 'VCU maps: MCV Campus Steam Plant', 'https://www.maps.vcu.edu/mcv/steamplant/index.html', 'University page.'),
+ 'dpu-byrd-park': ('City of Richmond DPU', 'Byrd Park Reservoir Rehabilitation Project page (rva.gov/node/5521) and news release on water returning to the west basin', 'https://www.rva.gov/node/5521', 'City pages; no license stated.'),
+ 'tylin-byrd-park': ('TYLin (Greeley and Hansen)', 'Byrd Park Reservoir project page', 'https://c-4310-20160525-www-tylin-com.i.icims.com/ar/node/1048', 'Firm page; facts only.'),
+ 'city-downtown-nodes': ('City of Richmond Planning (Richmond 300)', 'Richmond 300, Downtown Nodes', 'https://www.rva.gov/sites/default/files/2021-03/Downtown%20Nodes.pdf', 'City plan.'),
+ 'bizsense-2020-jw': ('Richmond BizSense', '"Bridging the gap: Richmond 300 plan envisions reconnecting Jackson Ward," July 6, 2020', 'https://richmondbizsense.com/2020/07/06/bridging-the-gap-richmond-300-plan-envisions-reconnecting-jackson-ward/', 'Copyright; facts only.'),
+ 'riverfront-reynolds': ('City of Richmond Planning', 'Richmond Riverfront Plan 2012, Reynolds North / Canal Walk, pp. 52-53', 'https://www.rva.gov/sites/default/files/Planning/PDFDocuments/MasterPlan/RiverfrontPlan/Plan/6_Reynolds_North_Canal_Walk.pdf', 'City plan.'),
+ 'tclf-ojrp': ('The Cultural Landscape Foundation', 'One James River Plaza landscape entry', 'https://www.tclf.org/landscapes/one-james-river-plaza', 'Copyright TCLF; facts only.'),
+
 }
 
 # ---------------------------------------------------------------- geometry helpers
@@ -84,6 +95,14 @@ def osm_way(wid):
     for f in d['features']:
         if f['properties']['osm'] == f'way/{wid}':
             return f['geometry']
+    raise KeyError(wid)
+
+def cache_way(wid):
+    for f in ('data/richmond-i195-rocketts/osm.json', 'data/richmond-downtown/osm.json'):
+        for e in json.load(open(os.path.join(REPO, f)))['elements']:
+            if e['type'] == 'way' and e['id'] == wid:
+                cs = [[round(q['lon'], 7), round(q['lat'], 7)] for q in e['geometry']]
+                return {'type': 'Polygon', 'coordinates': [cs]} if cs[0] == cs[-1] else {'type': 'LineString', 'coordinates': cs}
     raise KeyError(wid)
 
 def downtown(fid, key):
@@ -388,6 +407,41 @@ add(id='connection-railroad-tunnel-1867', name='Connection Railroad tunnel (1867
  geometry=None, geometry_source=[], size={}, now='Downtown Expressway corridor.', visible_from_public='no',
  confidence=c('guessed', 'unknown', 'unknown'), sources=['virginiaplaces-cht'],
  open_questions=[{'q': 'Does it appear on Beers 1877 or Baist 1889 atlas plates?', 'record': 'Beers 1877 atlas (LOC g3884rm.gct00070, public domain); Baist 1889 (VCU)'}])
+
+add(id='capitol-and-mcv-steam-tunnels', name='Steam and service tunnels: Capitol Square, state buildings and the MCV campus', kind='utility and pedestrian tunnels',
+ description="A network of tunnels built between 1913 and 1940 links the Capitol, the Executive Mansion, other state buildings and buildings of the medical campus. It carried steam pipes and wiring from a shared plant and doubled as a passage for state workers, doctors, nurses and patients; most of it dates from 1937-1940. It is closed to the public. The MCV Campus Steam Plant still supplies steam to much of the medical campus and to state buildings nearby; in recent work a 30-inch tunnel was bored 15 feet under Leigh Street for steam and condensate lines.",
+ dates={'built': '1913-1940 (most 1937-1940)', 'covered': None, 'altered': 'later additions; new bores (e.g. under Leigh St)', 'abandoned': 'closed to the public', 'rediscovered': None},
+ geometry=None, geometry_source=[ref('vcu-nursing-2023', '', 'no route published')],
+ size={'leigh_bore': {'value': '30-inch tunnel about 15 ft under Leigh Street', 'm': f"{m(2.5)} dia, {m(15)} deep", 'refs': [ref('trc-vcu-steam', '', '"a 30-inch diameter tunnel was bored fifteen feet under Leigh Street"')]}},
+ now='In use for utilities; closed to the public.', visible_from_public='no',
+ confidence=c('unknown (no route published)', 'one measured bore', 'unknown'),
+ sources=['vcu-nursing-2023', 'wtvr-2017-tunnels', 'trc-vcu-steam', 'vcu-maps-steam'],
+ open_questions=[{'q': 'Any published plan of the 1913-1940 network.', 'record': 'Virginia DGS and VCU facilities histories; Library of Virginia DGS records'}],
+ sensitive=True, sensitive_why='Live utilities under the seat of government and a hospital; routes deliberately not sought.')
+
+add(id='byrd-park-reservoir', name='Byrd Park Reservoir (covered finished-water tanks)', kind='covered reservoir',
+ description='Built 1874-1876 to hold water lifted by the canal-driven Pump House, the reservoir now operates as two covered finished-water tanks east of Blanton Avenue. Its roof, about eight acres, is being replaced; water returned to the west basin in 2025. The City gives its capacity as 55 million gallons.',
+ dates={'built': '1874-1876', 'covered': 'roofed; concrete roofs being replaced with aluminum (2020s)', 'altered': 'rehabilitation 2021-', 'abandoned': None, 'rediscovered': None},
+ geometry=cache_way(264469784), geometry_source=[ref('osm', 'way 264469784, man_made=reservoir_covered, "City of Richmond Potable Water Reservoir"', 'outline from the isoscape cache')],
+ size={'volume': {'value': '55 million gallons (City); 50 MG as built (firm page)', 'refs': [ref('dpu-byrd-park', 'project page', '"the 55 million gallon finished water reservoir"'), ref('tylin-byrd-park', '', 'built 1876 as a 50-million-gallon facility; "eight-acre reservoir roof"')]}},
+ now='Roofed tanks in Byrd Park.', visible_from_public='roof and embankments',
+ confidence=c('measured (OSM)', 'unknown', 'measured (City)'), sources=['dpu-byrd-park', 'tylin-byrd-park', 'osm'],
+ open_questions=[{'q': 'Floor depth.', 'record': 'DPU condition assessment (redacted copy posted 2025 on rva.gov)'}],
+ sensitive=True, sensitive_why='Live drinking-water facility.')
+
+add(id='expressway-under-buildings', name='Downtown Expressway under buildings and plazas (beyond Kanawha Plaza)', kind='covered highway',
+ description='Besides Kanawha Plaza, the Downtown Expressway tunnel also runs under the parking deck of the Williams Mullen tower between Ninth and Tenth Streets. Nearby, One James River Plaza (the Dominion Energy headquarters plaza) sits on a parking garage, and Riverfront Plaza has underground parking.',
+ dates={'built': '1970s (expressway opened 1976)', 'covered': '1970s-1980s', 'altered': None, 'abandoned': None, 'rediscovered': None},
+ geometry=None, geometry_source=[ref('osm', 'see kanawha-plaza-deck', '')], size={},
+ now='In use.', visible_from_public='portals', confidence=c('measured (OSM tunnel ways)', 'unknown', 'unknown'),
+ sources=['bizsense-2020-jw', 'tclf-ojrp', 'osm'], open_questions=[])
+
+add(id='13th-street-tunnel-proposal', name='13th Street pedestrian tunnel (proposed) and the half-buried 13th Street bridge', kind='proposed tunnel; buried bridge',
+ description="The City's plans propose a pedestrian tunnel under the Downtown Expressway embankment at 13th Street to reconnect Cary Street to the canal, and uncovering more of the canal near 13th Street, where HAER found two of the 1860 bridge's three arches buried in 1969. The Riverfront Plan gives the Haxall Canal's water as 3 to 5 feet deep and the Kanawha Canal's as 2 to 3 feet. A painted tunnel section of the Canal Walk runs near Virginia and 14th Streets.",
+ dates={'built': 'bridge 1860; tunnel proposed 2012 and 2021', 'covered': 'bridge arches buried by 1969', 'altered': None, 'abandoned': None, 'rediscovered': None},
+ geometry=None, geometry_source=[], size={'canal_depth': {'value': 'Haxall 3-5 ft of water; Kanawha 2-3 ft', 'refs': [ref('riverfront-reynolds', 'p. 53', '"The Haxall Canal water depth fluctuates between three and five feet"')]}},
+ now='Embankment and canal.', visible_from_public='yes', confidence=c('unknown', 'measured (water)', 'unknown'),
+ sources=['city-downtown-nodes', 'riverfront-reynolds', 'haer-va23'], open_questions=[])
 
 # ---------------------------------------------------------------- write
 for f in F:

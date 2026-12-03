@@ -3135,6 +3135,413 @@
    ],
    "sensitive": false,
    "pictures": []
+  },
+  {
+   "id": "capitol-and-mcv-steam-tunnels",
+   "name": "Steam and service tunnels: Capitol Square, state buildings and the MCV campus",
+   "kind": "utility and pedestrian tunnels",
+   "description": "A network of tunnels built between 1913 and 1940 links the Capitol, the Executive Mansion, other state buildings and buildings of the medical campus. It carried steam pipes and wiring from a shared plant and doubled as a passage for state workers, doctors, nurses and patients; most of it dates from 1937-1940. It is closed to the public. The MCV Campus Steam Plant still supplies steam to much of the medical campus and to state buildings nearby; in recent work a 30-inch tunnel was bored 15 feet under Leigh Street for steam and condensate lines.",
+   "dates": {
+    "built": "1913-1940 (most 1937-1940)",
+    "covered": null,
+    "altered": "later additions; new bores (e.g. under Leigh St)",
+    "abandoned": "closed to the public",
+    "rediscovered": null
+   },
+   "geometry": null,
+   "geometry_source": [
+    {
+     "source": "vcu-nursing-2023",
+     "where": "",
+     "quote_or_figure": "no route published"
+    }
+   ],
+   "size": {
+    "leigh_bore": {
+     "value": "30-inch tunnel about 15 ft under Leigh Street",
+     "m": "0.8 dia, 4.6 deep",
+     "refs": [
+      {
+       "source": "trc-vcu-steam",
+       "where": "",
+       "quote_or_figure": "\"a 30-inch diameter tunnel was bored fifteen feet under Leigh Street\""
+      }
+     ]
+    }
+   },
+   "now": "In use for utilities; closed to the public.",
+   "visible_from_public": "no",
+   "confidence": {
+    "location": "unknown (no route published)",
+    "depth": "one measured bore",
+    "dimensions": "unknown"
+   },
+   "sources": [
+    {
+     "id": "vcu-nursing-2023",
+     "holder": "VCU School of Nursing",
+     "citation": "\"Beneath these crowded streets,\" VCU School of Nursing news, July 12, 2023",
+     "url": "https://blogs.vcu.edu/nursing/2023/07/12/beneath-these-crowded-streets/",
+     "accessed": "2026-12-03",
+     "rights": "University page; its photos are not for reuse without asking."
+    },
+    {
+     "id": "wtvr-2017-tunnels",
+     "holder": "WTVR CBS 6",
+     "citation": "\"Discover the long and storied history of the Capitol Square tunnel,\" June 8, 2017",
+     "url": "https://wtvr.com/2017/06/08/capitol-square-tunnel",
+     "accessed": "2026-12-03",
+     "rights": "Copyright; facts only."
+    },
+    {
+     "id": "trc-vcu-steam",
+     "holder": "TRC Companies",
+     "citation": "VCU Adult Outpatient Pavilion project page",
+     "url": "https://trccompanies.com/projects/vcu-adult-outpatient-pavilion-project",
+     "accessed": "2026-12-03",
+     "rights": "Contractor page; facts only."
+    },
+    {
+     "id": "vcu-maps-steam",
+     "holder": "VCU",
+     "citation": "VCU maps: MCV Campus Steam Plant",
+     "url": "https://www.maps.vcu.edu/mcv/steamplant/index.html",
+     "accessed": "2026-12-03",
+     "rights": "University page."
+    }
+   ],
+   "open_questions": [
+    {
+     "q": "Any published plan of the 1913-1940 network.",
+     "record": "Virginia DGS and VCU facilities histories; Library of Virginia DGS records"
+    }
+   ],
+   "sensitive": true,
+   "sensitive_why": "Live utilities under the seat of government and a hospital; routes deliberately not sought.",
+   "pictures": []
+  },
+  {
+   "id": "byrd-park-reservoir",
+   "name": "Byrd Park Reservoir (covered finished-water tanks)",
+   "kind": "covered reservoir",
+   "description": "Built 1874-1876 to hold water lifted by the canal-driven Pump House, the reservoir now operates as two covered finished-water tanks east of Blanton Avenue. Its roof, about eight acres, is being replaced; water returned to the west basin in 2025. The City gives its capacity as 55 million gallons.",
+   "dates": {
+    "built": "1874-1876",
+    "covered": "roofed; concrete roofs being replaced with aluminum (2020s)",
+    "altered": "rehabilitation 2021-",
+    "abandoned": null,
+    "rediscovered": null
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.4777991,
+       37.5458138
+      ],
+      [
+       -77.4778405,
+       37.5458485
+      ],
+      [
+       -77.4779011,
+       37.54587
+      ],
+      [
+       -77.4791534,
+       37.546052
+      ],
+      [
+       -77.479187,
+       37.5458987
+      ],
+      [
+       -77.4792374,
+       37.5459059
+      ],
+      [
+       -77.4792023,
+       37.5460606
+      ],
+      [
+       -77.4804324,
+       37.5462379
+      ],
+      [
+       -77.4805008,
+       37.5462341
+      ],
+      [
+       -77.4805693,
+       37.5462149
+      ],
+      [
+       -77.4806226,
+       37.5461762
+      ],
+      [
+       -77.4806563,
+       37.5461239
+      ],
+      [
+       -77.4808559,
+       37.5452476
+      ],
+      [
+       -77.4808551,
+       37.5451987
+      ],
+      [
+       -77.480835,
+       37.5451499
+      ],
+      [
+       -77.4807947,
+       37.5451135
+      ],
+      [
+       -77.4807346,
+       37.5450842
+      ],
+      [
+       -77.4794745,
+       37.5448967
+      ],
+      [
+       -77.4794336,
+       37.5450664
+      ],
+      [
+       -77.4793773,
+       37.5450578
+      ],
+      [
+       -77.4794178,
+       37.5448861
+      ],
+      [
+       -77.4781536,
+       37.5447056
+      ],
+      [
+       -77.4780852,
+       37.5447154
+      ],
+      [
+       -77.4780318,
+       37.5447405
+      ],
+      [
+       -77.4779839,
+       37.5447801
+      ],
+      [
+       -77.4779596,
+       37.5448315
+      ],
+      [
+       -77.4777555,
+       37.5457122
+      ],
+      [
+       -77.4777663,
+       37.5457674
+      ],
+      [
+       -77.4777991,
+       37.5458138
+      ]
+     ]
+    ]
+   },
+   "geometry_source": [
+    {
+     "source": "osm",
+     "where": "way 264469784, man_made=reservoir_covered, \"City of Richmond Potable Water Reservoir\"",
+     "quote_or_figure": "outline from the isoscape cache"
+    }
+   ],
+   "size": {
+    "volume": {
+     "value": "55 million gallons (City); 50 MG as built (firm page)",
+     "refs": [
+      {
+       "source": "dpu-byrd-park",
+       "where": "project page",
+       "quote_or_figure": "\"the 55 million gallon finished water reservoir\""
+      },
+      {
+       "source": "tylin-byrd-park",
+       "where": "",
+       "quote_or_figure": "built 1876 as a 50-million-gallon facility; \"eight-acre reservoir roof\""
+      }
+     ]
+    }
+   },
+   "now": "Roofed tanks in Byrd Park.",
+   "visible_from_public": "roof and embankments",
+   "confidence": {
+    "location": "measured (OSM)",
+    "depth": "unknown",
+    "dimensions": "measured (City)"
+   },
+   "sources": [
+    {
+     "id": "dpu-byrd-park",
+     "holder": "City of Richmond DPU",
+     "citation": "Byrd Park Reservoir Rehabilitation Project page (rva.gov/node/5521) and news release on water returning to the west basin",
+     "url": "https://www.rva.gov/node/5521",
+     "accessed": "2026-12-03",
+     "rights": "City pages; no license stated."
+    },
+    {
+     "id": "tylin-byrd-park",
+     "holder": "TYLin (Greeley and Hansen)",
+     "citation": "Byrd Park Reservoir project page",
+     "url": "https://c-4310-20160525-www-tylin-com.i.icims.com/ar/node/1048",
+     "accessed": "2026-12-03",
+     "rights": "Firm page; facts only."
+    },
+    {
+     "id": "osm",
+     "holder": "OpenStreetMap contributors",
+     "citation": "OpenStreetMap, ways cited by id (from isoscape caches data/richmond-downtown and data/richmond-i195-rocketts)",
+     "url": "https://www.openstreetmap.org/",
+     "accessed": "2026-12-03",
+     "rights": "ODbL 1.0; credit \"(c) OpenStreetMap contributors\"."
+    }
+   ],
+   "open_questions": [
+    {
+     "q": "Floor depth.",
+     "record": "DPU condition assessment (redacted copy posted 2025 on rva.gov)"
+    }
+   ],
+   "sensitive": true,
+   "sensitive_why": "Live drinking-water facility.",
+   "pictures": []
+  },
+  {
+   "id": "expressway-under-buildings",
+   "name": "Downtown Expressway under buildings and plazas (beyond Kanawha Plaza)",
+   "kind": "covered highway",
+   "description": "Besides Kanawha Plaza, the Downtown Expressway tunnel also runs under the parking deck of the Williams Mullen tower between Ninth and Tenth Streets. Nearby, One James River Plaza (the Dominion Energy headquarters plaza) sits on a parking garage, and Riverfront Plaza has underground parking.",
+   "dates": {
+    "built": "1970s (expressway opened 1976)",
+    "covered": "1970s-1980s",
+    "altered": null,
+    "abandoned": null,
+    "rediscovered": null
+   },
+   "geometry": null,
+   "geometry_source": [
+    {
+     "source": "osm",
+     "where": "see kanawha-plaza-deck",
+     "quote_or_figure": ""
+    }
+   ],
+   "size": {},
+   "now": "In use.",
+   "visible_from_public": "portals",
+   "confidence": {
+    "location": "measured (OSM tunnel ways)",
+    "depth": "unknown",
+    "dimensions": "unknown"
+   },
+   "sources": [
+    {
+     "id": "bizsense-2020-jw",
+     "holder": "Richmond BizSense",
+     "citation": "\"Bridging the gap: Richmond 300 plan envisions reconnecting Jackson Ward,\" July 6, 2020",
+     "url": "https://richmondbizsense.com/2020/07/06/bridging-the-gap-richmond-300-plan-envisions-reconnecting-jackson-ward/",
+     "accessed": "2026-12-03",
+     "rights": "Copyright; facts only."
+    },
+    {
+     "id": "tclf-ojrp",
+     "holder": "The Cultural Landscape Foundation",
+     "citation": "One James River Plaza landscape entry",
+     "url": "https://www.tclf.org/landscapes/one-james-river-plaza",
+     "accessed": "2026-12-03",
+     "rights": "Copyright TCLF; facts only."
+    },
+    {
+     "id": "osm",
+     "holder": "OpenStreetMap contributors",
+     "citation": "OpenStreetMap, ways cited by id (from isoscape caches data/richmond-downtown and data/richmond-i195-rocketts)",
+     "url": "https://www.openstreetmap.org/",
+     "accessed": "2026-12-03",
+     "rights": "ODbL 1.0; credit \"(c) OpenStreetMap contributors\"."
+    }
+   ],
+   "open_questions": [],
+   "sensitive": false,
+   "pictures": []
+  },
+  {
+   "id": "13th-street-tunnel-proposal",
+   "name": "13th Street pedestrian tunnel (proposed) and the half-buried 13th Street bridge",
+   "kind": "proposed tunnel; buried bridge",
+   "description": "The City's plans propose a pedestrian tunnel under the Downtown Expressway embankment at 13th Street to reconnect Cary Street to the canal, and uncovering more of the canal near 13th Street, where HAER found two of the 1860 bridge's three arches buried in 1969. The Riverfront Plan gives the Haxall Canal's water as 3 to 5 feet deep and the Kanawha Canal's as 2 to 3 feet. A painted tunnel section of the Canal Walk runs near Virginia and 14th Streets.",
+   "dates": {
+    "built": "bridge 1860; tunnel proposed 2012 and 2021",
+    "covered": "bridge arches buried by 1969",
+    "altered": null,
+    "abandoned": null,
+    "rediscovered": null
+   },
+   "geometry": null,
+   "geometry_source": [],
+   "size": {
+    "canal_depth": {
+     "value": "Haxall 3-5 ft of water; Kanawha 2-3 ft",
+     "refs": [
+      {
+       "source": "riverfront-reynolds",
+       "where": "p. 53",
+       "quote_or_figure": "\"The Haxall Canal water depth fluctuates between three and five feet\""
+      }
+     ]
+    }
+   },
+   "now": "Embankment and canal.",
+   "visible_from_public": "yes",
+   "confidence": {
+    "location": "unknown",
+    "depth": "measured (water)",
+    "dimensions": "unknown"
+   },
+   "sources": [
+    {
+     "id": "city-downtown-nodes",
+     "holder": "City of Richmond Planning (Richmond 300)",
+     "citation": "Richmond 300, Downtown Nodes",
+     "url": "https://www.rva.gov/sites/default/files/2021-03/Downtown%20Nodes.pdf",
+     "accessed": "2026-12-03",
+     "rights": "City plan."
+    },
+    {
+     "id": "riverfront-reynolds",
+     "holder": "City of Richmond Planning",
+     "citation": "Richmond Riverfront Plan 2012, Reynolds North / Canal Walk, pp. 52-53",
+     "url": "https://www.rva.gov/sites/default/files/Planning/PDFDocuments/MasterPlan/RiverfrontPlan/Plan/6_Reynolds_North_Canal_Walk.pdf",
+     "accessed": "2026-12-03",
+     "rights": "City plan."
+    },
+    {
+     "id": "haer-va23",
+     "holder": "Library of Congress / National Park Service (HAER)",
+     "citation": "Historic American Engineering Record VA-23, James River and Kanawha Canal Locks 1-5 (Tidewater Connection Locks): data pages (Fishburne and Hill, May 9, 1969) and 8 measured drawings (Prycer and Steenhusen, 1971)",
+     "url": "https://www.loc.gov/item/va0894/",
+     "accessed": "2026-12-03",
+     "rights": "US government work, public domain; LOC: no known restrictions. Drawings may be reproduced with credit."
+    }
+   ],
+   "open_questions": [],
+   "sensitive": false,
+   "pictures": []
   }
  ]
 }

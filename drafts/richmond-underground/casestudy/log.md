@@ -71,3 +71,19 @@ Chris's written brief; Chris was offline and was asked nothing.
 - `board.py page` was run and then reverted: pages/board.md on main was stale (last written
   November 26), so regenerating it pulled in other entries' changes too. Left for the
   coordinator to regenerate on main.
+
+### 05. Review map: "total coverage" (15:47 to about 16:05) · `2026-12-03-05-review-map/`
+
+- **15:47, Chris:** "We want total coverage. I want to see it all visually, then we can work to
+  redacts things I may not want published as final. Everything we're doing here is from public
+  sources."
+- Taken as: show every layer, including the two held back (the City tunnel layer's shaft and
+  structure entities; Virginia Energy's 842 raw mine points), and add a redaction preview.
+  Both raw files are now in `research/data/` with a note.
+- A short extra research pass added four features (28 in all): the 1913-1940 steam and
+  service tunnels under Capitol Square and the MCV campus (no route sought), the Byrd Park
+  Reservoir, the expressway under buildings, the 13th Street tunnel proposal and buried bridge.
+- `map/index.html` (Leaflet from cdnjs, no tiles; basemap drawn from isoscape's OSM caches and
+  USGS NHD), built by `research/tools/build_map_data.py` into `map/template.html`. Checked in a
+  headless browser: no console errors; three screenshots kept here (round 1). Published as a
+  private artifact for Chris.

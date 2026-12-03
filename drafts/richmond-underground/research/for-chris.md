@@ -50,12 +50,12 @@ was sent to anyone; every "ask" below is yours to make or not.
       the sewer date.
    Recommendation: (a) now; (b) to (e) only if a form is chosen that needs depth.
 
-8. ⚠ **Use the Hampton/McCloy tunnel line the City publishes?**
+8. ⚠ **Use the Hampton/McCloy tunnel line the City publishes?** *(Chris, Dec. 3, 15:47: show everything for review, redact later. The review map now shows the full City layer, shafts included.)*
    Recommendation: yes for its centerline only, as the City publishes it, and no shaft or
    structure positions (already dropped from the data). Reason: live infrastructure; the line
    alone tells the story.
 
-9. ⚠ **The coal basin: show old shafts as points?**
+9. ⚠ **The coal basin: show old shafts as points?** *(Same answer: all 842 raw points are on the review map, behind the redaction toggle.)*
    Recommendation: no precise points; use the 0.02-degree density grid (already made), plus
    the named shafts' depths as a diagram. Reason: many inventory points are open vertical
    openings on private land; you know that country, so you may judge some named, reclaimed
