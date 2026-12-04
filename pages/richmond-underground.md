@@ -4,6 +4,7 @@ deck: Everything the research has found so far, from public records, that was bu
 order: 100
 unlisted: true
 shop: false
+social: richmond-underground-social.jpg
 images: link
 ---
 

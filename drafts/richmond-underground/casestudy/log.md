@@ -186,3 +186,9 @@ Folder: `2026-12-04-09-options-d-h/`
 
 - Chris, 13:38: he wants a "research preview / request for input" post with the ISOSCAPE-PROMO session ("Do other people have sources? ... What do you know about?").
 - The planning session wrote `drafts/richmond-underground/HANDOFF-promo.md` (copied to `ISO-TEST/_xfer/HANDOFF-richmond-underground-promo.md`): what the research has, the gaps a post can ask about, five decisions that are his (where the post sends people, how replies come in, channels, figures, credit), and the rules that bind it. Nothing was posted or sent.
+
+## Step 12, December 4, 2026: the page becomes a research preview
+
+- The promo session's return handoff (`ISO-TEST/_xfer/HANDOFF-richmond-underground-promo-return.md`) records Chris's answers: the Threads post links the existing page; four page edits (title, deck, about box, a "What would help" section with the grouped asks). Chris in the planning session, 14:02: "go".
+- Edited `tools/stories/richmond-underground/story.md`, regenerated the page with `page.py` (28 features, 63 sources), 312 tests pass. Previewed on cf-preview, then pushed live. The page stays unlisted and `noindex`.
+- Added a link-preview image (`pages/richmond-underground-social.jpg`, cut from the iso-block figure, the post's lead image): before this the page's card showed the 1925 downtown map, and Reply 1 of the thread relies on the card.
