@@ -1,7 +1,7 @@
 # Handoff: publish Richmond Underground and the figure index
 
 From the research session (cloud, read-only clone) to the isoscape session that can push.
-Written December 4, 2026, 07:30 ET. Chris's words, 07:29: "publish it". The research brief
+Written December 4, 2026, 07:30 ET. Chris's words, 07:29: "publish it"; 07:34: no redaction now, unlisted but public. The research brief
 (December 3) said "do not publish anything to the site"; this request from Chris replaces that
 for this work. Everything else in the brief still holds.
 
@@ -38,31 +38,24 @@ for this work. Everything else in the brief still holds.
    `drafts/richmond-underground/research/`. Front matter: `unlisted: true`, `shop: false`,
    `images: link`. Unlisted keeps it out of the nav and sitemap but it opens at its address.
 
-## Confirm with Chris before pushing anything
+## Chris's decisions (December 4, 07:34)
 
-Ask these first. None of the answers can be assumed from the research session:
+- **Publish both** the figure index and the page.
+- **No redaction at this phase.** The page goes out as it stands, sensitive items included
+  (the raw coal-basin points, the Hampton/McCloy layer, the burial grounds, the East Marshall
+  Street Well, Lumpkin's Jail, the Church Hill Tunnel). The flags in
+  `drafts/richmond-underground/research/for-chris.md` stay for a later phase.
+- **Unlisted but public.** Keep `unlisted: true`: no nav, no sitemap, `noindex`, but anyone with
+  the link can open it. Do not remove the line and do not link the page from anywhere.
+- Keep the page's wording as it is (its "research review" framing included) unless Chris asks
+  otherwise.
 
-1. **Scope.** Figure index only, the page too, or both? To `cf-preview` first (recommended),
-   then `cloudflare`?
-2. **Listed or unlisted.** The page's deck says "A review page for Chris; not for publication"
-   and its About box says it is a research review. If it goes out as a public piece, those words,
-   the "research review" title and the option-by-option "Seeing below the surface" section need
-   rewriting. If it stays unlisted (reachable by link only), they can stay.
-3. **The redaction pass has not happened.** Chris asked for total coverage on December 3 so he
-   could redact before anything was final. Still on the page now, each flagged in
-   `drafts/richmond-underground/research/for-chris.md`:
-   - the coal-basin figure (`richmond-underground-coal-basin.webp`): the state's raw abandoned-mine
-     points, many of them open shafts on private land (for-chris item 9 recommends the density
-     grid instead);
-   - the Hampton/McCloy tunnel as the City publishes it (item 8);
-   - the Burial Ground for Negroes, the Shockoe Hill African Burying Ground, the East Marshall
-     Street Well and Lumpkin's Jail (items 2 to 4: wording, outlines, whether they appear);
-   - the Church Hill Tunnel, with men's remains presumed inside (item 5).
-   An unlisted page is still public to anyone with the link. Do not push the page until Chris has
-   decided these, or has said in so many words to publish it as it stands.
-4. **Main.** The README's publish steps build from an up-to-date `main`. The brief said not to
-   merge the research branch to main. Ask whether to merge `site/figure-index` (and, if the page
-   goes, the page and its figures) to main, or to build the site from the branch.
+## One thing to ask before merging
+
+The README builds the site from an up-to-date `main`; the research brief said not to merge the
+research branch to main. Ask Chris which he wants: merge `site/figure-index` and the research
+branch (or only the page, its figures and the board entry) to main, or build the site from the
+research branch without merging. Push `cf-preview` first either way.
 
 ## Publishing (README, "Publishing the site")
 
@@ -79,7 +72,7 @@ From an up-to-date checkout with `cloudflare` beside it (`../isoscape-site`):
    already had figures), desktop and phone width.
 6. In `../isoscape-site`, `git status` should show only the intended changes. Push `cf-preview`
    first; look at `https://cf-preview.isoscape.pages.dev/p/richmond-underground.html`; then
-   `cloudflare` when Chris says so. Then `previews.py https://isoscape.chrisbusse.com/`.
+   `cloudflare` once it looks right there. Then `previews.py https://isoscape.chrisbusse.com/`.
 7. Rerun `tools/site/forward.py` if a new page was added (the old-address forwards).
 8. Update the board (`tools/release/board.py`) and add a step to
    `drafts/richmond-underground/casestudy/log.md` (a new step, never over the last one) and to
