@@ -1,0 +1,48 @@
+{
+ "title": "Church Hill Tunnel, west end: engine test (research)",
+ "data": "richmond-i195-rocketts",
+ "center": [
+  -77.4219726,
+  37.5348785
+ ],
+ "width": 420.0,
+ "depth": 220.0,
+ "bearing": 231.3,
+ "snap": false,
+ "scale": 4,
+ "squash": 0.55,
+ "exaggeration": 1.0,
+ "slab": 0,
+ "palette": "paper",
+ "minBuildingArea": 12,
+ "dots": "none",
+ "terrain": {
+  "exaggeration": 1.0,
+  "cell": 2,
+  "contour": 0,
+  "majorEvery": 5,
+  "demResolution": 1,
+  "shade": 0
+ },
+ "time": {
+  "history": "history/richmond-underground-test.json"
+ },
+ "cutaway": {
+  "through": [
+   -77.4219726,
+   37.5348785
+  ],
+  "bearing": 141.3,
+  "remove": "right",
+  "parts": "ug-",
+  "section": {
+   "from": -200,
+   "to": 200,
+   "beyond": 10,
+   "other": 20,
+   "scale": 4,
+   "earth": 20,
+   "squareEarth": true
+  }
+ }
+}

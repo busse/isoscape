@@ -148,3 +148,28 @@ Chris's written brief; Chris was offline and was asked nothing.
   where the inferred rail lies only about 8 m (26 ft) under the ground.
 - Stale text fixed: the FEMA profiles no longer offered as a source of the sewer inverts.
 - Preview round 3 at `ISO-TEST/_preview/richmond-underground-r3/`.
+
+## 09. Options D to H drawn or tried (2026-12-04)
+
+Folder: `2026-12-04-09-options-d-h/`
+
+- **07:08, Chris:** "are you able to add any of D-H? Also, I would like a new feature for articles:
+  ... an image gallery preview lightbox of all figures (a figure index?) in the article."
+- The figure index is a site change, on its own branch `site/figure-index` (log in
+  `drafts/site-figure-index/`), merged into this branch so the preview shows it. The underground
+  page gets it automatically (14 figures); `page-top-figure-index.png` is the top of the page.
+- `options.py` draws E to H in the certainty grammar, every number from features.json:
+  **E** the block cut along A-A' (section on the front face); **F** downtown in depth slices, with
+  a bottom slice for everything that has no published depth; **G** section A-A' for 1800, 1886,
+  1925, 1960 and today, earlier ground lowered only where DHR measured fill; **H** the city's
+  depths beside the coal shafts on one scale, no shaft locations.
+- Rounds: H r1 labels collided and the Gayton slope drawn as a slant read as a shaft; r2 uses
+  leader labels and a hatched bar called a slope. F r1 left several items unlabeled; r2 labels
+  each at its first slice. E's tunnel label moved onto the face beside the tunnel.
+- **D tried, time-boxed.** The tunnel's first 380 m as 18 parts in a test history file
+  (`richmond-underground-test.json`, `regions/richmond-underground-tunnel-test.json`, both kept
+  here, removed from the tree). The engine drew them as solids standing on the map
+  (`option-d-engine-test.png`): it draws the ground as a flat plan under every part and cannot
+  open it, and `section.ts` skips parts that carry an elevation. Using the engine for buried
+  things needs a see-through or cut ground: a site decision for Chris, recorded on the page.
+- Preview round 4 at `ISO-TEST/_preview/richmond-underground-r4/`.

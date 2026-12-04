@@ -113,15 +113,59 @@ Every depth the record gives, on one scale, with the coal shafts beside it at th
 map, but the quickest way to see what is known and what is not.
 :::
 
-### Other options, not yet drawn
+### Option E: the block cut open along A-A'
 
-| Option | How it would be drawn | What it needs | What it cannot show |
-|---|---|---|---|
-| D. isoscape's own cutaway with buried parts | The cutaway engine already cuts through earth (`section.earth`, `squareEarth`) and models parts with a bottom `elevation` and a top `upTo`. Buried things would be parts in a history file, below the ground. | A depth for every part; convex pieces for the tunnel and sewers; a style for the curtain. | Anything without a depth, except as a curtain. |
-| E. The block cut along A-A' | Option B with its front face on the section line, so the section's bands stand on the cut. | Nothing new. | Depth away from the cut. |
-| F. Exploded depth layers | The plan lifted into slices (the street, 0-10 ft, 10-30 ft, 30-60 ft, deeper), stacked in isometric, each slice holding what lies at that depth. | A depth band for each thing; unknowns go on a slice of their own. | Exact depths within a slice. |
-| G. A dated section | Section A-A' drawn for 1800, 1886, 1925, 1960 and today: the creek open, culverted, filled, the interstate built. | The fill estimate and the sewer dates settled. | The burial ground's extent. |
-| H. Coal shafts as a diagram | Shafts and slopes drawn to scale in elevation, the city's tallest building beside them for size. | The shaft list (in hand). | Where the shafts are, deliberately (sensitive). |
+::: figure wide
+![The isometric block of Option B cut along section A-A', so the front face of the tan block is the section itself: the hatched Capitol extension at the left, the blue fading curtain of the Shockoe sewers, stacked bands of fill with the purple old-ground band in the valley, and a small hatched orange box where the Church Hill Tunnel crosses the cut; behind the face, the ground as a light mesh](richmond-underground-cut-block.webp)
+
+Option B with its front face on the section line, so the section's bands stand on the cut and
+the ground runs back from it. Depth reads as well as in Option A, and place reads better, but
+only along the cut: everything behind the face is still seen from above.
+:::
+
+### Option F: exploded depth slices
+
+::: figure wide
+![Six stacked slices of downtown Richmond drawn in oblique plan: the street, 0 to 10 feet, 10 to 30 feet, 30 to 60 feet, deeper than 60 feet, and a last slice for things with no published depth. Each slice holds numbered dots and lines for what lies at that depth; the Church Hill Tunnel's dashed orange line appears in the three deepest; the bottom slice holds the Shockoe sewers, the Great Basin and the expressway decks](richmond-underground-layers.webp)
+
+The plan lifted into slices, each holding what the record places at that depth. A thing that
+spans depths appears in each slice it reaches. The bottom slice is the honest part: it holds
+everything with no published depth, rather than putting it at a guessed one. Exact depth within a
+slice is lost.
+:::
+
+### Option G: one section through time
+
+::: figure wide
+![Five copies of section A-A' stacked for 1800, 1886, 1925, 1960 and today. In 1800 and 1886 the valley floor is drawn lower where DHR measured the fill and Shockoe Creek runs open; by 1925 the creek is in its sewers, drawn as a fading curtain, and fill stands on the old floor; in 1960 more fill carries I-95; the Church Hill Tunnel appears from 1886, caved in 1925 and sealed afterward](richmond-underground-dated-section.webp)
+
+The same cut drawn for five years. Only today's ground is measured; earlier ground is changed only
+where DHR measured the fill, and elsewhere today's ground stands in, dotted. It tells the valley's
+story (open creek, sewers, fill, interstate) better than any single view, but each earlier panel
+rests on fewer measurements than the last.
+:::
+
+### Option H: how deep Richmond goes
+
+::: figure wide
+![A chart of depth below the surface to 1,000 feet: on the left, short bars for the city's buried things from Lumpkin's Jail at 15 feet to the Church Hill Tunnel's rail at about 82 feet; on the right, dark bars for coal shafts west of the city from 228 to 935 feet, and a hatched bar for the Gayton slope reaching 900 feet](richmond-underground-shafts.webp)
+
+The city's depths and the coal basin's on one scale: everything under downtown fits in the top
+tenth of the deepest shaft. Where the shafts are is deliberately not shown. Widths mean nothing.
+:::
+
+### Option D: isoscape's own cutaway engine (tried; needs engine work)
+
+::: figure wide
+![A test render from isoscape's cutaway engine of the Church Hill Tunnel's west end: instead of lying under the ground, the tunnel's pieces stand on the map as a long wall of boxes with orange tops beside Libby Hill Park](richmond-underground-engine-test.webp)
+
+A time-boxed test: the tunnel's first 380 m as 18 parts in a history file, each with a bottom
+`elevation` and top `upTo` at the inferred rail level. The engine drew them as solids standing on
+the map, because it draws the ground as a flat plan under every part and has no way yet to open
+the ground or show a part through it; the section view also skips parts that carry an elevation.
+To use the engine for this, it would need a see-through or cut-away ground and a rule for drawing
+parts below it. That is a site change for Chris to decide, not something for this branch.
+:::
 
 ## Possible forms (none chosen)
 

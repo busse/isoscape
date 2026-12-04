@@ -114,5 +114,67 @@
    "drafts/richmond-underground/research/features.json": "see git",
    "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
   }
+ },
+ {
+  "file": "pages/richmond-underground-cut-block-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-cut-block.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-layers-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-layers.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-dated-section-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-dated-section.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-shafts-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-shafts.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-engine-test.webp",
+  "inputs": {
+   "isoscape cutaway engine (node bin/isoscape.js build)": "test region and history kept in drafts/richmond-underground/casestudy/2026-12-04-09-options-d-h/"
+  }
  }
 ]
