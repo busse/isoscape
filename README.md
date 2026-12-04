@@ -376,6 +376,11 @@ page sets `images: link`, below):
   which `tools/pdf/story_pdf.py` makes (see "Story PDFs"); `isoscape explorer` warns when a page
   asks for them and they are missing from `<out>/p/`. For a story, set it in
   `tools/stories/<story>/story.md` and rerun `page.py`.
+- A page with three figures or more opens with a **figure index** under its deck (and its PDF
+  line): a scrolling strip of every figure's thumbnail, numbered, each opening that figure in the
+  lightbox, and "All N figures", which opens the lightbox's grid. The script fills it from the
+  page's own figures (so inlined pictures are not repeated in the HTML); without script it stays
+  hidden. `figureIndex: false` leaves it out; `figureIndex: true` adds it to a page with fewer.
 - `series: <region>` makes the page a dated series' own page (`src/through-time.ts`), the front
   door for visitors that the build viewer is not. The explorer widens the page and puts the
   series' view before its first `##` heading: one year at a time, from the builds' light

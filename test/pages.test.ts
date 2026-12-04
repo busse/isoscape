@@ -141,3 +141,19 @@ test('images: link makes the explorer link a page\'s images as their copies in p
   assert.match(compilePage(body, 'f.md', (n) => files[n] ?? null).html, /src="data:image\/webp;base64,/)
   assert.match(compilePage('---\nimages: link\n---\n' + body, 'f.md', (n) => files[n] ?? null, undefined, { imageHref: (n) => n }).html, /<img src="b\.webp"/)
 })
+
+test('a page with three figures gets a figure index under its deck; figureIndex turns it off or on', () => {
+  const png = Buffer.from('89504e470d0a1a0a0000000d4948445200000001000000010806000000', 'hex')
+  const fig = (n: number) => `::: figure\n![pic ${n}](p${n}.png)\n\nCaption ${n}.\n:::\n`
+  const read = (name: string) => (/^p\d\.png$/.test(name) ? png : null)
+  const src = (fm: string, k: number) => `---\ndeck: The deck.\n${fm}---\n# Title\n\nWords.\n\n` + Array.from({ length: k }, (_, i) => fig(i + 1)).join('\n')
+  const three = compilePage(src('', 3), 'a.md', read).html
+  assert.match(three, /<p class="deck">The deck\.<\/p>\n<nav class="fig-index" data-figure-index hidden/)
+  assert.match(three, /All 3 figures/)
+  assert.ok(three.indexOf('fig-index') < three.indexOf('Words.'), 'the index comes before the text')
+  assert.doesNotMatch(compilePage(src('', 2), 'b.md', read).html, /fig-index/)
+  assert.doesNotMatch(compilePage(src('figureIndex: false\n', 3), 'c.md', read).html, /fig-index/)
+  assert.match(compilePage(src('figureIndex: true\n', 1), 'd.md', read).html, /All 1 figure</)
+  const pdf = compilePage(src('pdf: true\n', 3), 'e.md', read).html
+  assert.ok(pdf.indexOf('pdf-links') < pdf.indexOf('fig-index'), 'the index sits under the PDF line')
+})

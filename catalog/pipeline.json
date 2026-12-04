@@ -1,7 +1,7 @@
 {
  "about": "The production board: one entry per design or piece of work. The scheme is README \"Stages and the board\"; edit it with `tools/release/board.py set`; `board.py check` validates it.",
  "scheme": "README.md#stages-and-the-board",
- "updated": "2026-11-26",
+ "updated": "2026-12-04",
  "sources": "backfilled November 18, 2026 from catalog/plates.json, releases/ (latest record per design) and the storefront (https://chrisbusse.com/products.json: 39 products live). Orders are \"unknown\" until the store's orders.py has been run.",
  "items": {
   "broad-street-1943-01-ay-tower": {
@@ -3699,6 +3699,32 @@
    "links": [],
    "log": [
     "2026-11-26: rough draft -> in work"
+   ]
+  },
+  "site-figure-index": {
+   "title": "Figure index at the top of articles",
+   "plate": null,
+   "kind": "site",
+   "stage": "owner test",
+   "status": "active",
+   "asset_version": null,
+   "published_version": null,
+   "live_version": null,
+   "on_sale": false,
+   "orders": null,
+   "rounds": 0,
+   "waiting_on": "owner",
+   "decision": "Try the figure strip under the deck on a few pages in the local preview (floods, Jackson Ward, a cutaway page) on desktop and phone. It appears on every page with three figures or more; say whether that default is right, then merge.",
+   "accepted_faults": [],
+   "planned_edition": null,
+   "last_inspected": null,
+   "branch": "site/figure-index",
+   "worktree": null,
+   "links": [
+    "drafts/site-figure-index/log.md"
+   ],
+   "log": [
+    "2026-12-04: built and tested; waiting on the owner test"
    ]
   }
  }
