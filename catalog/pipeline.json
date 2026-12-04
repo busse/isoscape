@@ -3728,13 +3728,14 @@
    "log": [
     "2026-12-03: research started (brief from the owner)",
     "2026-12-04: review page pages/richmond-underground.md (unlisted) replaces the artifact map"
-   ]
+   ],
+   "note": "Review page published unlisted on December 4, 2026 by Chris's decision (no redaction at this phase; noindex, out of nav and sitemap): https://isoscape.chrisbusse.com/p/richmond-underground. Sensitive-item flags in research/for-chris.md stay open for a later phase."
   },
   "site-figure-index": {
    "title": "Figure index at the top of articles",
    "plate": null,
    "kind": "site",
-   "stage": "owner test",
+   "stage": "live",
    "status": "active",
    "asset_version": null,
    "published_version": null,
@@ -3753,8 +3754,10 @@
     "drafts/site-figure-index/log.md"
    ],
    "log": [
-    "2026-12-04: built and tested; waiting on the owner test"
-   ]
+    "2026-12-04: built and tested; waiting on the owner test",
+    "2026-12-04: owner test -> live"
+   ],
+   "note": "Live December 4, 2026 (site commit 61e9a3e): the figure strip and All N figures button on every story page with three or more figures."
   },
   "site-claude-is-a-tool-sweep": {
    "title": "Sweep the site, README and stories for wording that treats Claude as a person",

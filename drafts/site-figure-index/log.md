@@ -20,3 +20,7 @@
 - Effect on published pages once merged: every page with three figures or more gains the strip
   (floods, Jackson Ward, redlining, dollar stores, the tutorials, cutaway pages). That is the
   owner-test decision.
+
+## December 4, 2026: live
+
+- Chris asked for the figure index to be published. Merged to main and published with the Richmond Underground page (site commit 61e9a3e). Checked on the floods page at phone width (`published-floods-phone.jpg`): the strip and "All 16 figures" show under the deck. Board: `site-figure-index` is live.

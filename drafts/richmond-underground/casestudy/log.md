@@ -173,3 +173,11 @@ Folder: `2026-12-04-09-options-d-h/`
   open it, and `section.ts` skips parts that carry an elevation. Using the engine for buried
   things needs a see-through or cut ground: a site decision for Chris, recorded on the page.
 - Preview round 4 at `ISO-TEST/_preview/richmond-underground-r4/`.
+
+## Step 10, December 4, 2026: published, unlisted (`2026-12-04-10-publish/`)
+
+- Chris, 08:12: "Publish the figure index and the page as they stand: no redaction, page stays unlisted (public by link only)." On main he chose: merge both branches, hold the Annual companion.
+- The planning session fetched the bundle, merged `site/figure-index` and `research/richmond-underground` onto origin/main (312 tests pass, typecheck clean), and pushed main and both branches. The Annual's companion commits stay on the local branch `hold/annual-companion`, unpushed.
+- Site: built from the merged main onto a clean copy of the live branch, checked with `previews.py` (0 problems), looked at the page and the floods page at 1280 and 390 px, pushed `cf-preview`, checked it, then pushed `cloudflare` (site commit 61e9a3e).
+- Live: https://isoscape.chrisbusse.com/p/richmond-underground (200; `noindex`; absent from the sitemap and the nav; "All 14 figures" present). `previews.py` on the live site: 364 pages, 0 problems.
+- Not done: `tools/site/forward.py` (an unlisted page gets no forward from the old address). The page's wording is unchanged, deck included ("A review page for Chris; not for publication."). The flags in `research/for-chris.md` stay open.
