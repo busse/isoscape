@@ -121,3 +121,30 @@ Chris's written brief; Chris was offline and was asked nothing.
   The other PDF there (510129V000.pdf) is the 1998 FIS, which has no Shockoe study. FEMA's portal
   returns a script page, not the PDF, to a direct request.
 - 37P kept here (FEMA, public domain), in two halves.
+
+### 08. Seeing below the surface (06:57 to about 07:40) · `2026-12-04-08-below-the-surface/`
+
+- **06:57, Chris:** "do another pass at advancing the visuals ... We haven't visualized map cross
+  sections nor things 'below the surface' ... Help me explore some options."
+- **06:59, Chris:** "aligning the renderings of different certainties using a set of standard
+  visual designs, with differences in approach per design system aligned to the categories of
+  the certainty with which we can render a given underground area."
+- Built `tools/stories/richmond-underground/certainty.py`, the **certainty grammar**: two axes,
+  place (outline ink: solid measured, dashed inferred, dotted guessed) and depth (fill: solid band
+  measured, hatched inferred, ghost with "?" guessed, fading curtain unknown); colour by family
+  only. Mapping to the cutaway engine's part confidence written into the module.
+- `subsurface.py` draws, in that grammar: a key; **Option A** a long section A-A' (Capitol Square
+  to Church Hill, 3DEP, x8); **Option B** an isometric block of Shockoe Valley by a new small
+  renderer (own axonometric projection, painted far to near: earth faces, buried ribbons, then the
+  ground as a thin wash and mesh); **Option C** a depth ladder with the coal shafts beside it.
+  Options D to H described in a table on the page, not drawn.
+- Rounds: section r1 at x4 was flat and its labels collided (moved to numbered markers and a list
+  under the figure, x8). Block r1 in matplotlib 3D could not show anything under an opaque
+  surface; r2 replaced it with the painter's renderer; r3 widened it west to take in the Fed and
+  Kanawha Plaza, fixed the Shockoe line drawn as a loop (two segments joined), raised the vertical
+  scale to x5. Three hand-typed inventory numbers in the figures were wrong (12, 14, 22 for 17, 19,
+  25): every number is now looked up from features.json.
+- Finding from the section: A-A' meets the Church Hill Tunnel 102 m in from its west portal,
+  where the inferred rail lies only about 8 m (26 ft) under the ground.
+- Stale text fixed: the FEMA profiles no longer offered as a source of the sewer inverts.
+- Preview round 3 at `ISO-TEST/_preview/richmond-underground-r3/`.

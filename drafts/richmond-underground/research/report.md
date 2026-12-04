@@ -81,7 +81,7 @@ Bottom, would need a borings-based estimate (see `for-chris.md`, question 6).
    (the cutaway tools already exist) showing the Capitol extension under the south lawn, the
    valley's fill over the old surface, the arch and box at the bottom, and the Church Hill
    Tunnel entering the far hill. *Needs:* a decision on the cut line; the conduit's section and
-   invert (FEMA FIS profiles 37P-40P on the Mac may give it); the tunnel grade (C&O records).
+   invert (not in FEMA FIS profiles 37P-40P, checked Dec. 4: they follow the street; FEMA's SWMM input may have it); the tunnel grade (C&O records).
    *Cannot honestly show:* sewer depths (none published), a burial ground's extent, any
    interior of the Fed or the Capitol tunnels.
 2. **One isometric plate with the ground lifted off, downtown to Rocketts.** The surface drawn
@@ -105,8 +105,8 @@ from the downtown pieces and probably its own piece.
 
 ## Gaps that matter most
 
-- No invert or depth for any sewer or tunnel. The cheapest fix is already on the Mac (FEMA FIS
-  2025 profiles); the rest is City DPU record drawings.
+- No invert or depth for any sewer or tunnel. The FEMA FIS 2025 profiles were checked on
+  Dec. 4 and follow the street, not the conduits; FEMA's SWMM input or City DPU record drawings remain.
 - The Shockoe Retention Basin's outline: trace it from a public-domain image or the Riverfront
   Plan figure (the City's 1999-2021 air photos are off limits in this project).
 - Sewer construction date: three sources give three answers.

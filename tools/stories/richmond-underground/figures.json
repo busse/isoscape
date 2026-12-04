@@ -58,5 +58,61 @@
   "inputs": {
    "drafts/richmond-underground/casestudy/2026-12-03-03-feature-research/haer-va23-sheet2-section-elevation.png": "6287d898514d16c452ec7b9da83a5550fc0caf091ce11958f157e1477ffb3fb8"
   }
+ },
+ {
+  "file": "pages/richmond-underground-section-a-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-section-a.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-depth-ladder-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-depth-ladder.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-iso-block-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-iso-block.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-certainty-key-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-certainty-key.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
  }
 ]
