@@ -181,3 +181,8 @@ Folder: `2026-12-04-09-options-d-h/`
 - Site: built from the merged main onto a clean copy of the live branch, checked with `previews.py` (0 problems), looked at the page and the floods page at 1280 and 390 px, pushed `cf-preview`, checked it, then pushed `cloudflare` (site commit 61e9a3e).
 - Live: https://isoscape.chrisbusse.com/p/richmond-underground (200; `noindex`; absent from the sitemap and the nav; "All 14 figures" present). `previews.py` on the live site: 364 pages, 0 problems.
 - Not done: `tools/site/forward.py` (an unlisted page gets no forward from the old address). The page's wording is unchanged, deck included ("A review page for Chris; not for publication."). The flags in `research/for-chris.md` stay open.
+
+## Step 11, December 4, 2026: handoff to the promo session
+
+- Chris, 13:38: he wants a "research preview / request for input" post with the ISOSCAPE-PROMO session ("Do other people have sources? ... What do you know about?").
+- The planning session wrote `drafts/richmond-underground/HANDOFF-promo.md` (copied to `ISO-TEST/_xfer/HANDOFF-richmond-underground-promo.md`): what the research has, the gaps a post can ask about, five decisions that are his (where the post sends people, how replies come in, channels, figures, credit), and the rules that bind it. Nothing was posted or sent.
