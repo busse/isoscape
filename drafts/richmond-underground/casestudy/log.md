@@ -87,3 +87,22 @@ Chris's written brief; Chris was offline and was asked nothing.
   USGS NHD), built by `research/tools/build_map_data.py` into `map/template.html`. Checked in a
   headless browser: no console errors; three screenshots kept here (round 1). Published as a
   private artifact for Chris.
+
+## 2026-12-04
+
+### 06. Standard pattern: unlisted review page (06:42 to about 07:15) · `2026-12-04-06-story-page/`
+
+- **06:42, Chris:** online at his computer; offered a local working folder; "I do want to move away
+  from the Claude Artifact toward our standard pattern for the other work we do with Isoscape."
+  Asked which folder and whether the pattern is the floods one (an unlisted story page written by
+  `tools/stories/<story>/page.py`, tried in the local preview). Answers: he will add the folder
+  himself; yes, the unlisted story page.
+- `tools/stories/richmond-underground/` (story.md, page.py, figures.py, figures.json) writes
+  `pages/richmond-underground.md` (unlisted, shop: false, images: link) and ten research figures
+  (`pages/richmond-underground-*.webp`, 1600 and 3200 px). The figures are plan maps drawn in code
+  from the inventory and say so; isoscape renders come once a form is chosen. Map markers are the
+  page's inventory numbers (round 1 used names, which collided in Shockoe Valley).
+- `isoscape explorer` built the static page; checked in a headless browser (no errors;
+  screenshots here). `npm test`: 311 pass.
+- The artifact page from step 05 is superseded; `map/` stays in the record. Left for Chris: the
+  local preview (`ISO-TEST/_preview/`) and the push, once his folder is connected.

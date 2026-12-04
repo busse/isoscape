@@ -3721,11 +3721,13 @@
    "branch": "research/richmond-underground",
    "worktree": null,
    "links": [
+    "pages/richmond-underground.md",
     "drafts/richmond-underground/research/report.md",
     "drafts/richmond-underground/research/for-chris.md"
    ],
    "log": [
-    "2026-12-03: research started (brief from the owner)"
+    "2026-12-03: research started (brief from the owner)",
+    "2026-12-04: review page pages/richmond-underground.md (unlisted) replaces the artifact map"
    ]
   }
  }
