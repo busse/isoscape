@@ -33,6 +33,9 @@
  * front matter is a one-sentence standfirst, set under the page's title. `pdf: true` adds a line
  * under the deck and another at the end linking the page's two PDF editions (tools/pdf/story_pdf.py
  * makes them; they sit beside the static page as `p/<slug>-phone.pdf` and `p/<slug>-large.pdf`).
+ * A page with three figures or more gets a figure index under its deck: a strip of thumbnails that
+ * open the lightbox, and "All N figures" (lightbox.ts); `figureIndex: false` leaves it out,
+ * `figureIndex: true` adds it to a page with fewer.
  * `series: <region>` makes the page a dated series' own page (through-time.ts): the explorer puts
  * the series' view before the page's first `##` heading, and `p/<slug>.html` a list of its years.
  */
@@ -171,6 +174,20 @@ export const compilePage = (src: string, fileName: string, readAsset: (name: str
     const deckEnd = html.indexOf('<p class="deck">') === -1 ? -1 : html.indexOf('</p>', html.indexOf('<p class="deck">')) + 4
     const at = deckEnd > 3 ? deckEnd : html.indexOf('</h1>') === -1 ? 0 : html.indexOf('</h1>') + 5
     html = html.slice(0, at) + (at > 0 ? '\n' : '') + line + (at > 0 ? '' : '\n') + html.slice(at) + '\n' + line + '\n'
+  }
+  // The figure index: a strip of every figure's thumbnail near the top, so a reader meets the
+  // pictures before the words (lightbox.ts fills it from the page's own figures and opens each).
+  // On by default for a page with three figures or more; `figureIndex: false` turns it off,
+  // `figureIndex: true` turns it on for fewer. It goes under the deck (and the PDF line).
+  const wantIndex = data.figureIndex === 'true' || (data.figureIndex !== 'false' && result.figures.length >= 3)
+  if (wantIndex && result.figures.length > 0) {
+    const n = result.figures.length
+    const nav = `<nav class="fig-index" data-figure-index hidden aria-label="Figures in this article"><div class="fig-index-strip" role="list"></div><button type="button" class="figs-all" data-lightbox-grid>▦ All ${n} figure${n === 1 ? '' : 's'}</button></nav>`
+    const deckAt = html.indexOf('<p class="deck">')
+    const pdfAt = html.indexOf('<p class="pdf-links"')
+    const mark = pdfAt !== -1 && pdfAt > deckAt && pdfAt < html.length / 2 ? pdfAt : deckAt
+    const at = mark !== -1 ? html.indexOf('</p>', mark) + 4 : html.indexOf('</h1>') === -1 ? 0 : html.indexOf('</h1>') + 5
+    html = html.slice(0, at) + '\n' + nav + '\n' + html.slice(at)
   }
   let social: Page['social']
   if (data.social) {
