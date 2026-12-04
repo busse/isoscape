@@ -1,6 +1,6 @@
 ---
-title: "Richmond Underground: what lies under the city (research review)"
-deck: Everything the research found, from public records, that was buried, covered, culverted, tunneled or built below grade in and around Richmond, with every number tied to its source. A review page for Chris; not for publication.
+title: "Richmond Underground: what lies under the city (research preview)"
+deck: Everything the research has found so far, from public records, that was buried, covered, culverted, tunneled or built below grade in and around Richmond, with every number tied to its source. Research stage; nothing is drawn yet.
 order: 100
 unlisted: true
 shop: false
@@ -8,15 +8,14 @@ images: link
 ---
 
 
-# Richmond Underground: what lies under the city (research review)
+# Richmond Underground: what lies under the city (research preview)
 
-> **About this page.** This is a research review, not a published piece, and it is unlisted. It
-> gathers everything found in public records about what lies under Richmond: buried creeks and
-> sewers, storage tunnels, a collapsed railroad tunnel, filled canal basins, deep basements,
-> burial grounds, and the coal mines west of the city. Chris Busse asked for total coverage so he
-> can decide what to draw and what to leave out. The research and these research figures were done
-> with Claude, in code, from the sources listed at the end. They are plan maps, not isoscape
-> drawings. Items marked **sensitive** need Chris's judgment before anything is published.
+> **About this page.** Chris Busse, a Richmond artist, draws isometric maps with isoscape. Richmond
+> Underground is his next piece and the largest so far. It is at the research stage: nothing is
+> drawn in isoscape yet, and its form is not chosen. The research comes from public records,
+> compiled with Claude at Chris's direction, and no one was contacted. The figures are research
+> figures made in code; isoscape has drawn none of this yet. If you know something the page
+> doesn't, see [*What would help*](#what-would-help), below.
 
 ## The answer first
 
@@ -41,6 +40,40 @@ own tunnel layer.
 
 The river from Byrd Park to Rocketts.
 :::
+
+## What would help
+
+**Documents and drawings**
+- Richmond Department of Public Works annual reports, 1915 to 1929 (when Shockoe Creek went into its sewers).
+- Record drawings, engineering articles or contractor albums for the Shockoe Arch and Box sewers and the Shockoe Retention Basin (their depth and section).
+- C&O drawings of the Church Hill Tunnel (its grade and section).
+- Site plans or reports from the James Center excavation in the 1980s (the Great Turning Basin and the canal boats).
+- Published soil-boring logs for Shockoe Bottom (how deep the fill is).
+- Mine maps, company plans and shaft depths for Midlothian, Carbon Hill, Gayton and Deep Run.
+
+**Dated photographs** (with who took them and whether they may be reproduced)
+- The Shockoe arch or box sewer under construction.
+- The James Center dig and the canal boats found there.
+- Streetcar rails exposed during street work, with the street and the year.
+- Brewery cellars, ice houses or vaults other than the Rocketts cellars, from published sources or public ground.
+
+**Maps**
+- Any atlas or map that shows the 1867 Connection Railroad tunnel near 3rd and 4th Streets (the Baist 1889 atlas has not been opened yet).
+- Maps that show the Great Turning Basin or the canal culverts downtown.
+
+**Citations**
+- Griggs, "The Church Hill Tunnel," *Railroad History* 135 (1976), or anything else on the tunnel's grade.
+- A published source that dates when Shockoe Creek went underground.
+- A published source for the "Fed is half underground" story, if one exists.
+
+**Family or work knowledge**
+- People who worked on the city's sewers, the James Center, the storage tunnel, the C&O or the mines, and what they did and saw on the job; papers they kept.
+
+**And the real question:** anything under Richmond the research hasn't found. What do you know about?
+
+**Not wanted:** how to get into a tunnel, vault, utility or secured building; entry accounts or photographs from inside closed places; locations of open mine shafts on private land.
+
+Send files through the [contact page](#/about/contact), and say who made a picture and whether it may be reproduced. Please send nothing on how to get into a tunnel, vault, utility or secured building.
 
 ## Inventory
 
