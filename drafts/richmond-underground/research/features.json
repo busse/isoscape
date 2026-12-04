@@ -610,6 +610,17 @@
       }
      ]
     },
+    "flood_1pct_main_st": {
+     "value": "1% annual chance flood about 25 ft NAVD near Main and Franklin Streets; overland bed about 18-20 ft there",
+     "m": "7.6; 5.5-6.1",
+     "refs": [
+      {
+       "source": "fema-fis-2025",
+       "where": "profile 37P, 700-1,500 ft above the Kanawha Canal confluence",
+       "quote_or_figure": "read from the chart; overland path, not the conduit"
+      }
+     ]
+    },
     "depth_below_grade": null,
     "invert": null,
     "shape": "arch and box",
@@ -674,7 +685,7 @@
     {
      "id": "fema-fis-2025",
      "holder": "FEMA",
-     "citation": "Flood Insurance Study, City of Richmond (510129V000C), effective July 8, 2025: Shockoe Creek SWMM model, profiles 37P-40P (on the Mac: ISO-TEST/isoscape-work/richmond-floods/sources/fema-fis/)",
+     "citation": "Flood Insurance Study, City of Richmond (510129V000C, Volume 1 of 1), revised July 8, 2025: Table 9 notes, the SWMM model description (pp. 26-27), and flood profiles 37P-40P (PDF pp. 126-129, scanned); on the Mac at ISO-TEST/isoscape-work/richmond-floods/sources/fema-fis/",
      "url": "https://msc.fema.gov/portal",
      "accessed": "2026-12-03",
      "rights": "Public domain."
@@ -706,8 +717,8 @@
    ],
    "open_questions": [
     {
-     "q": "True alignment, section and invert of the Arch and the Box.",
-     "record": "FEMA FIS 2025 profiles 37P-40P (already on the Mac) may print the conduit; the SWMM model input (FEMA/City, 2021); City Sewer Atlas (\"CSA\") sheets held by DPU"
+     "q": "True alignment, section and invert of the Arch and the Box. (Checked Dec. 4: the FIS profiles 37P-40P do NOT give them. Their stream bed follows the overland flow path at street level: about 20 ft NAVD at Main St against 18.8 ft lidar ground at Main and 17th, about 19 ft at Franklin against 21.8 ft. FEMA says flooding was mapped along overland flow reaches.)",
+     "record": "The SWMM model input files for the 2021 Shockoe study, which the FIS calls \"archived project documentation\" (FEMA Engineering Library / Region 3; City DPU); City Sewer Atlas sheets held by DPU"
     },
     {
      "q": "Which year: 1917, 1921-25, or 1923-28.",
@@ -1048,7 +1059,7 @@
     {
      "id": "fema-fis-2025",
      "holder": "FEMA",
-     "citation": "Flood Insurance Study, City of Richmond (510129V000C), effective July 8, 2025: Shockoe Creek SWMM model, profiles 37P-40P (on the Mac: ISO-TEST/isoscape-work/richmond-floods/sources/fema-fis/)",
+     "citation": "Flood Insurance Study, City of Richmond (510129V000C, Volume 1 of 1), revised July 8, 2025: Table 9 notes, the SWMM model description (pp. 26-27), and flood profiles 37P-40P (PDF pp. 126-129, scanned); on the Mac at ISO-TEST/isoscape-work/richmond-floods/sources/fema-fis/",
      "url": "https://msc.fema.gov/portal",
      "accessed": "2026-12-03",
      "rights": "Public domain."
@@ -2856,7 +2867,7 @@
     {
      "id": "fema-fis-2025",
      "holder": "FEMA",
-     "citation": "Flood Insurance Study, City of Richmond (510129V000C), effective July 8, 2025: Shockoe Creek SWMM model, profiles 37P-40P (on the Mac: ISO-TEST/isoscape-work/richmond-floods/sources/fema-fis/)",
+     "citation": "Flood Insurance Study, City of Richmond (510129V000C, Volume 1 of 1), revised July 8, 2025: Table 9 notes, the SWMM model description (pp. 26-27), and flood profiles 37P-40P (PDF pp. 126-129, scanned); on the Mac at ISO-TEST/isoscape-work/richmond-floods/sources/fema-fis/",
      "url": "https://msc.fema.gov/portal",
      "accessed": "2026-12-03",
      "rights": "Public domain."

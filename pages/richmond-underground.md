@@ -162,12 +162,13 @@ Shockoe Creek, which once ran open down the valley between Shockoe Hill and Chur
 - section: **Box 17 ft x 12 ft (secondary, unconfirmed)** (5.2 x 3.7 m). [virginiaplaces-cso](#virginiaplaces-cso), lead only: "a 17-foot by 12-foot concrete sewer known as the Shockoe Box"
 - in line storage: **about 15 MG together with diversion structures**. [dpu-integrated-2025](#dpu-integrated-2025), 3.2.1: upstream in-line storage of approximately 15 MG
 - interceptor: **96-inch Shockoe interceptor; 2,700 ft of it lies below the lowest overflow elevation** (2.4 m). [dpu-integrated-2025](#dpu-integrated-2025), Table 3-4: Shockoe 96 in, 2,700 ft, 1.02 MG
+- flood 1pct main st: **1% annual chance flood about 25 ft NAVD near Main and Franklin Streets; overland bed about 18-20 ft there** (7.6; 5.5-6.1 m). [fema-fis-2025](#fema-fis-2025), profile 37P, 700-1,500 ft above the Kanawha Canal confluence: read from the chart; overland path, not the conduit
 
 **Geometry:** [hd-richmond-downtown](#hd-richmond-downtown) feature shockoe-creek course of the open creek, Broad St to the Dock, midway between 15th and 16th Streets (approximate) - the conduits are assumed to follow it; [city-streams](#city-streams) StreamName "Shockoe Creek", downstream end open stream ends at -77.42465, 37.55365; joined to the Broad St end by a straight GUESSED line
 
 **Open questions**
 
-- True alignment, section and invert of the Arch and the Box. *Record:* FEMA FIS 2025 profiles 37P-40P (already on the Mac) may print the conduit; the SWMM model input (FEMA/City, 2021); City Sewer Atlas ("CSA") sheets held by DPU
+- True alignment, section and invert of the Arch and the Box. (Checked Dec. 4: the FIS profiles 37P-40P do NOT give them. Their stream bed follows the overland flow path at street level: about 20 ft NAVD at Main St against 18.8 ft lidar ground at Main and 17th, about 19 ft at Franklin against 21.8 ft. FEMA says flooding was mapped along overland flow reaches.) *Record:* The SWMM model input files for the 2021 Shockoe study, which the FIS calls "archived project documentation" (FEMA Engineering Library / Region 3; City DPU); City Sewer Atlas sheets held by DPU
 - Which year: 1917, 1921-25, or 1923-28. *Record:* Annual Reports of the Richmond Department of Public Works 1915-1929 (Library of Virginia); Engineering News-Record 1917 article with the photograph (HathiTrust refused this session)
 
 **Sources:** [nr-shbg-2022](#nr-shbg-2022), [richmond-mag-2013](#richmond-mag-2013), [haer-va67](#haer-va67), [hmdb-water-quality](#hmdb-water-quality), [dpu-integrated-2025](#dpu-integrated-2025), [floods-research](#floods-research), [fema-fis-2025](#fema-fis-2025), [city-streams](#city-streams), [hd-richmond-downtown](#hd-richmond-downtown), [virginiaplaces-cso](#virginiaplaces-cso)
@@ -1030,7 +1031,7 @@ VCU East Marshall Street Well Project, "About". Virginia Commonwealth University
 
 #### fema-fis-2025
 
-Flood Insurance Study, City of Richmond (510129V000C), effective July 8, 2025: Shockoe Creek SWMM model, profiles 37P-40P (on the Mac: ISO-TEST/isoscape-work/richmond-floods/sources/fema-fis/). FEMA. <https://msc.fema.gov/portal>. Rights: Public domain.
+Flood Insurance Study, City of Richmond (510129V000C, Volume 1 of 1), revised July 8, 2025: Table 9 notes, the SWMM model description (pp. 26-27), and flood profiles 37P-40P (PDF pp. 126-129, scanned); on the Mac at ISO-TEST/isoscape-work/richmond-floods/sources/fema-fis/. FEMA. <https://msc.fema.gov/portal>. Rights: Public domain.
 
 #### floods-research
 

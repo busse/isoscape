@@ -106,3 +106,18 @@ Chris's written brief; Chris was offline and was asked nothing.
   screenshots here). `npm test`: 311 pass.
 - The artifact page from step 05 is superseded; `map/` stays in the record. Left for Chris: the
   local preview (`ISO-TEST/_preview/`) and the push, once his folder is connected.
+
+### 07. FEMA flood profiles from the Mac (06:50 to 07:05) · `2026-12-04-07-fema-profiles/`
+
+- Chris connected `ISO-TEST` (06:49). His isoscape checkout there is on main at 900cc46 (Nov. 22)
+  with uncommitted work, so it was left alone; the branch bundle and a preview tarball went to
+  `ISO-TEST/_xfer/`, and the review page was unpacked to `ISO-TEST/_preview/richmond-underground/`
+  (index.html, p/, s/), as the floods editorial preview was.
+- Read the 2025 FIS (510129V000C) from `isoscape-work/richmond-floods/sources/fema-fis/`. Profiles
+  37P-40P are scanned pages 126-129. **Dead end for depth:** the "stream bed" line is the
+  overland flow path, at street level (Main St about 20 ft NAVD vs 18.8 ft lidar at Main and 17th;
+  Franklin about 19 ft vs 21.8 ft), consistent with FEMA's note that flooding was mapped along
+  overland reaches. The conduit inverts are in the SWMM input, "archived project documentation".
+  The other PDF there (510129V000.pdf) is the 1998 FIS, which has no Shockoe study. FEMA's portal
+  returns a script page, not the PDF, to a direct request.
+- 37P kept here (FEMA, public domain), in two halves.
