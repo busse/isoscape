@@ -1,0 +1,180 @@
+[
+ {
+  "file": "pages/richmond-underground-downtown-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "31bde4673f478cd9adc37651105086ea6036d5a0c38d5e78003b993287a04a85"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-downtown.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "31bde4673f478cd9adc37651105086ea6036d5a0c38d5e78003b993287a04a85"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-river-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "31bde4673f478cd9adc37651105086ea6036d5a0c38d5e78003b993287a04a85"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-river.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "31bde4673f478cd9adc37651105086ea6036d5a0c38d5e78003b993287a04a85"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-coal-basin-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/data/va-energy-aml-points-raw.geojson": "c1608b8ffa81ea612b2998bf66c981d7797dede985bcfb68698269b8ba929084"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-coal-basin.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/data/va-energy-aml-points-raw.geojson": "c1608b8ffa81ea612b2998bf66c981d7797dede985bcfb68698269b8ba929084"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-church-hill-profile-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/casestudy/2026-12-03-03-feature-research/church-hill-tunnel-ground-profile-r1.png": "4faccca9995752029ca6b914433ee54ddd0504339a30f5dd8f71fe9ab2d2ef51"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-church-hill-profile.webp",
+  "inputs": {
+   "drafts/richmond-underground/casestudy/2026-12-03-03-feature-research/church-hill-tunnel-ground-profile-r1.png": "4faccca9995752029ca6b914433ee54ddd0504339a30f5dd8f71fe9ab2d2ef51"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-haer-locks-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/casestudy/2026-12-03-03-feature-research/haer-va23-sheet2-section-elevation.png": "6287d898514d16c452ec7b9da83a5550fc0caf091ce11958f157e1477ffb3fb8"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-haer-locks.webp",
+  "inputs": {
+   "drafts/richmond-underground/casestudy/2026-12-03-03-feature-research/haer-va23-sheet2-section-elevation.png": "6287d898514d16c452ec7b9da83a5550fc0caf091ce11958f157e1477ffb3fb8"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-section-a-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-section-a.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-depth-ladder-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-depth-ladder.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-iso-block-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-iso-block.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-certainty-key-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-certainty-key.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-cut-block-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-cut-block.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-layers-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-layers.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-dated-section-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-dated-section.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-shafts-large.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-shafts.webp",
+  "inputs": {
+   "drafts/richmond-underground/research/features.json": "see git",
+   "USGS 3DEP via data/richmond-i195-rocketts": "/tmp/dem/ug"
+  }
+ },
+ {
+  "file": "pages/richmond-underground-engine-test.webp",
+  "inputs": {
+   "isoscape cutaway engine (node bin/isoscape.js build)": "test region and history kept in drafts/richmond-underground/casestudy/2026-12-04-09-options-d-h/"
+  }
+ }
+]

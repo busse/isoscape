@@ -1,0 +1,536 @@
+{
+ "title": "Richmond Underground: engine test",
+ "method": "Research test of the cutaway engine with buried parts (option D). Made with Claude.",
+ "present": 2026,
+ "epochs": [
+  {
+   "year": 2026,
+   "title": "Church Hill Tunnel, west end, today",
+   "note": "Test"
+  }
+ ],
+ "features": [
+  {
+   "id": "ug-cht-0000",
+   "name": "Church Hill Tunnel (bore, inferred)",
+   "kind": "landmark",
+   "from": 1873,
+   "to": 2100,
+   "ring": [
+    [
+     -77.4232263,
+     37.5361607
+    ],
+    [
+     -77.4230841,
+     37.5360201
+    ],
+    [
+     -77.4231371,
+     37.5359863
+    ],
+    [
+     -77.4232793,
+     37.5361269
+    ]
+   ],
+   "elevation": 23.67,
+   "upTo": 30.17,
+   "confidence": "approximate",
+   "note": "Rail level inferred: a straight line between the 3DEP ground at the two portals; bore 6 m by 6.5 m guessed. Line from OSM way 6036486. Research test (Richmond Underground option D), not for publication."
+  },
+  {
+   "id": "ug-cht-0020",
+   "name": "Church Hill Tunnel (bore, inferred)",
+   "kind": "landmark",
+   "from": 1873,
+   "to": 2100,
+   "ring": [
+    [
+     -77.4230841,
+     37.5360201
+    ],
+    [
+     -77.4229418,
+     37.5358795
+    ],
+    [
+     -77.4229948,
+     37.5358458
+    ],
+    [
+     -77.4231371,
+     37.5359863
+    ]
+   ],
+   "elevation": 23.71,
+   "upTo": 30.21,
+   "confidence": "approximate",
+   "note": "Rail level inferred: a straight line between the 3DEP ground at the two portals; bore 6 m by 6.5 m guessed. Line from OSM way 6036486. Research test (Richmond Underground option D), not for publication."
+  },
+  {
+   "id": "ug-cht-0040",
+   "name": "Church Hill Tunnel (bore, inferred)",
+   "kind": "landmark",
+   "from": 1873,
+   "to": 2100,
+   "ring": [
+    [
+     -77.4229418,
+     37.5358795
+    ],
+    [
+     -77.4227996,
+     37.5357389
+    ],
+    [
+     -77.4228526,
+     37.5357052
+    ],
+    [
+     -77.4229948,
+     37.5358458
+    ]
+   ],
+   "elevation": 23.75,
+   "upTo": 30.25,
+   "confidence": "approximate",
+   "note": "Rail level inferred: a straight line between the 3DEP ground at the two portals; bore 6 m by 6.5 m guessed. Line from OSM way 6036486. Research test (Richmond Underground option D), not for publication."
+  },
+  {
+   "id": "ug-cht-0060",
+   "name": "Church Hill Tunnel (bore, inferred)",
+   "kind": "landmark",
+   "from": 1873,
+   "to": 2100,
+   "ring": [
+    [
+     -77.4227996,
+     37.5357389
+    ],
+    [
+     -77.4226573,
+     37.5355983
+    ],
+    [
+     -77.4227103,
+     37.5355646
+    ],
+    [
+     -77.4228526,
+     37.5357052
+    ]
+   ],
+   "elevation": 23.79,
+   "upTo": 30.29,
+   "confidence": "approximate",
+   "note": "Rail level inferred: a straight line between the 3DEP ground at the two portals; bore 6 m by 6.5 m guessed. Line from OSM way 6036486. Research test (Richmond Underground option D), not for publication."
+  },
+  {
+   "id": "ug-cht-0080",
+   "name": "Church Hill Tunnel (bore, inferred)",
+   "kind": "landmark",
+   "from": 1873,
+   "to": 2100,
+   "ring": [
+    [
+     -77.4226573,
+     37.5355983
+    ],
+    [
+     -77.4225151,
+     37.5354577
+    ],
+    [
+     -77.4225681,
+     37.535424
+    ],
+    [
+     -77.4227103,
+     37.5355646
+    ]
+   ],
+   "elevation": 23.83,
+   "upTo": 30.33,
+   "confidence": "approximate",
+   "note": "Rail level inferred: a straight line between the 3DEP ground at the two portals; bore 6 m by 6.5 m guessed. Line from OSM way 6036486. Research test (Richmond Underground option D), not for publication."
+  },
+  {
+   "id": "ug-cht-0100",
+   "name": "Church Hill Tunnel (bore, inferred)",
+   "kind": "landmark",
+   "from": 1873,
+   "to": 2100,
+   "ring": [
+    [
+     -77.4225151,
+     37.5354577
+    ],
+    [
+     -77.4223728,
+     37.5353171
+    ],
+    [
+     -77.4224259,
+     37.5352834
+    ],
+    [
+     -77.4225681,
+     37.535424
+    ]
+   ],
+   "elevation": 23.87,
+   "upTo": 30.37,
+   "confidence": "approximate",
+   "note": "Rail level inferred: a straight line between the 3DEP ground at the two portals; bore 6 m by 6.5 m guessed. Line from OSM way 6036486. Research test (Richmond Underground option D), not for publication."
+  },
+  {
+   "id": "ug-cht-0120",
+   "name": "Church Hill Tunnel (bore, inferred)",
+   "kind": "landmark",
+   "from": 1873,
+   "to": 2100,
+   "ring": [
+    [
+     -77.4223728,
+     37.5353171
+    ],
+    [
+     -77.4222306,
+     37.5351765
+    ],
+    [
+     -77.4222836,
+     37.5351428
+    ],
+    [
+     -77.4224259,
+     37.5352834
+    ]
+   ],
+   "elevation": 23.91,
+   "upTo": 30.41,
+   "confidence": "approximate",
+   "note": "Rail level inferred: a straight line between the 3DEP ground at the two portals; bore 6 m by 6.5 m guessed. Line from OSM way 6036486. Research test (Richmond Underground option D), not for publication."
+  },
+  {
+   "id": "ug-cht-0140",
+   "name": "Church Hill Tunnel (bore, inferred)",
+   "kind": "landmark",
+   "from": 1873,
+   "to": 2100,
+   "ring": [
+    [
+     -77.4222306,
+     37.5351765
+    ],
+    [
+     -77.4220884,
+     37.535036
+    ],
+    [
+     -77.4221414,
+     37.5350022
+    ],
+    [
+     -77.4222836,
+     37.5351428
+    ]
+   ],
+   "elevation": 23.95,
+   "upTo": 30.45,
+   "confidence": "approximate",
+   "note": "Rail level inferred: a straight line between the 3DEP ground at the two portals; bore 6 m by 6.5 m guessed. Line from OSM way 6036486. Research test (Richmond Underground option D), not for publication."
+  },
+  {
+   "id": "ug-cht-0160",
+   "name": "Church Hill Tunnel (bore, inferred)",
+   "kind": "landmark",
+   "from": 1873,
+   "to": 2100,
+   "ring": [
+    [
+     -77.4220884,
+     37.535036
+    ],
+    [
+     -77.4219461,
+     37.5348954
+    ],
+    [
+     -77.4219991,
+     37.5348616
+    ],
+    [
+     -77.4221414,
+     37.5350022
+    ]
+   ],
+   "elevation": 23.99,
+   "upTo": 30.49,
+   "confidence": "approximate",
+   "note": "Rail level inferred: a straight line between the 3DEP ground at the two portals; bore 6 m by 6.5 m guessed. Line from OSM way 6036486. Research test (Richmond Underground option D), not for publication."
+  },
+  {
+   "id": "ug-cht-0180",
+   "name": "Church Hill Tunnel (bore, inferred)",
+   "kind": "landmark",
+   "from": 1873,
+   "to": 2100,
+   "ring": [
+    [
+     -77.4219461,
+     37.5348954
+    ],
+    [
+     -77.4218039,
+     37.5347548
+    ],
+    [
+     -77.4218569,
+     37.534721
+    ],
+    [
+     -77.4219991,
+     37.5348616
+    ]
+   ],
+   "elevation": 24.02,
+   "upTo": 30.52,
+   "confidence": "approximate",
+   "note": "Rail level inferred: a straight line between the 3DEP ground at the two portals; bore 6 m by 6.5 m guessed. Line from OSM way 6036486. Research test (Richmond Underground option D), not for publication."
+  },
+  {
+   "id": "ug-cht-0200",
+   "name": "Church Hill Tunnel (bore, inferred)",
+   "kind": "landmark",
+   "from": 1873,
+   "to": 2100,
+   "ring": [
+    [
+     -77.4218039,
+     37.5347548
+    ],
+    [
+     -77.4216616,
+     37.5346142
+    ],
+    [
+     -77.4217146,
+     37.5345805
+    ],
+    [
+     -77.4218569,
+     37.534721
+    ]
+   ],
+   "elevation": 24.06,
+   "upTo": 30.56,
+   "confidence": "approximate",
+   "note": "Rail level inferred: a straight line between the 3DEP ground at the two portals; bore 6 m by 6.5 m guessed. Line from OSM way 6036486. Research test (Richmond Underground option D), not for publication."
+  },
+  {
+   "id": "ug-cht-0220",
+   "name": "Church Hill Tunnel (bore, inferred)",
+   "kind": "landmark",
+   "from": 1873,
+   "to": 2100,
+   "ring": [
+    [
+     -77.4216616,
+     37.5346142
+    ],
+    [
+     -77.4215194,
+     37.5344736
+    ],
+    [
+     -77.4215724,
+     37.5344399
+    ],
+    [
+     -77.4217146,
+     37.5345805
+    ]
+   ],
+   "elevation": 24.1,
+   "upTo": 30.6,
+   "confidence": "approximate",
+   "note": "Rail level inferred: a straight line between the 3DEP ground at the two portals; bore 6 m by 6.5 m guessed. Line from OSM way 6036486. Research test (Richmond Underground option D), not for publication."
+  },
+  {
+   "id": "ug-cht-0240",
+   "name": "Church Hill Tunnel (bore, inferred)",
+   "kind": "landmark",
+   "from": 1873,
+   "to": 2100,
+   "ring": [
+    [
+     -77.4215194,
+     37.5344736
+    ],
+    [
+     -77.4213771,
+     37.534333
+    ],
+    [
+     -77.4214302,
+     37.5342993
+    ],
+    [
+     -77.4215724,
+     37.5344399
+    ]
+   ],
+   "elevation": 24.14,
+   "upTo": 30.64,
+   "confidence": "approximate",
+   "note": "Rail level inferred: a straight line between the 3DEP ground at the two portals; bore 6 m by 6.5 m guessed. Line from OSM way 6036486. Research test (Richmond Underground option D), not for publication."
+  },
+  {
+   "id": "ug-cht-0260",
+   "name": "Church Hill Tunnel (bore, inferred)",
+   "kind": "landmark",
+   "from": 1873,
+   "to": 2100,
+   "ring": [
+    [
+     -77.4213771,
+     37.534333
+    ],
+    [
+     -77.4212349,
+     37.5341924
+    ],
+    [
+     -77.4212879,
+     37.5341587
+    ],
+    [
+     -77.4214302,
+     37.5342993
+    ]
+   ],
+   "elevation": 24.18,
+   "upTo": 30.68,
+   "confidence": "approximate",
+   "note": "Rail level inferred: a straight line between the 3DEP ground at the two portals; bore 6 m by 6.5 m guessed. Line from OSM way 6036486. Research test (Richmond Underground option D), not for publication."
+  },
+  {
+   "id": "ug-cht-0280",
+   "name": "Church Hill Tunnel (bore, inferred)",
+   "kind": "landmark",
+   "from": 1873,
+   "to": 2100,
+   "ring": [
+    [
+     -77.4212349,
+     37.5341924
+    ],
+    [
+     -77.4210927,
+     37.5340518
+    ],
+    [
+     -77.4211457,
+     37.5340181
+    ],
+    [
+     -77.4212879,
+     37.5341587
+    ]
+   ],
+   "elevation": 24.22,
+   "upTo": 30.72,
+   "confidence": "approximate",
+   "note": "Rail level inferred: a straight line between the 3DEP ground at the two portals; bore 6 m by 6.5 m guessed. Line from OSM way 6036486. Research test (Richmond Underground option D), not for publication."
+  },
+  {
+   "id": "ug-cht-0300",
+   "name": "Church Hill Tunnel (bore, inferred)",
+   "kind": "landmark",
+   "from": 1873,
+   "to": 2100,
+   "ring": [
+    [
+     -77.4210927,
+     37.5340518
+    ],
+    [
+     -77.4209504,
+     37.5339112
+    ],
+    [
+     -77.4210034,
+     37.5338775
+    ],
+    [
+     -77.4211457,
+     37.5340181
+    ]
+   ],
+   "elevation": 24.26,
+   "upTo": 30.76,
+   "confidence": "approximate",
+   "note": "Rail level inferred: a straight line between the 3DEP ground at the two portals; bore 6 m by 6.5 m guessed. Line from OSM way 6036486. Research test (Richmond Underground option D), not for publication."
+  },
+  {
+   "id": "ug-cht-0321",
+   "name": "Church Hill Tunnel (bore, inferred)",
+   "kind": "landmark",
+   "from": 1873,
+   "to": 2100,
+   "ring": [
+    [
+     -77.4209504,
+     37.5339112
+    ],
+    [
+     -77.4208082,
+     37.5337707
+    ],
+    [
+     -77.4208612,
+     37.5337369
+    ],
+    [
+     -77.4210034,
+     37.5338775
+    ]
+   ],
+   "elevation": 24.3,
+   "upTo": 30.8,
+   "confidence": "approximate",
+   "note": "Rail level inferred: a straight line between the 3DEP ground at the two portals; bore 6 m by 6.5 m guessed. Line from OSM way 6036486. Research test (Richmond Underground option D), not for publication."
+  },
+  {
+   "id": "ug-cht-0341",
+   "name": "Church Hill Tunnel (bore, inferred)",
+   "kind": "landmark",
+   "from": 1873,
+   "to": 2100,
+   "ring": [
+    [
+     -77.4208082,
+     37.5337707
+    ],
+    [
+     -77.4206659,
+     37.5336301
+    ],
+    [
+     -77.420719,
+     37.5335963
+    ],
+    [
+     -77.4208612,
+     37.5337369
+    ]
+   ],
+   "elevation": 24.34,
+   "upTo": 30.84,
+   "confidence": "approximate",
+   "note": "Rail level inferred: a straight line between the 3DEP ground at the two portals; bore 6 m by 6.5 m guessed. Line from OSM way 6036486. Research test (Richmond Underground option D), not for publication."
+  }
+ ]
+}

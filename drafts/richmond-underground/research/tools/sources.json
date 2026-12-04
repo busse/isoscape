@@ -1,0 +1,380 @@
+{
+ "dpu-final-plan-2024": [
+  "City of Richmond DPU",
+  "Richmond Department of Public Utilities, Combined Sewer System Final Plan Report, May 30, 2024 (Brown and Caldwell), 86 pp.",
+  "https://www.rva.gov/sites/default/files/2024-08/Final%20Plan%20Report%202024%200530.pdf",
+  "City document; no license stated. Quote and cite; do not reproduce figures without asking."
+ ],
+ "dpu-integrated-2025": [
+  "City of Richmond DPU",
+  "Richmond DPU, Integrated CSS and MS4 2025 Annual Report (posted April 2026)",
+  "https://www.rva.gov/sites/default/files/2026-04/2025%20Integrated%20Permit%20Annual%20Report.pdf",
+  "City document; no license stated."
+ ],
+ "dpu-ga-2022": [
+  "City of Richmond DPU",
+  "City of Richmond 2022 General Assembly Report on the Combined Sewer System, November 2022 (RD880)",
+  "https://rga.lis.virginia.gov/Published/2022/RD880/PDF",
+  "Public report to the General Assembly; no license stated."
+ ],
+ "dpu-slides-2022": [
+  "City of Richmond DPU",
+  "DPU's Plan to Manage the Combined Sewer System, slides, January 2022",
+  "https://rva.gov/sites/default/files/2022-01/CSS%20Slides%20January%202022.pdf",
+  "City document; no license stated."
+ ],
+ "city-tunnel-layer": [
+  "City of Richmond (ArcGIS Online org k3vhq11XkBNeeOfM)",
+  "City of Richmond, feature service \"Tunnel\", layer \"CSO4-5\" (CAD import; last data edit Nov. 4, 2019)",
+  "https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/Tunnel/FeatureServer/0",
+  "Public service; no license stated. Geometry kept in research only."
+ ],
+ "city-streams": [
+  "City of Richmond",
+  "City of Richmond, feature service \"Stream_Lines\"",
+  "https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/Stream_Lines/FeatureServer/0",
+  "Public service; no license stated."
+ ],
+ "city-cso-outfalls": [
+  "City of Richmond",
+  "City of Richmond, feature service \"CSO_Outfalls\" (2013 overflow volumes)",
+  "https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/CSO_Outfalls/FeatureServer/0",
+  "Public service; no license stated."
+ ],
+ "city-shbg-layer": [
+  "City of Richmond",
+  "City of Richmond, feature service \"ShockoeHillBuryingGroundHistoricDistrict\" (2022)",
+  "https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/ShockoeHillBuryingGroundHistoricDistrict/FeatureServer/44",
+  "Public service; no license stated."
+ ],
+ "city-trolley-1930": [
+  "City of Richmond",
+  "City of Richmond, feature service \"Richmond_Trolley_Map_1930\"",
+  "https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/Richmond_Trolley_Map_1930/FeatureServer/0",
+  "Public service; no license stated."
+ ],
+ "riverfront-plan-2012": [
+  "City of Richmond Planning",
+  "Richmond Riverfront Plan, Nov. 26, 2012, Section 2, Chapel Island, pp. 78-79 and 81",
+  "https://rva.gov/sites/default/files/Planning/PDFDocuments/MasterPlan/RiverfrontPlan/Plan/9_Chapel_Island.pdf",
+  "City plan; historic images in it are credited to VCU and others; do not reproduce."
+ ],
+ "hmdb-water-quality": [
+  "Historical Marker Database (transcribing a City DPU marker)",
+  "\"Water Quality in the James\" marker, Shockoe Bottom (HMdb 92634)",
+  "https://www.hmdb.org/m.asp?m=92634",
+  "Transcription of a public marker; HMdb photos are its contributors'."
+ ],
+ "haer-va23": [
+  "Library of Congress / National Park Service (HAER)",
+  "Historic American Engineering Record VA-23, James River and Kanawha Canal Locks 1-5 (Tidewater Connection Locks): data pages (Fishburne and Hill, May 9, 1969) and 8 measured drawings (Prycer and Steenhusen, 1971)",
+  "https://www.loc.gov/item/va0894/",
+  "US government work, public domain; LOC: no known restrictions. Drawings may be reproduced with credit."
+ ],
+ "haer-va67": [
+  "Library of Congress / National Park Service (HAER)",
+  "Historic American Engineering Record VA-67, Fifth Street Viaduct, data pages",
+  "https://www.loc.gov/item/va1668/",
+  "US government work, public domain."
+ ],
+ "hd-richmond-downtown": [
+  "isoscape repository",
+  "history/richmond-downtown.json, features great-basin, kanawha-canal-west, shockoe-creek, church-hill-tunnel-approach (traced from the 1886 and 1924-25 Sanborn sheets at the Library of Congress; sources inside)",
+  "https://github.com/busse/isoscape/blob/main/history/richmond-downtown.json",
+  "Project data; the Sanborn sheets are public domain (LOC)."
+ ],
+ "hmdb-lock-plaza": [
+  "Historical Marker Database",
+  "Lock footprint plaza marker, James Center (HMdb 26569)",
+  "https://www.hmdb.org/m.asp?m=26569",
+  "Transcription of a public marker."
+ ],
+ "hmdb-great-ship-lock": [
+  "Historical Marker Database",
+  "\"Great Ship Lock\" marker (HMdb 23672)",
+  "https://www.hmdb.org/m.asp?m=23672",
+  "Transcription of a public marker."
+ ],
+ "richmond-mag-2013": [
+  "Richmond magazine",
+  "\"Otherwise Known As 'Chyinek',\" Richmond magazine, Sept. 27, 2013",
+  "https://richmondmagazine.com/news/shockoe-creek-history/",
+  "Copyright the publisher; facts only."
+ ],
+ "nr-shbg-2022": [
+  "Virginia DHR / National Park Service",
+  "National Register nomination, Shockoe Hill Burying Ground Historic District (DHR 127-7231), 2022",
+  "https://www.dhr.virginia.gov/wp-content/uploads/2022/03/127-7231_Shockoe_Hill_Burying_Ground_2022_NRHP_FINAL.pdf",
+  "Government record; text quotable; figures inside have their own credits."
+ ],
+ "dhr-bgn-report": [
+  "Virginia DHR",
+  "Virginia Department of Historic Resources, \"Burial Ground for Negroes, Richmond, Virginia: Validation and Assessment\" (undated; cites June 2008 sources)",
+  "https://www.dhr.virginia.gov/pdf_files/SlaveCemeteryReport.pdf",
+  "State agency report; quotable."
+ ],
+ "dhr-marker-2024": [
+  "Virginia DHR",
+  "DHR press release, \"Virginia Dedicates Historical Marker for Richmond's First Municipal African Cemetery,\" Oct. 2, 2024",
+  "https://www.dhr.virginia.gov/press-release-posts/historical-marker-for-richmonds-first-municipal-african-cemetery",
+  "State agency text."
+ ],
+ "emsw-vcu": [
+  "Virginia Commonwealth University, East Marshall Street Well Project",
+  "VCU East Marshall Street Well Project, \"About\"",
+  "https://emsw.vcu.edu/about",
+  "University page; facts only; no images."
+ ],
+ "emsw-frc-2018": [
+  "VCU EMSW Family Representative Council",
+  "Recommendations for Research, Memorialization and Interment of the East Marshall Street Well Ancestral Remains, Aug. 21, 2018, p. 6",
+  "https://emsw.vcu.edu/media/emsw/pdfs/EMSW-FRC-Report.pdf",
+  "Report of the descendant-community council; quote only with care and credit."
+ ],
+ "emsw-memorial": [
+  "VCU Master Plan",
+  "East Marshall Street Well Project Memorial Burial Interment (planning page)",
+  "https://masterplan.vcu.edu/implementation/planning-phase-projects/east-marshall-street-well-project-memorial-burial-interment/",
+  "University page."
+ ],
+ "jria-lumpkin": [
+  "James River Institute for Archaeology / Virginia DHR",
+  "M. R. Laird, Archaeological Data Recovery Investigation of the Lumpkin's Slave Jail Site (44HE1053), vol. 1, Aug. 2010 (abstract as shown in search; PDF timed out here) and JRIA project page",
+  "https://dhr.am.virginia.gov/pdf_files/SpecialCollections/Lumpkin's%20Jail%20data%20recovery%20report%20vol.%201%20(research).pdf",
+  "Report; quotable; photos not to be reproduced."
+ ],
+ "nr-brewery-2013": [
+  "Virginia DHR / National Park Service",
+  "National Register nomination, James River Steam Brewery Cellars (DHR 043-5313), 2013, Section 7 pp. 4-5, Section 10",
+  "https://www.dhr.virginia.gov/VLR_to_transfer/PDFNoms/043-5313_JamesRiverSteamBreweryCellars_2013_NRHP_FINAL.pdf",
+  "Government record; quotable."
+ ],
+ "frb-ar-1975": [
+  "Federal Reserve Bank of Richmond (via FRASER, St. Louis Fed)",
+  "Federal Reserve Bank of Richmond, Annual Report 1975, \"New Building Program,\" pp. 17-18",
+  "https://fraser.stlouisfed.org/docs/historical/frbrich/1975_frb_richmond.pdf",
+  "Bank publication; FRASER terms; quote, do not reproduce photos."
+ ],
+ "frb-ar-1976": [
+  "Federal Reserve Bank of Richmond (via FRASER)",
+  "Federal Reserve Bank of Richmond, Annual Report 1976, \"New Building Program,\" p. 20",
+  "https://fraser.stlouisfed.org/docs/historical/frbrich/1976_frb_richmond.pdf",
+  "As above."
+ ],
+ "frb-ar-1977": [
+  "Federal Reserve Bank of Richmond (via FRASER)",
+  "Federal Reserve Bank of Richmond, Annual Report 1977, \"New Building Program\"",
+  "https://fraser.stlouisfed.org/docs/historical/frbrich/1977_frb_richmond.pdf",
+  "As above."
+ ],
+ "vacapitol-tour": [
+  "Virginia State Capitol (General Assembly)",
+  "Virginia State Capitol virtual tour, \"Extension: Bank Street Entrance\"",
+  "https://virginiacapitol.gov/virtualtours/Virtualtours508/Interior508.html",
+  "State page."
+ ],
+ "vga-architecture": [
+  "Virginia General Assembly",
+  "Capitol Architecture page",
+  "https://vga.virginia.gov/?p=75",
+  "State page."
+ ],
+ "archrecord-2007": [
+  "Architectural Record (BNP Media)",
+  "\"A Revered Jeffersonian Landmark Renewed,\" Architectural Record, June 2007 (continuing-education reprint)",
+  "https://continuingeducation.bnpmedia.com/courses/areditorial/a-revered-jeffersonian-landmark-renewed/3/",
+  "Copyright the publisher; facts only."
+ ],
+ "vga-gab-2023": [
+  "Virginia General Assembly",
+  "News release on the new General Assembly Building, 2023 (publication 303)",
+  "https://publications.virginiageneralassembly.gov/display_publication/303",
+  "State release."
+ ],
+ "vga-closure-2022": [
+  "Virginia General Assembly / DGS",
+  "News release, Capitol Visitor Center closing for waterproofing and tunnel projects, 2022 (publication 252)",
+  "https://publications.virginiageneralassembly.gov/display_publication/252",
+  "State release."
+ ],
+ "axios-2023": [
+  "Axios Richmond",
+  "\"General Assembly's new downtown Richmond digs,\" Oct. 11, 2023 (citing the Times-Dispatch)",
+  "https://www.axios.com/local/richmond/2023/10/11/virginia-general-assembly-tour-inside-new-building",
+  "Copyright the publisher; lead only."
+ ],
+ "tclf-kanawha": [
+  "The Cultural Landscape Foundation",
+  "Kanawha Plaza landscape entry",
+  "https://www.tclf.org/landscapes/kanawha-plaza",
+  "Copyright TCLF; facts only."
+ ],
+ "planet-1925": [
+  "Library of Congress, Chronicling America (Library of Virginia batch)",
+  "Richmond Planet, Oct. 10, 1925, p. 1 (\"The Chesapeake and Ohio Tunnel under Church Hill ... caved in\") and p. 5 continuation; OCR",
+  "https://www.loc.gov/resource/sn84025841/1925-10-10/ed-1/?sp=1",
+  "Public domain (1925). Photos in it are credited to the News-Leader: check before reuse."
+ ],
+ "richmonder-2025": [
+  "The Richmonder",
+  "\"Exactly 100 years ago, the Church Hill train tunnel collapsed...,\" Oct. 2, 2025",
+  "https://www.richmonder.org/exactly-100-years-ago-the-church-hill-train-tunnel-collapsed-as-men-worked-inside-the-true-death-toll-will-never-be-known/",
+  "Copyright the publisher; facts only."
+ ],
+ "osm": [
+  "OpenStreetMap contributors",
+  "OpenStreetMap, ways cited by id (from isoscape caches data/richmond-downtown and data/richmond-i195-rocketts)",
+  "https://www.openstreetmap.org/",
+  "ODbL 1.0; credit \"(c) OpenStreetMap contributors\"."
+ ],
+ "3dep": [
+  "USGS",
+  "USGS 3DEP bare-earth elevation as cached by isoscape (data/richmond-i195-rocketts/dem.bin.gz, 2 m)",
+  "https://www.usgs.gov/3d-elevation-program",
+  "Public domain."
+ ],
+ "va-energy-aml": [
+  "Virginia Department of Energy",
+  "Virginia Abandoned Mined Land Features map service, layer 1 (Point Features)",
+  "https://energy.virginia.gov/gis/rest/services/AML/AML/MapServer/1",
+  "State data; no license stated; disclaimer on the service."
+ ],
+ "va-energy-grove": [
+  "Virginia Department of Energy",
+  "DMME presentation on Mid-Lothian Mines Park reclamation (NAAMLP 2011)",
+  "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/NAAMLP2011Presentation.pdf",
+  "State document."
+ ],
+ "va-energy-chesterfield": [
+  "Virginia Department of Energy",
+  "Geology and mineral resources of Chesterfield County page",
+  "https://www.energy.virginia.gov/geology/chesterfield.shtml",
+  "State page."
+ ],
+ "garlock-2025": [
+  "Virginia Department of Energy (host); compiled by Garlock",
+  "A Compilation of the History of Coal Mining in Goochland and Henrico Counties, VA, 2nd ed., March 2025 (a compilation quoting earlier sources)",
+  "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/Garlock_CoalMiningHistory_2ndEdition.pdf",
+  "Compiler's text hosted by the state; quotes earlier authors; treat numbers as secondary."
+ ],
+ "wilkes-1988": [
+  "Virginia Division of Mineral Resources",
+  "G. P. Wilkes, Mining History of the Richmond Coalfield of Virginia, Publication 85, 1988 (cited, not opened here)",
+  "https://www.energy.virginia.gov/geology/chesterfield.shtml",
+  "State publication."
+ ],
+ "virginiaplaces-cht": [
+  "Virginia Places (Charles Grymes) - lead only",
+  "Church Hill Tunnel page",
+  "https://virginiaplaces.org/rail/churchhilltunnel.html",
+  "Education site; used as a lead, never as the source of a number."
+ ],
+ "virginiaplaces-cso": [
+  "Virginia Places (Charles Grymes) - lead only",
+  "Combined Sewer Overflow (CSO) in Richmond",
+  "https://virginiaplaces.org/waste/csorichmond.html",
+  "Lead only."
+ ],
+ "dhr-blue-ridge-marker": [
+  "Virginia DHR",
+  "DHR page on the Blue Ridge Tunnel marker",
+  "https://www.dhr.virginia.gov/?p=28253",
+  "State page."
+ ],
+ "pbs-2026": [
+  "PBS (Hidden History with Brian Bullock)",
+  "\"Church Hill Tunnel,\" Aug. 12, 2026",
+  "https://www.pbs.org/video/church-hill-tunnel-kbxh0o/",
+  "Copyright; lead only."
+ ],
+ "floods-research": [
+  "isoscape repository",
+  "Richmond floods series research, drafts/richmond-floods/casestudy/2026-11-23-03-research-gaston-and-the-weather/gaston-mechanism.md and 2026-11-23-04-fema-profiles-and-second-read/fis.md",
+  "https://github.com/busse/isoscape/tree/main/drafts/richmond-floods/casestudy",
+  "Project research; see its own sources."
+ ],
+ "fema-fis-2025": [
+  "FEMA",
+  "Flood Insurance Study, City of Richmond (510129V000C, Volume 1 of 1), revised July 8, 2025: Table 9 notes, the SWMM model description (pp. 26-27), and flood profiles 37P-40P (PDF pp. 126-129, scanned); on the Mac at ISO-TEST/isoscape-work/richmond-floods/sources/fema-fis/",
+  "https://msc.fema.gov/portal",
+  "Public domain."
+ ],
+ "hmdb-chapel": [
+  "Historical Marker Database",
+  "\"Richmond Dock / Chapel Island\" marker (Virginia Capital Trail, 2011), HMdb 47430",
+  "https://www.hmdb.org/marker.asp?MarkerID=47430",
+  "Transcription of a public marker."
+ ],
+ "accesswater-srb": [
+  "Water Environment Federation (Access Water)",
+  "\"Sampling, Cleaning and Disposal of Accumulated Debris in the Shockoe CSO Retention Basin\" (abstract)",
+  "https://www.accesswater.org/?id=-297481",
+  "Abstract only."
+ ],
+ "structurae-hm": [
+  "Structurae (abstract of a 2004 journal article)",
+  "\"Light at the end of the tunnel\" (abstract)",
+  "https://structurae.net/en/literature/journal-article/light-at-the-end-of-the-tunnel",
+  "Abstract; lead."
+ ],
+ "vcu-nursing-2023": [
+  "VCU School of Nursing",
+  "\"Beneath these crowded streets,\" VCU School of Nursing news, July 12, 2023",
+  "https://blogs.vcu.edu/nursing/2023/07/12/beneath-these-crowded-streets/",
+  "University page; its photos are not for reuse without asking."
+ ],
+ "wtvr-2017-tunnels": [
+  "WTVR CBS 6",
+  "\"Discover the long and storied history of the Capitol Square tunnel,\" June 8, 2017",
+  "https://wtvr.com/2017/06/08/capitol-square-tunnel",
+  "Copyright; facts only."
+ ],
+ "trc-vcu-steam": [
+  "TRC Companies",
+  "VCU Adult Outpatient Pavilion project page",
+  "https://trccompanies.com/projects/vcu-adult-outpatient-pavilion-project",
+  "Contractor page; facts only."
+ ],
+ "vcu-maps-steam": [
+  "VCU",
+  "VCU maps: MCV Campus Steam Plant",
+  "https://www.maps.vcu.edu/mcv/steamplant/index.html",
+  "University page."
+ ],
+ "dpu-byrd-park": [
+  "City of Richmond DPU",
+  "Byrd Park Reservoir Rehabilitation Project page (rva.gov/node/5521) and news release on water returning to the west basin",
+  "https://www.rva.gov/node/5521",
+  "City pages; no license stated."
+ ],
+ "tylin-byrd-park": [
+  "TYLin (Greeley and Hansen)",
+  "Byrd Park Reservoir project page",
+  "https://c-4310-20160525-www-tylin-com.i.icims.com/ar/node/1048",
+  "Firm page; facts only."
+ ],
+ "city-downtown-nodes": [
+  "City of Richmond Planning (Richmond 300)",
+  "Richmond 300, Downtown Nodes",
+  "https://www.rva.gov/sites/default/files/2021-03/Downtown%20Nodes.pdf",
+  "City plan."
+ ],
+ "bizsense-2020-jw": [
+  "Richmond BizSense",
+  "\"Bridging the gap: Richmond 300 plan envisions reconnecting Jackson Ward,\" July 6, 2020",
+  "https://richmondbizsense.com/2020/07/06/bridging-the-gap-richmond-300-plan-envisions-reconnecting-jackson-ward/",
+  "Copyright; facts only."
+ ],
+ "riverfront-reynolds": [
+  "City of Richmond Planning",
+  "Richmond Riverfront Plan 2012, Reynolds North / Canal Walk, pp. 52-53",
+  "https://www.rva.gov/sites/default/files/Planning/PDFDocuments/MasterPlan/RiverfrontPlan/Plan/6_Reynolds_North_Canal_Walk.pdf",
+  "City plan."
+ ],
+ "tclf-ojrp": [
+  "The Cultural Landscape Foundation",
+  "One James River Plaza landscape entry",
+  "https://www.tclf.org/landscapes/one-james-river-plaza",
+  "Copyright TCLF; facts only."
+ ]
+}

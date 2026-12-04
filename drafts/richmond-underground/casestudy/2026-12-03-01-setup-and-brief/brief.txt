@@ -1,0 +1,154 @@
+RICHMOND UNDERGROUND: RESEARCH BRIEF
+
+You are starting a research task for Chris Busse, a Richmond, Virginia artist who draws
+isometric maps with isoscape (GitHub busse/isoscape; the live site is
+https://isoscape.chrisbusse.com/). He wants to make some kind of "Richmond Underground"
+visualization: the things in and under the city that were buried, covered, culverted,
+tunneled or built below grade. The form is not decided. Your job is to collect as much
+sourced data as possible so that he can decide what to draw when he works with you next.
+
+He may be offline while you work. Ask him nothing. Make the reasonable call, write down the
+call you made, and keep going. Put every decision that is his into one file (see OUTPUT).
+
+SETUP
+1. Add the repository busse/isoscape to this session and clone it. Read CLAUDE.md, AGENTS.md
+   and README.md before anything else. CLAUDE.md is the working contract and its rules bind
+   this task, including: cite sources; "Claude is a tool" (never write about AI as a person;
+   active voice; Chris or a concrete thing is the subject); American English; keep the
+   case-study record.
+2. Read pages/how-its-made.md (section "Measured, inferred, guessed"), pages/richmond-floods.md,
+   pages/jackson-ward.md and tools/stories/richmond-floods/ to see how an earlier research
+   piece was sourced, structured and caveated. The floods research already covers Shockoe
+   Creek's watershed, the floodwall, and the Shockoe retention basin in part: reuse it, cite
+   it, and do not redo it.
+3. Work on a new branch, research/richmond-underground. Commit as you go. Push the branch.
+   Do not merge to main, do not touch the cloudflare or cf-preview branches, do not publish
+   anything to the site, and do not touch the store.
+
+HOW TO RESEARCH
+- Use web search and page fetch first. Use the cloud browser for pages those cannot read:
+  map viewers, ArcGIS and other GIS portals, archive viewers (Library of Congress, Library of
+  Virginia, VCU Libraries digital collections, The Valentine, Virginia DHR/VCRIS public
+  pages, HABS/HAER), newspaper archives that are open, and PDF viewers. Do not sign in to
+  anything, create accounts, accept paid terms, or submit forms that send a request to a
+  person or office.
+- Public sources only. Contact no one: no emails, no records requests, no forum posts.
+- Prefer primary and official sources: HAER/HABS documentation, USGS and Army Corps reports,
+  City of Richmond Department of Public Utilities documents (the combined sewer overflow
+  long-term control plan and its tunnels), DEQ filings, National Register nominations,
+  Sanborn fire-insurance maps and other maps at the Library of Congress, engineering
+  journals, court records, city council records, university facilities documents that the
+  university itself has published. Use news and local history writing to find leads, then
+  trace each claim to its source. Wikipedia and enthusiast sites are leads, never sources.
+- Open GIS data matters most. Look for downloadable layers and record their URL, format,
+  date, license and coordinate system: City of Richmond open data and GIS portals (sewer and
+  storm mains, CSO outfalls, historic streams, culverts), VGIN, USGS (historic topographic
+  quadrangles, 3DEP lidar, the National Hydrography Dataset), NOAA charts, OpenStreetMap
+  tags for tunnels, culverts, covered waterways and layer=-1 features. Download small vector
+  files into the branch. Do not download large rasters; record how to get them.
+- Record rights for everything: who holds it, the license or public-domain basis, and
+  whether a picture of it may be reproduced. The City of Richmond and VGIN air photos of
+  1999 to 2021 have no recorded license in this project and are not used in products. The
+  University of Richmond lab's files are CC BY-NC and stay out of the repository.
+- Never download or embed photographs of people. Record image URLs and credits only.
+
+SAFETY AND CARE
+- Some of this is live infrastructure and some is a secured building. Collect only what the
+  owner or a public body has itself published, or what reputable published history reports.
+  Do not look for, infer or record non-public plans, access points, entry methods, security
+  arrangements or anything that would help someone get into a tunnel, vault, utility or
+  secured building. Record nothing about how people have trespassed. If a source is mainly
+  an account of trespass, note that it exists and take no detail from it.
+- Burial grounds and human remains are part of this subject (for example the burial ground
+  for enslaved and free Black people in Shockoe Bottom, the second burying ground near
+  Shockoe Hill, and the remains found in the well on East Marshall Street on the medical
+  campus). Record them accurately, from the descendant-community and institutional sources
+  that speak for them, in neutral words, and flag them for Chris as needing his judgment on
+  whether and how they appear. Take no position on contested policy or blame.
+
+WHAT TO LOOK FOR
+These are leads, not facts. Verify each one, correct it where it is wrong, and add whatever
+else the research turns up. For a claim that turns out to be legend, say so and say what the
+record does support.
+- Canals: the James River and Kanawha Canal and its turning basin (under today's James
+  Center; the canal boats excavated there in the 1980s), the Tidewater Connection locks, the
+  Haxall Canal, the Richmond Dock and Great Ship Lock, what was filled, covered or rebuilt
+  for the Canal Walk, and the Pump-House canal.
+- Railroads: the Church Hill Tunnel (the 1925 collapse, the train and men left inside, later
+  attempts to reach it, its sealed portals), other rail tunnels and cuts (Gamble's Hill, the
+  C&O and Seaboard works downtown), and streetcar track still under pavement.
+- Buried water: Shockoe Creek and its arched sewer, Bacon's Quarter Branch, Gillies Creek,
+  Cannon's Branch and other streams put in pipes; springs; the combined sewer system, its
+  retention basin and its deep tunnels; old reservoirs and water mains of note.
+- Steam and utility tunnels: the Capitol Square steam plant and tunnels, the MCV/VCU medical
+  campus, downtown district steam; pedestrian tunnels and underground concourses between
+  downtown buildings; the Capitol's underground extension.
+- Buildings below grade: the Federal Reserve Bank of Richmond (Chris has heard it is "as
+  much underground as above": find what the Bank, the architect's record or the National
+  Register documentation actually says about its below-grade floors, and stop there);
+  deep basements, vaults, underground parking and plazas built over roads (Kanawha Plaza
+  over the Downtown Expressway).
+- Cellars and caves: brewery cellars at Rocketts and elsewhere, ice houses, wine vaults,
+  the "beer caves" near Chimborazo, Civil War magazines and works.
+- Mines: the Richmond coal basin, including pits in western Henrico (Deep Run, Gayton,
+  Carbon Hill) and Midlothian, with shafts, depths and dates. Chris grew up exploring that
+  country with old coal, mine and railroad maps, so this may matter to him.
+- Buried ground itself: filled ravines and valleys (Shockoe Valley fills, Jackson Ward's
+  trench is the reverse case and is already researched), buried streets and street levels,
+  lost bridges and viaduct footings, old shorelines and fill along the James, landfills,
+  archaeological sites reported in public documents.
+- Burial grounds, as described under SAFETY AND CARE.
+
+WHAT TO RECORD FOR EACH FEATURE
+One entry per feature, in a single data file, with:
+- name, kind, and a one-paragraph plain description
+- dates: built, covered or buried, altered, abandoned, rediscovered
+- where it is: a line or outline in WGS84 as GeoJSON where the sources support one, with the
+  source of every vertex group (surveyed plan, georeferenced map, OSM, written description)
+- how deep and how big: depth below today's ground, invert or floor elevation with its
+  datum, length, width, height, cross-section shape, material, number of levels. Give
+  numbers only where a source gives them, in the source's units and in meters.
+- what is there now, above it and inside it; whether any of it can be seen from public ground
+- confidence for location, depth and dimensions, each as measured, inferred or guessed, in
+  the sense the project's how-it's-made page uses
+- every source: full citation, URL, date accessed, the exact page or sheet, and a short
+  quote or figure reference for each number
+- rights for each source and for each picture worth showing
+- open questions, and what record would settle each one (name the record and who holds it,
+  so Chris can decide later whether to ask for it)
+- whether it is sensitive, and why
+
+OUTPUT, all under drafts/richmond-underground/ on the branch
+- research/features.json: the inventory above. research/features.geojson: the geometry.
+- research/sources.md: every source, grouped by holder, with rights.
+- research/data/: small downloaded vector layers, each with a README line giving its URL,
+  date and license. A list, with URLs, of large files left where they are.
+- research/report.md: answer first. What exists, in a table (feature, period, where, depth
+  known or not, confidence, drawable or not). Then what the evidence can support as a
+  drawing: which features have real geometry and depth, which have a line with no depth,
+  which are a point and a story. Then three or four possible forms for the visualization,
+  with what each would need and what it could not honestly show (for example: a cutaway
+  section across Shockoe Valley from Church Hill to Capitol Square; one isometric plate with
+  the ground lifted off; a set with a big map and numbered boxes; a dated series). Do not
+  pick one.
+- research/for-chris.md: the decisions that are his, each as one question with your
+  recommendation and the reason. Include every sensitive item.
+- research/legends.md: claims that are widely repeated and what the record shows for each.
+- casestudy/log.md and dated, numbered step folders, as CLAUDE.md requires: what you
+  searched, what you found, dead ends, timings. Keep screenshots small; anything over about
+  5 MB stays out of git and the log says where it is.
+- A board entry: run tools/release/board.py to add a research item for this piece, and make
+  sure board.py check passes.
+
+HOW TO WORK
+- Start with one broad pass to list features and sources, commit the list, then go feature
+  by feature in order of how much real geometry and depth the sources promise.
+- Check your own work before you finish: every number in report.md traces to a source line
+  in features.json; no entry cites Wikipedia or an enthusiast site as its source; no entry
+  contains access or security detail; the GeoJSON loads and its features fall inside the
+  Richmond area.
+- If a site blocks you or a viewer will not load, note it and move on. Do not work around a
+  block.
+- Stop when a further hour would add leads but no new geometry, depth or sources. Then write
+  a closing message of under 300 words: what you found, the three strongest candidates for a
+  drawing, the biggest gaps, and where the files are.
