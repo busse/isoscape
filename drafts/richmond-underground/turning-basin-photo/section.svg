@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img" aria-label="Section sketch of the dig: street, shored wall, pit floor, bulldozer and boat, with the measured ranges">
+<rect width="1000" height="640" fill="#fbfaf7"/>
+<path d="M0 190 L150 190 L240 472.20000000000005 L800 472.20000000000005 L800 190 L1000 190 L1000 563.0 L0 563.0 Z" fill="#d9cfbf" stroke="#2b2a33" stroke-width="1.2"/>
+<rect x="240" y="441.6" width="560" height="71.39999999999998" fill="#b9c7d6" opacity="0.6"/>
+<line x1="240" y1="472.20000000000005" x2="800" y2="472.20000000000005" stroke="#2b2a33" stroke-width="1.2"/>
+<line x1="793" y1="210.4" x2="800" y2="210.4" stroke="#6f6d68" stroke-width="0.8"/>
+<line x1="793" y1="230.8" x2="800" y2="230.8" stroke="#6f6d68" stroke-width="0.8"/>
+<line x1="793" y1="251.2" x2="800" y2="251.2" stroke="#6f6d68" stroke-width="0.8"/>
+<line x1="793" y1="271.6" x2="800" y2="271.6" stroke="#6f6d68" stroke-width="0.8"/>
+<line x1="793" y1="292.0" x2="800" y2="292.0" stroke="#6f6d68" stroke-width="0.8"/>
+<line x1="793" y1="312.4" x2="800" y2="312.4" stroke="#6f6d68" stroke-width="0.8"/>
+<line x1="793" y1="332.8" x2="800" y2="332.8" stroke="#6f6d68" stroke-width="0.8"/>
+<line x1="793" y1="353.2" x2="800" y2="353.2" stroke="#6f6d68" stroke-width="0.8"/>
+<line x1="793" y1="373.6" x2="800" y2="373.6" stroke="#6f6d68" stroke-width="0.8"/>
+<line x1="793" y1="394.0" x2="800" y2="394.0" stroke="#6f6d68" stroke-width="0.8"/>
+<line x1="793" y1="414.4" x2="800" y2="414.4" stroke="#6f6d68" stroke-width="0.8"/>
+<line x1="793" y1="434.79999999999995" x2="800" y2="434.79999999999995" stroke="#6f6d68" stroke-width="0.8"/>
+<line x1="793" y1="190" x2="793" y2="472.20000000000005" stroke="#2b2a33" stroke-width="1.2"/>
+<circle cx="110" cy="132.2" r="5" fill="#b4572e"/><line x1="110" y1="137.2" x2="110" y2="190" stroke="#b4572e" stroke-width="2"/>
+<text x="122" y="122.19999999999999" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#b4572e" text-anchor="start" font-weight="400">camera, at about eye height above the street</text>
+<line x1="110" y1="132.2" x2="793" y2="190" stroke="#b4572e" stroke-width="0.7" stroke-dasharray="4 4"/>
+<line x1="110" y1="132.2" x2="540" y2="472.20000000000005" stroke="#b4572e" stroke-width="0.7" stroke-dasharray="4 4"/>
+<rect x="590" y="415.1650000000001" width="159.8" height="57.035" fill="#e3b53c" stroke="#2b2a33" stroke-width="1"/>
+<path d="M661.91 415.1650000000001 V368.50000000000006 H741.81 V415.1650000000001" fill="none" stroke="#2b2a33" stroke-width="1.6"/>
+<text x="669.9" y="358.50000000000006" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#2b2a33" text-anchor="middle" font-weight="400">bulldozer, about 3 m to its canopy</text>
+<path d="M285 468.20000000000005 Q414.2 486.20000000000005 543.4 468.20000000000005" fill="#8a6a4a" stroke="#2b2a33" stroke-width="1"/>
+<text x="414.2" y="438.20000000000005" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#2b2a33" text-anchor="middle" font-weight="400">boat timbers, about 15 m (50 ft) showing</text>
+<text x="414.2" y="454.20000000000005" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400">range 14 to 17 m; drawn here at half length</text>
+<line x1="826" y1="190" x2="826" y2="472.20000000000005" stroke="#2b2a33" stroke-width="1"/>
+<line x1="821" y1="190" x2="831" y2="190" stroke="#2b2a33" stroke-width="1"/>
+<line x1="821" y1="472.20000000000005" x2="831" y2="472.20000000000005" stroke="#2b2a33" stroke-width="1"/>
+<text x="836" y="327.1" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#2b2a33" text-anchor="start" font-weight="600">about 8 m (27 ft)</text>
+<text x="836" y="344.1" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#6f6d68" text-anchor="start" font-weight="400">range 7.4 to 9.5 m</text>
+<text x="836" y="359.1" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#6f6d68" text-anchor="start" font-weight="400">(24 to 31 ft)</text>
+<text x="850" y="180" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#6f6d68" text-anchor="start" font-weight="400">street, 1983</text>
+<text x="20" y="30" font-family="Inter, Helvetica, Arial, sans-serif" font-size="17" fill="#2b2a33" text-anchor="start" font-weight="600">The dig in section, from one photograph</text>
+<text x="20" y="52" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#6f6d68" text-anchor="start" font-weight="400">Not a survey. The blue band is the range for the pit floor below the far street.</text>
+<text x="20" y="70" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#6f6d68" text-anchor="start" font-weight="400">Heights are to scale. Lengths along the pit are not.</text>
+<text x="20" y="624" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#6f6d68" text-anchor="start" font-weight="400">Source: measurements in analysis.py from a family photograph (print dated October 1983). Drawn in code with Claude.</text>
+</svg>
