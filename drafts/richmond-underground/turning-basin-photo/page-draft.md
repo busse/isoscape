@@ -1,9 +1,9 @@
 ---
 title: "The Great Turning Basin dig, Richmond, 1983: what one family photograph measures"
-deck: A reader shared a photograph from his late aunt's collection. It appears to show a boat being recorded in the James Center excavation, and it gives the first depth this research has for that dig.
+deck: Rachel Brackett photographed the James Center excavation in 1983, with one of the turning basin's boats laid open in the pit. Her nephew shared the picture, and it gives the first depth this research has for that dig.
 unlisted: true
 shop: false
-status: DRAFT for Chris. Not published. The photograph is not shown, and no one is named, until the family says how they want it credited.
+status: DRAFT for Chris. Not published. Her nephew named her and the place in public replies on Threads (December 4, 2026); showing the photograph on this page still waits on his yes.
 ---
 
 <!-- Drafted with Claude for Chris Busse, December 5, 2026, in his voice. Numbers come from
@@ -11,11 +11,12 @@ drafts/richmond-underground/turning-basin-photo/numbers.json (analysis.py). -->
 
 # The Great Turning Basin dig, Richmond, 1983: what one family photograph measures
 
-> **About this page.** After I posted the Richmond Underground research preview, a reader wrote that
-> his aunt had worked at the Federal Reserve Bank of Richmond for many years, and that he has been
-> going through her photographs since she died earlier this year. One of them is the subject of
-> this page. I am grateful to him for sharing it, and to her for taking it and keeping it. The
-> measurements below were made with Claude, in code, from the photograph alone.
+> **About this page.** Rachel Brackett worked at the Federal Reserve Bank of Richmond for many
+> years and, her nephew says, carried a camera everywhere, work included. In 1983 she photographed
+> the excavation for the James Center. She died earlier this year, and her nephew, Mitchell Lee,
+> shared the picture after I posted the Richmond Underground research preview. I am grateful to
+> him for sharing it, and to her for taking it and keeping it. The measurements below were made
+> with Claude, in code, from her photograph alone.
 
 ## What the photograph shows
 
@@ -26,12 +27,11 @@ them and small white markers set on them.
 
 The back of the print carries Kodak's stamp for October 1983.
 
-I think this is the James Center dig. Construction of the James Center began in 1983 on the site
-of the Great Turning Basin, the harbor of the James River and Kanawha Canal, and the excavation
-uncovered canal boats and batteaux that volunteers recorded before the work went on. A boat laid
-out with a tape and markers fits that record. The Bank's own excavation, nearby, had
-closed years earlier. The family has not yet told me where the picture was taken, so the page
-says "appears to show" until they do.
+Her nephew says she took it at the James Center excavation in 1983, and the picture agrees.
+Construction of the James Center began that year on the site of the Great Turning Basin, the
+harbor of the James River and Kanawha Canal, and the excavation uncovered canal boats and
+batteaux that volunteers recorded before the work went on. The boat in her picture is laid out
+with a tape and markers, which is how a find is recorded.
 
 ## What I measured, and how
 
@@ -93,8 +93,9 @@ days, I would like to hear from you through the [contact page](#/about/contact).
 
 ## Sources
 
-- The photograph: a color print, back-stamped "Kodak paper ... OCT 1983", from a family
-  collection. Shown here only with the family's permission.
+- The photograph: Rachel Brackett, 1983, a color print back-stamped "Kodak paper ... OCT 1983".
+  Place, year and photographer as given by her nephew, Mitchell Lee, in replies on Threads,
+  December 4, 2026. Shown here only with the family's permission.
 - The James Center dig, 1983 to 1985: Virginia Canals and Navigations Society, "Mud Brothers"
   (Harry Kollatz Jr.), vacanals.org; Richmond Family Magazine, "Unearthing historic treasure";
   The Richmonder, "Richmond's Flag, Part 3"; the "Great Basin" historical marker (HMdb 286692).
