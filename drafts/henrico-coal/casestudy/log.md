@@ -176,3 +176,4 @@ November 21, 2026. Each step has a dated, numbered folder beside this log. Files
   fourteen); trains read only in close crops; the Brymer works are specks at map scale; the lost
   lines on today's map look like working track (want their own lost-work style); the runs
   Patterson Avenue to Lorraine are guessed straight lines.
+- 14:16 Copied the step folder and the full renders (1896 and 1883 PNG, today's as JPG q92, 7.6 MB) to the Mac: `ISO-TEST/isoscape-work/henrico-coal/casestudy/2026-12-06-08-set-d1/`, for Chris to open there.
