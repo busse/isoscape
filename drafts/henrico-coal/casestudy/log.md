@@ -43,7 +43,7 @@ November 21, 2026. Each step has a dated, numbered folder beside this log. Files
 - The first look at the south end (`02-first-look-south-hillshade.png`) showed a straight bank
   running northwest-southeast through the pit field, which the AML calls an "old railroad
   grade" (Cm 57). The first trace of it followed a crest-finder at 50 m stations and wandered off
-  the bank (`marked-mine-ground` before the fix); the second is a straight line between the bank's
+  the bank (`07-marked-mine-ground-round1-wandering-trace.png`); the second is a straight line between the bank's
   visible ends, 940 m. Averaged cross-profiles put it only 0.1-0.3 m above the ground beside it,
   which is less than the single stations (up to 1.8 m) suggested.
 - AML points sit 10-40 m from the pits they describe in many places; 26 of 50 match a lidar blob
@@ -74,3 +74,4 @@ November 21, 2026. Each step has a dated, numbered folder beside this log. Files
   (SHA-256 387f8f96…c12). The PNGs on the Mac may differ from the originals in metadata only;
   their parts and a failed first copy are in `lidar/_to_delete/` for Chris to remove.
 - Board: `story-henrico-coal` added at research, waiting on Chris; `board.py check` passes.
+- Round 2 of the marked figure (in `research/lidar/`) draws the straight trace; it runs 4-8 m northeast of the bank's crest, inside the trace's stated accuracy.
