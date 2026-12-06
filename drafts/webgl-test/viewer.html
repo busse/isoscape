@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>isoscape WebGL test: __TITLE__</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: var(--sky); font: 14px/1.35 system-ui, sans-serif; color: var(--ink); }
+  canvas { display: block; touch-action: none; }
+  #panel { position: fixed; left: 12px; top: 12px; width: 250px; padding: 12px 14px; border: 1px solid var(--ink); background: var(--paper); border-radius: 4px; }
+  #panel h1 { font-size: 15px; margin: 0 0 2px; }
+  #panel p { margin: 0 0 8px; font-size: 12px; }
+  #panel label { display: block; margin: 6px 0 0; font-size: 12px; }
+  #panel input[type=range] { width: 100%; margin: 2px 0 0; }
+  #panel .row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+  #panel .row label { margin: 0; }
+  #panel button { margin-top: 10px; font: inherit; font-size: 12px; padding: 4px 8px; border: 1px solid var(--ink); background: transparent; color: inherit; border-radius: 3px; }
+  #stats { margin-top: 10px; font-size: 11px; font-variant-numeric: tabular-nums; }
+  #tip { position: fixed; pointer-events: none; display: none; padding: 4px 8px; border: 1px solid var(--ink); background: var(--paper); border-radius: 3px; font-size: 12px; }
+  #fold { display: none; }
+  @media (max-width: 560px) {
+    #panel { width: auto; right: 12px; padding: 8px 10px; }
+    #fold { display: inline; float: right; margin: 0; }
+    #panel.closed .body { display: none; }
+  }
+</style>
+</head>
+<body>
+<div id="panel">
+  <button id="fold">Controls</button>
+  <h1>__TITLE__</h1>
+  <div class="body">
+    <p>A test. The isoscape scene of __YEAR__, drawn by WebGL with a sun that moves. Drag to turn, pinch or scroll to zoom, tap a building.</p>
+    <label>Sun direction <input id="az" type="range" min="0" max="360" value="250"></label>
+    <label>Sun height <input id="el" type="range" min="4" max="80" value="38"></label>
+    <div class="row">
+      <label><input id="shadows" type="checkbox" checked> Shadows</label>
+      <label><input id="ink" type="checkbox" checked> Ink lines</label>
+      <label><input id="ortho" type="checkbox" checked> Parallel view</label>
+    </div>
+    <button id="home">Back to the isoscape angle</button>
+    <div id="stats"></div>
+  </div>
+</div>
+<div id="tip"></div>
+<script type="application/json" id="scene">__DATA__</script>
+<script type="importmap">{ "imports": { "three": "__THREE__", "three/addons/controls/OrbitControls.js": "__ORBIT__" } }</script>
+<script type="module">
+import * as THREE from 'three'
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
+
+const D = JSON.parse(document.getElementById('scene').textContent)
+const C = D.colors
+const root = document.documentElement.style
+root.setProperty('--sky', C.sky); root.setProperty('--ink', C.ink); root.setProperty('--paper', C.deck)
+const F = D.frame, W = F.maxX - F.minX, H = F.maxY - F.minY
+const T = D.terrain
+
+// View meters (E′, N′) and scene z become x, −z and y.
+const P = (x, y, z) => [x, z, -y]
+
+const renderer = new THREE.WebGLRenderer({ antialias: true })
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2))
+renderer.shadowMap.enabled = true
+renderer.shadowMap.type = THREE.PCFSoftShadowMap
+document.body.appendChild(renderer.domElement)
+const scene = new THREE.Scene()
+scene.background = new THREE.Color(C.sky)
+
+// The ground: every ground polygon and ribbon painted on one canvas, laid over the height grid.
+const TW = Math.min(4096, renderer.capabilities.maxTextureSize), TH = Math.round(TW * H / W)
+const cv = document.createElement('canvas'); cv.width = TW; cv.height = TH
+const g = cv.getContext('2d')
+const s = TW / W
+g.fillStyle = C.land; g.fillRect(0, 0, TW, TH)
+g.setTransform(s, 0, 0, -s, -F.minX * s, F.maxY * s)
+const trace = (r) => { g.moveTo(r[0], r[1]); for (let i = 2; i < r.length; i += 2) g.lineTo(r[i], r[i + 1]); g.closePath() }
+for (const poly of D.ground) { g.beginPath(); for (const r of poly.rings) trace(r); g.fillStyle = poly.fill; g.fill('evenodd') }
+g.lineWidth = 0.4; g.lineJoin = 'round'
+for (const rb of D.ribbons) { g.beginPath(); for (const q of rb.quads) trace(q); g.fillStyle = g.strokeStyle = rb.fill; g.fill(); g.stroke() }
+const tex = new THREE.CanvasTexture(cv)
+tex.colorSpace = THREE.SRGBColorSpace
+tex.anisotropy = renderer.capabilities.getMaxAnisotropy()
+
+const zAt = (i, j) => { const k = j * T.nx + i; return T.waterZ[k] > -900 ? T.waterZ[k] : T.z[k] }
+{
+  const pos = new Float32Array(T.nx * T.ny * 3), uv = new Float32Array(T.nx * T.ny * 2)
+  for (let j = 0; j < T.ny; j++) for (let i = 0; i < T.nx; i++) {
+    const k = j * T.nx + i, x = Math.min(F.maxX, Math.max(F.minX, T.x0 + i * T.cell)), y = Math.min(F.maxY, Math.max(F.minY, T.y0 + j * T.cell))
+    pos.set(P(x, y, zAt(i, j)), k * 3)
+    uv[k * 2] = (x - F.minX) / W; uv[k * 2 + 1] = (y - F.minY) / H
+  }
+  const idx = new Uint32Array((T.nx - 1) * (T.ny - 1) * 6)
+  let n = 0
+  for (let j = 0; j < T.ny - 1; j++) for (let i = 0; i < T.nx - 1; i++) {
+    const a = j * T.nx + i, b = a + 1, c = a + T.nx, d = c + 1
+    idx[n++] = a; idx[n++] = b; idx[n++] = d; idx[n++] = a; idx[n++] = d; idx[n++] = c
+  }
+  const geo = new THREE.BufferGeometry()
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3))
+  geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2))
+  geo.setIndex(new THREE.BufferAttribute(idx, 1))
+  geo.computeVertexNormals()
+  const mesh = new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ map: tex }))
+  mesh.receiveShadow = true
+  scene.add(mesh)
+}
+
+// Buildings and bridge pieces: prisms, merged into one mesh each, with the outlines as lines.
+const prisms = (list, wall, roofOf, drop) => {
+  const pos = [], col = [], lines = [], owner = []
+  const cw = new THREE.Color(), cr = new THREE.Color()
+  const tri = (a, b, c, color) => { pos.push(...a, ...b, ...c); for (let i = 0; i < 3; i++) col.push(color.r, color.g, color.b) }
+  list.forEach((it, n) => {
+    const f = it.f, m = f.length / 2, base = it.b - drop, top = it.t
+    cw.set(wall(it)); cr.set(roofOf(it))
+    const start = pos.length / 9
+    for (let i = 0; i < m; i++) {
+      const j = (i + 1) % m
+      const a0 = P(f[i * 2], f[i * 2 + 1], base), b0 = P(f[j * 2], f[j * 2 + 1], base)
+      const a1 = P(f[i * 2], f[i * 2 + 1], top), b1 = P(f[j * 2], f[j * 2 + 1], top)
+      tri(a0, b0, b1, cw); tri(a0, b1, a1, cw)
+      lines.push(...a1, ...b1, ...a0, ...a1)
+    }
+    const contour = []
+    for (let i = 0; i < m; i++) contour.push(new THREE.Vector2(f[i * 2], f[i * 2 + 1]))
+    for (const [a, b, c] of THREE.ShapeUtils.triangulateShape(contour, [])) {
+      tri(P(contour[a].x, contour[a].y, top), P(contour[b].x, contour[b].y, top), P(contour[c].x, contour[c].y, top), cr)
+    }
+    owner.push([start, n])
+  })
+  const geo = new THREE.BufferGeometry()
+  geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3))
+  geo.setAttribute('color', new THREE.Float32BufferAttribute(col, 3))
+  geo.computeVertexNormals()
+  const mesh = new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide }))
+  mesh.castShadow = mesh.receiveShadow = true
+  const lg = new THREE.BufferGeometry()
+  lg.setAttribute('position', new THREE.Float32BufferAttribute(lines, 3))
+  const ln = new THREE.LineSegments(lg, new THREE.LineBasicMaterial({ color: C.ink, transparent: true, opacity: 0.55 }))
+  scene.add(mesh, ln)
+  return { mesh, ln, owner }
+}
+const B = prisms(D.buildings, () => C.wallLit, (it) => it.roof, 6)
+const K = prisms(D.decks, (it) => (it.pier ? C.pier : C.deck), (it) => (it.pier ? C.pier : C.deck), 0)
+
+// Light: a sun that casts shadows, and the sky's fill.
+scene.add(new THREE.HemisphereLight(0xffffff, new THREE.Color(C.land), 1.15))
+const sun = new THREE.DirectionalLight(0xfff4e0, 2.2)
+sun.castShadow = true
+sun.shadow.mapSize.set(4096, 4096)
+const R = Math.hypot(W, H) / 2
+Object.assign(sun.shadow.camera, { left: -R, right: R, top: R, bottom: -R, near: 1, far: R * 4 })
+sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.6
+scene.add(sun, sun.target)
+const az = document.getElementById('az'), el = document.getElementById('el')
+const setSun = () => {
+  // Direction the light comes from, clockwise from the frame's far side (N′), as a compass reads.
+  const a = az.value * Math.PI / 180, e = el.value * Math.PI / 180
+  sun.position.set(Math.sin(a) * Math.cos(e) * R * 2, Math.sin(e) * R * 2, -Math.cos(a) * Math.cos(e) * R * 2)
+  sun.intensity = 0.9 + 1.5 * Math.sin(e)
+  draw()
+}
+
+// Cameras: a parallel view at isoscape's own angle (its squash is the sine of the pitch), or perspective.
+const pitch = Math.asin(D.squash)
+const persp = new THREE.PerspectiveCamera(28, 1, 5, R * 20)
+const orthoCam = new THREE.OrthographicCamera(-1, 1, 1, -1, -R * 10, R * 20)
+let cam = orthoCam, controls
+const home = () => {
+  const d = R * 3.2
+  for (const c of [persp, orthoCam]) { c.position.set(0, Math.sin(pitch) * d, Math.cos(pitch) * d); c.lookAt(0, 0, 0) }
+  orthoCam.zoom = 1
+  if (controls) { controls.target.set(0, 0, 0); controls.update() }
+  size()
+}
+const size = () => {
+  const w = innerWidth, h = innerHeight
+  renderer.setSize(w, h)
+  persp.aspect = w / h; persp.updateProjectionMatrix()
+  const half = Math.max(W / 2, (H * D.squash + 120) / 2 * (w / h)) * 1.04
+  Object.assign(orthoCam, { left: -half, right: half, top: half * h / w, bottom: -half * h / w }); orthoCam.updateProjectionMatrix()
+  draw()
+}
+const bind = () => {
+  const target = controls ? controls.target.clone() : new THREE.Vector3()
+  if (controls) controls.dispose()
+  controls = new OrbitControls(cam, renderer.domElement)
+  controls.target.copy(target)
+  controls.maxPolarAngle = Math.PI / 2 - 0.05
+  controls.addEventListener('change', draw)
+  controls.update()
+}
+
+const stats = document.getElementById('stats')
+let pending = false
+function draw() {
+  if (pending) return
+  pending = true
+  requestAnimationFrame(() => {
+    pending = false
+    renderer.render(scene, cam)
+    stats.textContent = `${D.buildings.length.toLocaleString()} buildings · ${renderer.info.render.triangles.toLocaleString()} triangles`
+  })
+}
+
+az.oninput = el.oninput = setSun
+document.getElementById('shadows').onchange = (e) => { sun.castShadow = e.target.checked; renderer.shadowMap.needsUpdate = true; draw() }
+document.getElementById('ink').onchange = (e) => { B.ln.visible = K.ln.visible = e.target.checked; draw() }
+document.getElementById('ortho').onchange = (e) => {
+  const from = cam
+  cam = e.target.checked ? orthoCam : persp
+  cam.position.copy(from.position); cam.quaternion.copy(from.quaternion)
+  bind(); draw()
+}
+document.getElementById('home').onclick = home
+document.getElementById('fold').onclick = () => document.getElementById('panel').classList.toggle('closed')
+addEventListener('resize', size)
+if (innerWidth <= 560) document.getElementById('panel').classList.add('closed')
+
+// Tap a building: its name where the map has one, and its height in true meters.
+const tip = document.getElementById('tip'), ray = new THREE.Raycaster()
+let down = null
+renderer.domElement.addEventListener('pointerdown', (e) => { down = [e.clientX, e.clientY] })
+renderer.domElement.addEventListener('pointerup', (e) => {
+  if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 5) return
+  ray.setFromCamera(new THREE.Vector2(e.clientX / innerWidth * 2 - 1, 1 - e.clientY / innerHeight * 2), cam)
+  const hit = ray.intersectObject(B.mesh)[0]
+  if (!hit) { tip.style.display = 'none'; return }
+  let lo = 0, hi = B.owner.length - 1
+  while (lo < hi) { const mid = (lo + hi + 1) >> 1; if (B.owner[mid][0] <= hit.faceIndex) lo = mid; else hi = mid - 1 }
+  const it = D.buildings[B.owner[lo][1]]
+  tip.textContent = `${it.name ?? 'Building'} · ${Math.round(it.t - it.b)} m (${Math.round((it.t - it.b) * 3.281)} ft)`
+  tip.style.display = 'block'
+  tip.style.left = Math.min(innerWidth - 220, e.clientX + 12) + 'px'; tip.style.top = (e.clientY + 12) + 'px'
+})
+
+bind(); home()
+// A view can be named in the address, for checks: #z=3&tx=-400&ty=200&turn=40&az=120&el=20&persp=1
+{
+  const q = new URLSearchParams(location.hash.slice(1)), n = (k, d) => (q.has(k) ? Number(q.get(k)) : d)
+  if (q.has('az')) az.value = n('az'); if (q.has('el')) el.value = n('el')
+  if (q.get('persp') === '1') { document.getElementById('ortho').checked = false; cam = persp; bind() }
+  const t = new THREE.Vector3(n('tx', 0), 0, -n('ty', 0)), d = R * 3.2 / (cam === persp ? n('z', 1) : 1), turn = n('turn', 0) * Math.PI / 180, pt = n('pitch', pitch * 180 / Math.PI) * Math.PI / 180
+  cam.position.set(t.x + Math.sin(turn) * Math.cos(pt) * d, Math.sin(pt) * d, t.z + Math.cos(turn) * Math.cos(pt) * d)
+  orthoCam.zoom = n('z', 1); orthoCam.updateProjectionMatrix()
+  controls.target.copy(t); controls.update()
+}
+setSun()
+window.__ready = true
+</script>
+</body>
+</html>

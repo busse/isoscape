@@ -142,7 +142,7 @@ const sceneOf = (inp: Inputs, paletteName?: string, year?: number, previous?: nu
   return buildScene(inp.region, inp.features, styles.length === 0 ? pal : withFloodStyles(pal, styles), inp.elevation, extra)
 }
 
-const loadScene = async (name: string, paletteName?: string, year?: number) => sceneOf(await loadInputs(name), paletteName, year)
+export const loadScene = async (name: string, paletteName?: string, year?: number) => sceneOf(await loadInputs(name), paletteName, year)
 
 export const main = async (argv: string[]): Promise<void> => {
   const { positionals, values } = parseArgs({
