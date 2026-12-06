@@ -100,3 +100,4 @@ November 21, 2026. Each step has a dated, numbered folder beside this log. Files
 - Wide DEM: six more tiles; the review image ran out of memory once at full size and was
   rebuilt in 2,500-px column blocks.
 - Gazetteer: 172 entries (127 inside the widened area); `check.py` passes against the wide box.
+- 11:35 Chris asked for PNGs to judge the Saunders Shaft placement: `08-` (round 1, labels unreadable), `09-saunders-three-panels-round2.png`, `10-brymer-1896-saunders-as-drawn.png`. The fitted Saunders point falls 28 m from the center of the Discovery UMC footprint in OSM.
