@@ -4,8 +4,8 @@ Proposed outline for an article page, place first, in the manner of `pages/jacks
 `pages/richmond-floods.md`. Not the article. Every claim named here traces to
 `research/sources.md`; the figures are proposals.
 
-**Working title:** *Coal on Tuckahoe Creek: the Carbon Hill mines between Patterson Avenue and
-Broad Street, 1762 to today*
+**Working title:** *Coal in the west end: Carbon Hill, Deep Run and the railroads between Tuckahoe
+Creek and Gaskins Road, 1762 to today*
 
 **Deck (draft):** Tuckahoe Creek, the county line between Henrico and Goochland, ran past the
 southern end of the Carbon Hill coal district. Pits, a slope mine 2,400 feet long, a dredged
@@ -21,8 +21,17 @@ What a person sees now between Broad Street and Patterson Avenue: subdivisions, 
 Tuckahoe Creek Trail on the county line. The coal is all in the south third. Name the roads and
 creeks Chris will check: Lauderdale Drive, Gayton Road, Copperas Creek, Little Tuckahoe Creek,
 Broad Branch.
-*Figure 1:* isoscape view of the box from the south, today, with the mine ground and the
-county line marked (lidar ground, OSM buildings).
+*Figure 1:* isoscape view of the widened area (Broad Street to Patterson Avenue, Route 288 to
+Gaskins Road) from the south, today, with the mine ground, the railroad grades and the county line
+marked (lidar ground, OSM buildings).
+
+## 1a. The maps you may already know
+
+For readers who walked this country with the old sheets: the same frame on Gilmer's map (about
+1862), the USGS Goochland sheet (1890), Brymer's blueprint of the works (1896, fitted), the 1943
+sheets and the 1963-64 sheets with their "OLD RAILROAD GRADE", each with what it prints in its
+own words [`research/maps.md`].
+*Figure 1a:* a "then and now" strip of those maps in one frame, ending with the lidar.
 
 ## 2. The ground and the coal
 
@@ -67,12 +76,20 @@ miners after; the company houses along Gayton Road; the names the records give. 
 records, with the outside review the README calls for.
 *No drawing;* perhaps a table of the recorded deaths with sources.
 
-## 8. The Carbon Hill shafts on the edge
+## 8. The Carbon Hill shafts along Gayton Road
 
-Saunders, Eureka, Gayton, Edge Hill, Barbershop, Deep: one paragraph each with its recorded
+Saunders, Eureka, Gayton, Edge Hill, Barbershop, Deep: one paragraph each, placed on Brymer's
+1896 blueprint with its buildings (breaker, Eggette Plant, commissary, hotel, rows of houses) with its recorded
 depth, and where the state's inventory places the filled shafts [wilkes-1988 pp.11-13;
 va-energy-aml].
 *Figure 7:* a strip map along Gayton Road with each shaft and its depth drawn to scale below.
+
+## 8a. Deep Run, Cedarfield and the Coal Pit Railroad
+
+The southern end of the Deep Run district inside the area: the Cedarfield shafts, the shaft by
+Broad Street and Gaskins Road, and the railroad from the Deep Run pits through Deep Run Park
+(county marker HC-4) and past the Raintree pond to Lorraine [transport.md].
+*Figure 7a:* the two grades in the lidar beside the 1963-64 sheet.
 
 ## 9. What is left and what was built over it
 

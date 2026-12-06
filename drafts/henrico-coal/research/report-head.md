@@ -1,11 +1,33 @@
 # Henrico coal: research report
 
-Research stage, December 6, 2026. Research run with Claude in a cloud session at Chris's
+Research stage, December 6, 2026; widened at 11:01 the same day to Gaskins Road on the east. Research run with Claude in a cloud session at Chris's
 direction; no one was contacted, nothing was signed into. Every fact below carries a source id
 from `sources.md`; every feature is in `gazetteer.json` / `gazetteer.geojson` at full precision.
 Confidence words follow *How it's made* (measured, inferred, guessed).
 
-## The answer first
+## The widened area (December 6, 11:01)
+
+Chris widened the area east to take in Gayton, Deep Run Park, Raintree and Cedarfield. The
+widened area is the land enclosed by US 250 (West Broad Street), Gaskins Road, VA 6 (Patterson
+Avenue) and VA 288, 45.46 km², in `data/box-wide.geojson`. The first box (to Lauderdale Drive)
+is kept as `data/box.geojson`; each gazetteer entry says whether it lies in it (`first_box`).
+What the widening adds:
+
+- **The whole Carbon Hill line.** Saunders, Eureka, Gayton, Edge Hill, Barbershop and Deep
+  shafts are now inside. The Brymer blueprint of March 10, 1896 (Library of Virginia, 1 in = 100
+  ft) shows them with every building of the works and the company village; fitted to three
+  state-inventory shafts it places 15 named features within about 120 m [brymer-1896].
+- **The Deep Run district's southern end.** Nine Cedarfield shafts "reclaimed by others"
+  (located by the state from an engineers' map) and a shaft and subsidence "reclaimed Broad St
+  emergency" by Gaskins Road [va-energy-aml].
+- **The Henrico (Coal Pit) Railroad.** A straight cut beside county marker HC-4 in Deep Run Park
+  and a 1.36 km bank past the pond in Raintree, the line the 1963-64 USGS sheets label "OLD
+  RAILROAD GRADE" [usgs-3dep; henrico-marker-hc4; usgs-glen-allen-1963; usgs-bon-air-1964].
+- **The village of Gayton** (Kingsley), recorded by the state in 1968 [heite-1968 through
+  garlock-2025].
+- **The historic maps and topos** for context on the page: see `maps.md`.
+
+## The answer first (first box)
 
 The box (US 250, Lauderdale Drive, VA 6, VA 288; 18.87 km², half Goochland and half Henrico,
 with Tuckahoe Creek, the county line, down the middle) holds the **southern end of the Carbon
@@ -44,6 +66,7 @@ Hill coal district and the head of the coal's way to Richmond**, not its famous 
 | Henrico side, Gayton Road to Broad Street | moderate (negative) | lidar shows no coal earthworks; developed since the 1960s, so filled shafts could hide; AML lists none |
 | Goochland side, 288 to the creek | moderate (negative) | lidar and AML show none; West Creek's 1990s grading |
 | Underground | low | Wilkes's 1914 skeletal map of Coalbrook exists (Fig. 12) but is not georeferenced |
+| East extension (Lauderdale to Gaskins) | moderate | 19 AML points; Brymer 1896 fitted; lidar viewed in 2 km tiles and three close crops, no automated candidate pass; almost all developed since the 1960s |
 | Owners and patents | low | four unverified 1714-23 patent abstracts; Woodward tract chain from deed books (through Hernigle) |
 
 ## What can be drawn in isoscape, and how sure
@@ -77,8 +100,8 @@ Hill coal district and the head of the coal's way to Richmond**, not its famous 
 
 ## Gaps that matter most
 
-1. **The LVA "Gayton VA - 15 miles from Richmond" map (1896)** and the Gilmer 1862 map: the
-   best sources for buildings, sidings and shafts. Not opened (viewer needs a browser).
+1. **Georeferencing Gilmer 1862 and Redd 1887/1901/1916**, now downloaded: they would place the
+   1862 "Shaft" labels, the owners' tracts and the railroads on today's ground.
 2. **Wilkes Plate 1 inset and Fig. 12, georeferenced**: would place locations 1-10 and the
    Coalbrook workings and settle Lucy White against Cottrell's.
 3. **The creek navigation in the box**: Trout 1964 and a close lidar look at the floodplain.

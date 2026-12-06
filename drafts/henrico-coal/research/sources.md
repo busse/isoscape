@@ -21,6 +21,14 @@ listed as the lead instead.
 | usgs-westhampton-1936 | USGS 1:24,000 Westhampton, VA, 1936 (scan 187185) | USGS HTMC | Public domain. |
 | usgs-glen-allen-1936 | USGS 1:24,000 Glen Allen, VA, 1936 (scan 185138) | USGS HTMC | Public domain. |
 | usgs-hylas-1963, usgs-midlothian-1964 | USGS 1:24,000 Hylas 1963 (185441), Midlothian 1964 (185896) | USGS HTMC | Public domain. |
+| brymer-1896 | G. W. Brymer, eng., *Gayton, Va., 15 miles from Richmond*, "March 10, 1896": tracing of part of the Virginia Coal and Coke Co.'s property showing surface features and buildings with roof materials; with two mounted diagrams of workings ("Gayton Coke Shaft ... June 16, 1896, #23"). Blueprint, 1 in = 100 ft [1:1,200], sheet 103 x 273 cm. North is to the left. | Library of Virginia, Special Collections, G3883.H4H9 1896 .B79, map accession 5463, digital image 08_0451_Stitched; Rosetta IE4173533, IIIF FL4173537 (25,464 x 9,381 px) | Public domain by date. LVA's item page states no license; credit "Library of Virginia". Check LVA's reproduction terms before printing. |
+| gilmer-1862 | *Map of parts of Hanover and Henrico Counties, Virginia*, Chief Engineer's Office, D.N.V. (Jeremy F. Gilmer papers); UNC gives the date 1861-12-31 | UNC Libraries, Southern Historical Collection 00276, <https://dcr.lib.unc.edu/record/63f39df9-9c12-4519-aa37-5dd45f443378>; original TIFF 15,000 x 18,173 px | Public Domain (UNC record). |
+| redd-1887 | Redd and A. Hoen & Co., *Map of the Upper District of Henrico County; Map of the Lower District*, 1887 | LOC 2011586685 (la001282) | LOC G&M: free to use; credit "Library of Congress, Geography and Map Division". |
+| redd-1901 | T. Crawford Redd & Bro., *Map of Henrico County, Virginia*, August 1901 | LOC 2011586610 (la002082) | as above |
+| redd-1916 | T. Crawford Redd & Bro., *Map of Henrico County, Virginia*, 1916 | LOC 2011586687 (la002031) | as above |
+| debow-1856 | S. H. De Bow, *Map of the Springfield & Deep Run Estates on the Coal Lands of the N. York & Richmond Coal Co.*, 1856 | LOC 98688566 (rr003090) | as above |
+| usgs-glen-allen-1963, usgs-bon-air-1964 | USGS 1:24,000 Glen Allen 1963 (185141), Bon Air 1964 (184168): "OLD RAILROAD GRADE" by the Raintree pond | USGS HTMC | Public domain. |
+| henrico-marker-hc4 | County of Henrico marker HC-4, "Old Coal Pit Railroad Bed", Deep Run Park, 1996. Text and coordinates read from HMdb entry 29574 (the marker itself is the source; HMdb is where it was read) | <https://www.hmdb.org/m.asp?m=29574> | Marker text: cite briefly. HMdb photographs belong to their photographer; not used. |
 | osm | OpenStreetMap: roads, streams, places, buildings in the box (Overpass, mail.ru mirror, 2026-12-06) | OpenStreetMap contributors | ODbL 1.0. |
 | tiger | Census TIGERweb State_County, Henrico (51087) and Goochland (51075) | US Census Bureau | Public domain. |
 | jefferson-notes | Thomas Jefferson, *Notes on the State of Virginia*, Query VI (1785/1787) | Avalon Project, Yale Law School. <https://avalon.law.yale.edu/18th_century/jeffvir.asp> | Public domain text. |
@@ -37,12 +45,9 @@ listed as the lead instead.
 
 | id | Source | Reached through | Where to open it |
 |---|---|---|---|
-| lva-gayton-1896 | "Gayton VA - 15 miles from Richmond", blueprint map in two sheets, June 1896 (Saunders, Gayton, Coalbrook workings and surface plant) | garlock-2025 pp.63-90 | Library of Virginia catalog, docid alma990015819420205756 (viewer needs a browser) |
-| gilmer-1862 | Confederate Engineers' map of Hanover and Henrico counties, 1862 (Jeremy F. Gilmer Papers) | garlock-2025 pp.60-62 | UNC Digital Collections <https://dcr.lib.unc.edu/record/63f39df9-9c12-4519-aa37-5dd45f443378> |
-| redd-1887, redd-1901, redd-1916 | Redd and Hoen maps of Henrico County, 1887, 1901, 1916 | garlock-2025 pp.199-206 | LOC 2011586685; g3883h.la002082; 2011586687 |
-| debow-1858 | S. Herries DeBow, Map of the Richmond Coal Field, 1858 | garlock-2025 pp.27-29 | Yale 15811282 |
 | manarin-peple-2011 | Louis Manarin and Charles Peple, *The History of Henrico County*, 2011 | garlock-2025 throughout | Henrico County |
 | manarin-dowdey-1984 | Louis Manarin and Clifford Dowdey, *The History of Henrico County*, 1984 | garlock-2025; hoffman-1988 | University Press of Virginia |
+| heite-1968 | Edward F. Heite, Village of Gayton survey, Virginia Historic Landmarks Commission, January 1968; Heite, *Inventory of Early Architectural and Historic Sites*, County of Henrico, 1976 | garlock-2025 pp.212-226 | Virginia DHR (VCRIS); Henrico County |
 | hernigle-1991 | Jacqueline L. Hernigle, *An Archipelago of Coal Pits: Predicting Archeological Features in the Richmond, Virginia Coalfield*, M.A. thesis, William & Mary, 1991 (Goochland deed book citations for the Woodward/Lucy White tract) | garlock-2025 pp.39-40, 96-98 | W&M ScholarWorks |
 | hoffman-1988 | Robert F. Hoffman and others, *Phase II and Supplemental Phase I Cultural Resource Survey for the Northern Portion of Proposed Route 288*, 1988 (site 44HE665) | garlock-2025 pp.162, 180-182, 192-193 | Virginia DHR archives |
 | trout-1964 | William E. Trout, *Tuckahoe Creek Navigation: Coal to Richmond*, 1964 | garlock-2025 pp.156-158 | Virginia DHR |
@@ -62,6 +67,6 @@ listed as the lead instead.
 ## Not used
 
 City of Richmond and VGIN air photos of 1999-2021 (no recorded license), University of Richmond
-lab files, and any photograph of a person. The Yale, LOC and UNC map viewers and the LVA
-catalog were not opened: no cloud browser was available in this session, and Chris asked for
-the cloud browser, not his own Chrome, for map viewers.
+lab files, and any photograph of a person. On December 6 at 11:01 Chris widened the area and allowed Claude in Chrome on any site; at 11:13
+he approved downloading the five map scans. The LVA, UNC, LOC and Yale maps above were then
+opened. UNC's site showed a bot check that cleared by itself; nothing was signed into.

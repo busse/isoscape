@@ -14,18 +14,23 @@ R = os.path.join(os.path.dirname(__file__), '..')
 D = os.path.join(R, 'data')
 fw = Transformer.from_crs(4326, 26918, always_xy=True).transform
 box = shape(json.load(open(f'{D}/box.geojson'))['features'][0]['geometry'])
-boxm = transform(fw, box)
+box1m = transform(fw, box)   # the first box (US 250, Lauderdale, VA 6, VA 288)
+boxm = transform(fw, shape(json.load(open(f'{D}/box-wide.geojson'))['features'][0]['geometry']))  # widened area (Gaskins Rd east edge), Chris 2026-12-06 11:01
 counties = {f['properties']['NAME'].split()[0]: shape(f['geometry'])
             for f in json.load(open(f'{D}/tiger-counties-henrico-goochland.geojson'))['features']}
 cands = json.load(open(f'{R}/lidar/candidates.json'))
 
+
 FT = 0.3048
+boxm_250 = box1m.buffer(250)
 def where(geom):
     g = transform(fw, geom)
     if boxm.contains(g) or (geom.geom_type != 'Point' and boxm.intersects(g)):
         return 'inside'
     d = boxm.distance(g)
     return f'edge ({d:.0f} m outside)' if d <= 250 else f'context ({d:.0f} m outside)'
+def first_box(geom):
+    return bool(box1m.intersects(transform(fw, geom))) if geom is not None else None
 def county(geom):
     c = geom.centroid if geom.geom_type != 'Point' else geom
     for k, v in counties.items():
@@ -55,6 +60,7 @@ CLUSTERS = [
     ('lucy-white', lambda lat, lon, co=None: False, ''),
 ]
 def cluster_name(fid, lat, lon, co, comment):
+    fid = fid or ''
     if 37.6084 <= lat <= 37.6092 and -77.6390 <= lon <= -77.6370:
         return 'Coalbrook Slope works (Carbon Hill No. 1), behind Lakewood Manor', 'garlock-2025 p.94; wilkes-1988 p.13 loc. 8'
     if co == 'Goochland' and lat < 37.6015:
@@ -66,9 +72,12 @@ def cluster_name(fid, lat, lon, co, comment):
     if fid == 'Ch 2': return 'Gayton Shaft (the inventory calls it "Gayton emergency")', 'va-energy-aml Ch 2; wilkes-1988 p.12 loc. 4'
     if fid == 'Ch 1': return 'Shaft on California Drive (Garlock: probably a Saunders air shaft)', 'garlock-2025 p.70; wilkes-1988 p.11 loc. 1'
     if fid in ('Cm 31', 'Cm 32'): return 'Spoil pile along Gayton Road, Carbon Hill', 'va-energy-aml'
+    if 'Cedarfield' in comment or fid == 'Dg 5': return 'Deep Run district shaft at Cedarfield (Three Chopt Road west of Gaskins)', 'va-energy-aml; garlock-2025 p.148 cluster 4'
+    if fid and fid.startswith('Dg') and lat > 37.640: return 'Deep Run district shaft or pit by West Broad Street near Gaskins Road', 'va-energy-aml; garlock-2025 p.148 cluster 3'
+    if fid and fid.startswith('Dg'): return 'Deep Run district feature', 'va-energy-aml; garlock-2025 pp.135-148'
     return 'Carbon Hill district feature', 'va-energy-aml'
 
-for f in json.load(open(f'{D}/va-energy-aml-points-box-1500m.geojson'))['features']:
+for f in json.load(open(f'{D}/va-energy-aml-points-wide-1000m.geojson'))['features']:
     p = f['properties']; lon, lat = f['geometry']['coordinates']
     g = Point(lon, lat); co = county(g)
     fid = p['FeatureID'] or f"unnumbered {p['FeatureType']} (hand-drawn) {lat:.6f},{lon:.6f}"
@@ -87,14 +96,14 @@ for f in json.load(open(f'{D}/va-energy-aml-points-box-1500m.geojson'))['feature
     if wt: sizes['depth_to_water'] = ft(int(wt.group(1)))
     x, y = fw(lon, lat)
     lm = lidar_match(x, y, p['FeatureType'])
-    name, nsrc = cluster_name(p['FeatureID'], lat, lon, co, com)
+    name, nsrc = cluster_name(p['FeatureID'], lat, lon, co, com) if True else None
     reclaimed = 'reclaimed' in com.lower()
     feats.append({
         'id': 'aml-' + (p['FeatureID'] or f"hd-{lat:.5f}-{lon:.5f}").replace(' ', '').lower(),
         'name': f"{name}: AML {fid}",
         'other_names': [],
         'kind': AMLKIND.get(p['FeatureType'], p['FeatureType']),
-        'county': co, 'box': where(g),
+        'county': co, 'box': where(g), 'first_box': first_box(g),
         'dates': {'recorded': sdate or ('undated in the service' if p['DATA_COLLECTION'] == 'GPS' else 'undated (hand-drawn entry)'),
                   'inventory_survey': '2011-2012 field survey (dates in comments)' if sdate else None},
         'who': None, 'produced': None,
@@ -103,7 +112,7 @@ for f in json.load(open(f'{D}/va-energy-aml-points-box-1500m.geojson'))['feature
                      'how': f"Virginia Energy AML point, DATA_COLLECTION={p['DATA_COLLECTION']}" + ('' if p['DATA_COLLECTION'] == 'GPS' else '; the service gives no method for hand-drawn points'),
                      'confidence': 'measured' if p['DATA_COLLECTION'] == 'GPS' else 'inferred'},
         'lidar': ({'match': f"lidar {lm[1]['kind']} {lm[1]['id']}", 'distance_m': round(lm[0], 1),
-                   'diameter_m': lm[1]['diam_m'], 'relief_m': lm[1]['lrm_m']} if lm else {'match': 'none within 15 m'}),
+                   'diameter_m': lm[1]['diam_m'], 'relief_m': lm[1]['lrm_m']} if lm else ({'match': 'none within 15 m'} if boxm_250.contains(transform(fw, g)) else {'match': 'candidate pass not run here (east extension reviewed by eye only)'})),
         'now': (com or 'no comment in the inventory') + (f" (state inventory, {sdate})" if sdate else ''),
         'reclaimed': reclaimed or bool(p.get('RECLAMATION_METHOD')),
         'water_present': p.get('WaterPresent'),
@@ -121,10 +130,10 @@ for f in json.load(open(f'{D}/va-energy-aml-points-box-1500m.geojson'))['feature
     })
 
 # ---- 2. AML area features (subsidence) ----
-for f in json.load(open(f'{D}/va-energy-aml-areas-box-1500m.geojson'))['features']:
+for f in json.load(open(f'{D}/va-energy-aml-areas-wide-1000m.geojson'))['features']:
     p = f['properties']; g = shape(f['geometry'])
     feats.append({'id': 'aml-' + p['FeatureID'].lower(), 'name': f"Subsidence area, AML {p['FeatureID']}",
-        'other_names': [], 'kind': 'subsidence area', 'county': county(g), 'box': where(g),
+        'other_names': [], 'kind': 'subsidence area', 'county': county(g), 'box': where(g), 'first_box': first_box(g),
         'dates': {'recorded': '2019-06-05 (created_date in the service)'}, 'who': None, 'produced': None,
         'size': {'area_m2': round(p.get('SHAPE.STArea()', 0), 1)},
         'location': {'lat': round(g.centroid.y, 7), 'lon': round(g.centroid.x, 7), 'how': 'AML area polygon (GPS)', 'confidence': 'measured'},
@@ -226,14 +235,52 @@ for i, (sid, nm, kind, dt, sz, desc, la, lo, conf, src) in enumerate(EDGE):
     REC.append(dict(id=sid, name=nm, other_names=[], kind=kind, dates={'worked': dt}, who=None, produced=None, size={'as_recorded': sz},
         location=dict(lat=la, lon=lo, how=desc , confidence=conf),
         now='Developed land; see the AML points along Gayton Road (Ch 1, Ch 2, Cm 29-32).', sources=[tuple(s.strip().split(' ', 1)) for s in src.split(';')],
-        open_questions=[('Exact shaft position', 'LVA "Gayton VA - 15 miles from Richmond" (1896); Wilkes Plate 1 inset, georeferenced')], geom=g, force_box='edge (named in the record as on Lauderdale Drive or east of it)'))
+        open_questions=[('Exact shaft position', 'LVA "Gayton VA - 15 miles from Richmond" (1896); Wilkes Plate 1 inset, georeferenced')], geom=g))
+
+
+# ---- widened area (Chris, 2026-12-06 11:01): Brymer 1896, the Henrico Railroad, Deep Run, Gayton village ----
+fit = json.load(open(f'{D}/brymer-1896-fit.json'))
+def bkind(n):
+    n2 = n.lower()
+    if 'slope' in n2: return 'slope mine head (1896 map)'
+    if 'shaft' in n2: return 'shaft (1896 map)'
+    if 'oven' in n2: return 'coke ovens (1896 map)'
+    if 'plant' in n2: return 'works building (1896 map)'
+    return 'building (1896 map)'
+for name, la, lo in fit['points']:
+    REC.append(dict(id='brymer1896-' + re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-'), name=f'{name}, on the Brymer map of 1896', other_names=[],
+        kind=bkind(name), dates={'mapped': '1896-03-10 (surface); workings tracing dated 1896-06-16'}, who='Virginia Coal and Coke Co. (property); G. W. Brymer, engineer', produced=None, size=None,
+        location=dict(lat=la, lon=lo, how=f"Brymer blueprint (LVA) at half resolution, fitted to AML Ch 2 (Gayton), Cm 30 (Deep Shaft) and Cm 40 (Coalbrook) by a similarity transform: {fit['m_per_px']:.4f} m/px against 0.258 from the stated scale; residuals 40-120 m", confidence='inferred (+/- 120 m)'),
+        now='See the AML points nearby.', sources=[('brymer-1896', 'LVA map accession 5463, FL4173537')], open_questions=[], geom=pt(la, lo)))
+REC.append(dict(id='henrico-rr-grade-deep-run-park', name='Railroad cut at the county marker in Deep Run Park', other_names=['Coal Pit Railroad', 'Henrico Railroad', 'New York and Richmond Railroad (to the north)'],
+    kind='railroad grade (cut)', dates={'built': '1880s (Henrico Railroad) on or beside the 1838-56 coal line; marker erected 1996'}, who='Henrico Coal Mining Co. (W. H. Barnum); County of Henrico (marker HC-4)', produced='coal from the Deep Run and Springfield pits', size={'length_traced_m': 225},
+    location=dict(lat=None, lon=None, how='Straight cut traced in the 3DEP 1 m local relief model through the marker site; marker coordinates through HMdb', confidence='measured (earthwork); inferred (identity, from the county marker)'),
+    now='Inside Deep Run Park, beside marker HC-4 "Old Coal Pit Railroad Bed".', sources=[('henrico-marker-hc4', 'County of Henrico, 1996'), ('usgs-3dep', 'wide DEM'), ('garlock-2025', 'p.137')],
+    open_questions=[('Which line is this: the 1838 RF&P coal branch, the 1856 New York and Richmond line, or the 1880s Henrico Railroad?', 'Redd 1887 (LOC) georeferenced; Board of Public Works reports; Hoffman 1988')], geom=pxline([(7700, 4690), (7580, 4880)])))
+REC.append(dict(id='henrico-rr-grade-raintree', name='Old railroad grade past the Raintree pond (labeled on the 1963-64 USGS sheets)', other_names=['Henrico Railroad', 'Coal Pit Railroad'],
+    kind='railroad grade (bank)', dates={'built': '1880s', 'mapped': 'USGS Glen Allen 1963 and Bon Air 1964: "OLD RAILROAD GRADE"'}, who='Henrico Coal Mining Co.; Henrico Railroad Co.', produced='coal to the R&A (C&O) at Lorraine',
+    size={'length_traced_m': 1360}, location=dict(lat=None, lon=None, how='Straight bank traced in the 3DEP 1 m local relief model along the east side of the pond in Raintree; same line as the 1963-64 USGS label', confidence='measured (earthwork); inferred (identity)'),
+    now='A straight bank in the woods and yards between Ridgefield Parkway and Patterson Avenue.', sources=[('usgs-3dep', 'wide DEM'), ('usgs-glen-allen-1963', 'sheet'), ('usgs-bon-air-1964', 'sheet'), ('garlock-2025', 'p.192 (Gregory\'s Pond)')],
+    open_questions=[('Is the pond the "Gregory\'s Pond" Garlock names?', 'Henrico County GIS hydrography names; Redd 1916')], geom=pxline([(7364, 5645), (7109, 6100), (6655, 6536)])))
+REC.append(dict(id='marker-hc4', name='County marker HC-4, "Old Coal Pit Railroad Bed", Deep Run Park', other_names=[], kind='historical marker',
+    dates={'erected': '1996'}, who='County of Henrico', produced=None, size=None, location=dict(lat=37.62535, lon=-77.58603, how='Marker GPS as published by HMdb (37 37.521 N, 77 35.162 W); not visited', confidence='inferred'),
+    now='Standing (as of HMdb\'s 2010 photographs).', sources=[('henrico-marker-hc4', '')], open_questions=[], geom=pt(37.62535, -77.58603)))
+REC.append(dict(id='gayton-village', name='Village of Gayton (company houses, commissary, clubhouse, church, hotel)', other_names=['Gayton Town', 'Carbon Hill'], kind='miners\' village',
+    dates={'built': '1880s-1900s', 'recorded': '1968 (E. F. Heite, Virginia Historic Landmarks Commission)'}, who='Richmond Coal Mining and Manufacturing Co.; Old Dominion Development Co.', produced=None, size={'as_recorded': 'about 40 duplex miners\' houses of 6-8 rooms (Garlock from period accounts)'},
+    location=dict(lat=37.624, lon=-77.611, how='Garlock: the DHR area "off of present-day Gayton Road west of Pump Run in the current Kingsley neighborhood"; point is a guess at that neighborhood; the 1896 map puts the slate-roofed rows along the railroad and Gayton Road farther west (see brymer1896 entries)', confidence='guessed (+/- 400 m)'),
+    now='Kingsley subdivision; no structures survive per Garlock.', sources=[('garlock-2025', 'pp.207-228'), ('heite-1968', 'through garlock-2025 p.213')],
+    open_questions=[('The DHR site number and boundary', 'VCRIS (DHR) record for the Village of Gayton; Heite 1976 inventory')], geom=pt(37.624, -77.611)))
+REC.append(dict(id='gilmer-1862-shafts', name='Coal Pits railroad terminus and three "Shaft" labels on the Gilmer map', other_names=[], kind='map record (Gilmer 1862)',
+    dates={'mapped': 'about 1862 (UNC dates it 1861-12-31)'}, who='Confederate Engineers (J. F. Gilmer)', produced=None, size=None,
+    location=dict(lat=None, lon=None, how='The map draws the railroad north along Copperas Creek to a terminus marked "Shaft" near T. Redd, with two more "Shaft" labels south of it beside "Mrs Werth" and opposite "Crouch"; not georeferenced', confidence='guessed'),
+    now='Compare the Brymer 1896 shafts.', sources=[('gilmer-1862', 'UNC 00276_op0318_0001')], open_questions=[('Georeference the sheet', 'control points: Short Pump, Copperas Creek mouth, Quioccasin Road, Tuckahoe Creek bends')], geom=None))
 
 for r in REC:
     g = r.pop('geom'); fb = r.pop('force_box', None)
     loc = r.pop('location')
     feats.append({'id': r['id'], 'name': r['name'], 'other_names': r['other_names'], 'kind': r['kind'],
         'county': county(g) if g else ('Henrico and Goochland' if r['id'] in ('tuckahoe-navigation', 'county-line') else 'Henrico'),
-        'box': fb or (where(g) if g else 'inside (by description)'),
+        'box': fb or (where(g) if g else 'inside (by description)'), 'first_box': first_box(g),
         'dates': r['dates'], 'who': r['who'], 'produced': r['produced'], 'size': r['size'],
         'location': loc, 'now': r['now'],
         'confidence': {'location': loc['confidence']},
@@ -244,7 +291,7 @@ for r in REC:
 
 # ---- 4. Lidar earthworks in the mine ground with no AML point within 15 m ----
 from shapely.ops import unary_union
-amlpts = [(fw(f['location']['lon'], f['location']['lat']), f['id']) for f in feats if f['id'].startswith('aml-') and f['box'] == 'inside' and f['geometry']['type'] == 'Point']
+amlpts = [(fw(f['location']['lon'], f['location']['lat']), f['id']) for f in feats if f['id'].startswith('aml-') and f['first_box'] and f['geometry']['type'] == 'Point']
 zone = unary_union([Point(p).buffer(150) for p, _ in amlpts])
 matched = {f['lidar']['match'].split()[-1] for f in feats if f.get('lidar', {}).get('match', '').startswith('lidar')}
 for c in cands:
@@ -253,7 +300,7 @@ for c in cands:
     g = Point(c['lon'], c['lat'])
     cls = f'probably the same feature as {near} (offset {d:.0f} m)' if d < 40 else 'seen in lidar, not yet in any record'
     feats.append({'id': 'lidar-' + c['id'].lower(), 'name': f"Lidar {c['kind']} {c['id']} in the Carbon Hill mine ground", 'other_names': [],
-        'kind': 'depression (pit or collapsed shaft)' if c['kind'] == 'pit' else 'mound (spoil heap)', 'county': county(g), 'box': where(g),
+        'kind': 'depression (pit or collapsed shaft)' if c['kind'] == 'pit' else 'mound (spoil heap)', 'county': county(g), 'box': where(g), 'first_box': first_box(g),
         'dates': {'recorded': 'lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06'}, 'who': None, 'produced': None,
         'size': {'diameter_m': c['diam_m'], 'area_m2': c['area_m2'], 'relief_m': c['lrm_m'], 'note': 'relief against a 10 m-sigma smoothed surface, so true depth or height is greater'},
         'location': {'lat': c['lat'], 'lon': c['lon'], 'how': 'centroid of the lidar blob, 3DEP 1 m', 'confidence': 'measured'},

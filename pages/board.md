@@ -32,7 +32,7 @@ This page is generated from the project's board (`catalog/pipeline.json`) by `to
 - **Explorer on a phone: no sideways scroll; compare sliders by thumb**: approved for production by the owner on 2026-11-21; merged and published. Tested in Chrome's phone emulation only: the owner's check on an iPhone is still worth doing (no sideways scroll; slider drag, tap and swipe; lightbox buttons).
 - **Richmond Underground: what lies under the city (research brief)**: Choose a form (or none) from drafts/richmond-underground/research/report.md and answer research/for-chris.md, including the sensitive items (burial grounds, the well, Lumpkin’s Jail, the tunnel).
 - **Figure index at the top of articles**: Try the figure strip under the deck on a few pages in the local preview (floods, Jackson Ward, a cutaway page) on desktop and phone. It appears on every page with three figures or more; say whether that default is right, then merge.
-- **Coal on Tuckahoe Creek: the Carbon Hill mines in the west end of Henrico (story)**: Take it to an outline? Answer drafts/henrico-coal/research/for-chris.md (edge of the box, opening the 1896 and 1862 maps in Chrome, georeferencing Wilkes, form).
+- **Coal in the west end: Carbon Hill, Deep Run and the railroads, Tuckahoe Creek to Gaskins Road (story)**: Take it to an outline? Open items in drafts/henrico-coal/research/for-chris.md: Saunders Shaft placement, georeferencing Gilmer and Redd, which maps lead the then-and-now strip.
 
 ## Research
 
@@ -41,7 +41,7 @@ This page is generated from the project's board (`catalog/pipeline.json`) by `to
 | — | Our own transcription of Richmond's 48 HOLC area-description forms, from the public-domain scans | research | — | no |
 | — | Trace the 1952 streets of Navy Hill and Gilpin Court for the Jackson Ward views | research | — | no |
 | — | Richmond Underground: what lies under the city (research brief) | research | — | no |
-| — | Coal on Tuckahoe Creek: the Carbon Hill mines in the west end of Henrico (story) | story | — | no |
+| — | Coal in the west end: Carbon Hill, Deep Run and the railroads, Tuckahoe Creek to Gaskins Road (story) | story | — | no |
 
 ## Final draft
 

@@ -1,11 +1,33 @@
 # Henrico coal: research report
 
-Research stage, December 6, 2026. Research run with Claude in a cloud session at Chris's
+Research stage, December 6, 2026; widened at 11:01 the same day to Gaskins Road on the east. Research run with Claude in a cloud session at Chris's
 direction; no one was contacted, nothing was signed into. Every fact below carries a source id
 from `sources.md`; every feature is in `gazetteer.json` / `gazetteer.geojson` at full precision.
 Confidence words follow *How it's made* (measured, inferred, guessed).
 
-## The answer first
+## The widened area (December 6, 11:01)
+
+Chris widened the area east to take in Gayton, Deep Run Park, Raintree and Cedarfield. The
+widened area is the land enclosed by US 250 (West Broad Street), Gaskins Road, VA 6 (Patterson
+Avenue) and VA 288, 45.46 km², in `data/box-wide.geojson`. The first box (to Lauderdale Drive)
+is kept as `data/box.geojson`; each gazetteer entry says whether it lies in it (`first_box`).
+What the widening adds:
+
+- **The whole Carbon Hill line.** Saunders, Eureka, Gayton, Edge Hill, Barbershop and Deep
+  shafts are now inside. The Brymer blueprint of March 10, 1896 (Library of Virginia, 1 in = 100
+  ft) shows them with every building of the works and the company village; fitted to three
+  state-inventory shafts it places 15 named features within about 120 m [brymer-1896].
+- **The Deep Run district's southern end.** Nine Cedarfield shafts "reclaimed by others"
+  (located by the state from an engineers' map) and a shaft and subsidence "reclaimed Broad St
+  emergency" by Gaskins Road [va-energy-aml].
+- **The Henrico (Coal Pit) Railroad.** A straight cut beside county marker HC-4 in Deep Run Park
+  and a 1.36 km bank past the pond in Raintree, the line the 1963-64 USGS sheets label "OLD
+  RAILROAD GRADE" [usgs-3dep; henrico-marker-hc4; usgs-glen-allen-1963; usgs-bon-air-1964].
+- **The village of Gayton** (Kingsley), recorded by the state in 1968 [heite-1968 through
+  garlock-2025].
+- **The historic maps and topos** for context on the page: see `maps.md`.
+
+## The answer first (first box)
 
 The box (US 250, Lauderdale Drive, VA 6, VA 288; 18.87 km², half Goochland and half Henrico,
 with Tuckahoe Creek, the county line, down the middle) holds the **southern end of the Carbon
@@ -44,6 +66,7 @@ Hill coal district and the head of the coal's way to Richmond**, not its famous 
 | Henrico side, Gayton Road to Broad Street | moderate (negative) | lidar shows no coal earthworks; developed since the 1960s, so filled shafts could hide; AML lists none |
 | Goochland side, 288 to the creek | moderate (negative) | lidar and AML show none; West Creek's 1990s grading |
 | Underground | low | Wilkes's 1914 skeletal map of Coalbrook exists (Fig. 12) but is not georeferenced |
+| East extension (Lauderdale to Gaskins) | moderate | 19 AML points; Brymer 1896 fitted; lidar viewed in 2 km tiles and three close crops, no automated candidate pass; almost all developed since the 1960s |
 | Owners and patents | low | four unverified 1714-23 patent abstracts; Woodward tract chain from deed books (through Hernigle) |
 
 ## What can be drawn in isoscape, and how sure
@@ -77,8 +100,8 @@ Hill coal district and the head of the coal's way to Richmond**, not its famous 
 
 ## Gaps that matter most
 
-1. **The LVA "Gayton VA - 15 miles from Richmond" map (1896)** and the Gilmer 1862 map: the
-   best sources for buildings, sidings and shafts. Not opened (viewer needs a browser).
+1. **Georeferencing Gilmer 1862 and Redd 1887/1901/1916**, now downloaded: they would place the
+   1862 "Shaft" labels, the owners' tracts and the railroads on today's ground.
 2. **Wilkes Plate 1 inset and Fig. 12, georeferenced**: would place locations 1-10 and the
    Coalbrook workings and settle Lucy White against Cottrell's.
 3. **The creek navigation in the box**: Trout 1964 and a close lidar look at the floodplain.
@@ -93,7 +116,51 @@ record as on Lauderdale Drive or within 250 m), context (up to 1.5 km).
 
 | Box | Id | Kind | County | Lat, lon | Size (source units, m) | Now | Loc. conf. |
 |---|---|---|---|---|---|---|---|
+| inside | aml-dg16 | vertical opening (shaft or air shaft) | Henrico | 37.6453383, -77.5733785 |  | reclaimed Broad St emergency (state inventory, 2011-06-29) | measured |
+| inside | aml-dg15 | vertical opening (shaft or air shaft) | Henrico | 37.6452917, -77.5735568 |  | reclaimed Broad St subsidence (state inventory, 2011-06-29) | measured |
+| inside | aml-dg63 | pit | Henrico | 37.6442483, -77.5747885 |  | possible mine feature, cuts railroad in half, large rock covering pit (put there on purpose?) (state inventory, 2012-01- | measured |
+| inside | aml-dg5 | vertical opening (shaft or air shaft) | Henrico | 37.634037, -77.5835539 |  | Previously reclaimed shaft, shaft reclaimed by others | measured |
+| inside | aml-dg72 | pit | Henrico | 37.633855, -77.5836335 |  | Cedarfield shaft 5, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012- | measured |
+| inside | aml-dg71 | pit | Henrico | 37.633795, -77.5834868 |  | Cedarfield shaft 4, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012- | measured |
+| inside | aml-dg70 | pit | Henrico | 37.6337083, -77.5837901 |  | Cedarfield shaft 6, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012- | measured |
+| inside | aml-dg69 | pit | Henrico | 37.6335517, -77.5836518 |  | Cedarfield shaft 8, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012- | measured |
+| inside | aml-dg68 | pit | Henrico | 37.633545, -77.5838135 |  | Cedarfield shaft 7, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012- | measured |
+| inside | aml-dg66 | pit | Henrico | 37.6327733, -77.5840418 |  | Cedarfield shaft 14, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012 | measured |
+| inside | aml-dg67 | pit | Henrico | 37.6326217, -77.5838501 |  | Cedarfield shaft 13, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012 | measured |
+| inside | aml-dg65 | pit | Henrico | 37.6325967, -77.5840035 |  | Cedarfield shaft 12, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012 | measured |
+| inside | aml-dg64 | pit | Henrico | 37.6325767, -77.5840268 |  | Cedarfield shaft 11, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012 | measured |
+| inside | brymer1896-shaft-no-buildings-1-mile-to-north-gayton | shaft (1896 map) | Henrico | 37.632437, -77.638403 |  | See the AML points nearby. | inferred (+/- 120 m) |
+| inside | saunders-shaft | shaft | Henrico | 37.6321178, -77.6383728 | 220 ft shaft; Coke seam at 200 ft; 20 ft sump | Developed land; see the AML points along Gayton Road (Ch 1, Ch 2, Cm 29-32). | guessed |
+| inside | brymer1896-saunders-shaft | shaft (1896 map) | Henrico | 37.63089, -77.638305 |  | See the AML points nearby. | inferred (+/- 120 m) |
+| inside | aml-ch1 | vertical opening (shaft or air shaft) | Henrico | 37.6295525, -77.6380661 |  | reclaimed shaft, reclaimed by owner (state inventory, 2012-03-02) | measured |
+| inside | brymer1896-old-shaft-red-near-eggette-plant | shaft (1896 map) | Henrico | 37.627685, -77.638128 |  | See the AML points nearby. | inferred (+/- 120 m) |
+| inside | brymer1896-eggette-plant | works building (1896 map) | Henrico | 37.627615, -77.637891 |  | See the AML points nearby. | inferred (+/- 120 m) |
+| inside | eureka-shaft | shaft | Henrico | 37.6275, -77.6382 | 230 ft to the Coke seam (Wilkes); 288 ft (Kimball 1866) | Developed land; see the AML points along Gayton Road (Ch 1, Ch 2, Cm 29-32). | guessed |
+| inside | brymer1896-gayton-shaft | shaft (1896 map) | Henrico | 37.62541, -77.638047 |  | See the AML points nearby. | inferred (+/- 120 m) |
+| inside | aml-ch2 | vertical opening (shaft or air shaft) | Henrico | 37.625371, -77.6376006 |  | reclaimed Gayton emergency (state inventory, 2012-03-02) | measured |
+| inside | gayton-shaft | shafts and slope | Henrico | 37.625371, -77.637601 | Breaker/Orchard shaft 180 ft; new shaft 325 ft; slope 1000 ft at 30 degrees; longest level 3000 ft | Developed land; see the AML points along Gayton Road (Ch 1, Ch 2, Cm 29-32). | measured (AML GPS) |
+| inside | marker-hc4 | historical marker | Henrico | 37.62535, -77.58603 |  | Standing (as of HMdb's 2010 photographs). | inferred |
+| inside | gayton-village | miners' village | Henrico | 37.624, -77.611 | about 40 duplex miners' houses of 6-8 rooms (Garlock from period accounts) | Kingsley subdivision; no structures survive per Garlock. | guessed (+/- 400 m) |
+| inside | brymer1896-commissary | building (1896 map) | Henrico | 37.623886, -77.638683 |  | See the AML points nearby. | inferred (+/- 120 m) |
+| inside | aml-cm 33 | subsidence area | Henrico | 37.6230357, -77.6360823 |  | 3-2-12, large spoil pile, mine dump area? | measured |
+| inside | brymer1896-locomotive-house | building (1896 map) | Henrico | 37.622585, -77.638419 |  | See the AML points nearby. | inferred (+/- 120 m) |
+| inside | aml-cm 34 | subsidence area | Henrico | 37.6220755, -77.6364569 |  | 3-2-12, mine dump | measured |
+| inside | brymer1896-old-shaft-no-buildings | shaft (1896 map) | Henrico | 37.621349, -77.638767 |  | See the AML points nearby. | inferred (+/- 120 m) |
+| inside | aml-cm 35 | subsidence area | Henrico | 37.6209752, -77.6365772 |  | 3-2-12, mine dump, photo | measured |
+| inside | aml-cm32 | gob or spoil pile | Henrico | 37.6207367, -77.6363301 |  | spoil pile, no obvious opening (state inventory, 2012-03-02) | measured |
+| inside | brymer1896-old-stone-no-buildings | building (1896 map) | Henrico | 37.620529, -77.639954 |  | See the AML points nearby. | inferred (+/- 120 m) |
+| inside | aml-cm31 | gob or spoil pile | Henrico | 37.6185983, -77.6375035 |  | spoil pile, no obvious opening (state inventory, 2012-03-02) | measured |
+| inside | edge-hill-shaft | shaft | Henrico | 37.618457, -77.636113 | B coal at 264 ft; Coke seam at 180 ft | Developed land; see the AML points along Gayton Road (Ch 1, Ch 2, Cm 29-32). | guessed |
+| inside | barbershop-shaft | shaft | Henrico | 37.6184, -77.6385 | depth not recorded | Developed land; see the AML points along Gayton Road (Ch 1, Ch 2, Cm 29-32). | guessed |
+| inside | brymer1896-hotel | building (1896 map) | Henrico | 37.617583, -77.63747 |  | See the AML points nearby. | inferred (+/- 120 m) |
+| inside | usgs-1943-mine-symbol | map record of a mine | Henrico | 37.61636, -77.63835 |  | Within 40 m of AML Cm 29, the shaft reclaimed under the NOVA swim center. | measured (map position, +/- 25 m) |
+| inside | aml-cm29 | vertical opening (shaft or air shaft) | Henrico | 37.6162737, -77.6379119 |  | reclaimed during construction of NOVA swimming center, was located under building, water in pool kept draining out (stat | measured |
+| inside | aml-cm30 | vertical opening (shaft or air shaft) | Henrico | 37.6145533, -77.6397568 |  | reclaimed Deep Shaft (state inventory, 2011-06-29) | measured |
+| inside | brymer1896-air-shaft | shaft (1896 map) | Henrico | 37.6145, -77.638158 |  | See the AML points nearby. | inferred (+/- 120 m) |
+| inside | brymer1896-deep-shaft | shaft (1896 map) | Henrico | 37.614357, -77.638431 |  | See the AML points nearby. | inferred (+/- 120 m) |
+| inside | brymer1896-coke-ovens | coke ovens (1896 map) | Henrico | 37.609566, -77.639511 |  | See the AML points nearby. | inferred (+/- 120 m) |
 | inside | aml-cm36 | vertical opening (shaft or air shaft) | Henrico | 37.6090267, -77.6373451 |  | reclaimed Tuckahoe Creek Emergency, location approximate, no markers (state inventory, 2012-03-13) | measured |
+| inside | brymer1896-coalbrook-slope-head | slope mine head (1896 map) | Henrico | 37.608915, -77.639392 |  | See the AML points nearby. | inferred (+/- 120 m) |
 | inside | aml-cm37 | equipment or facility (relict structure) | Henrico | 37.608905, -77.6374168 |  | relict structure, bricks and concrete, lots of clinker around (state inventory, 2012-03-13) | measured |
 | inside | coalbrook-slope | slope mine with shafts (main slope, Mule Shaft, Engine Shaft, No. 3 Slope) | Henrico | 37.60876, -77.63851 | main slope length 1658, later 2400 ft (505, later 732 m); main level 1360 downslope ft (414.5 m); south main level 1400 ft (426.72 m); mule shaft meets slope at | Reclaimed by the state as an emergency project (AML Cm 40, comment dated 2012-03-13: "location approximate, no markers") | inferred |
 | inside | aml-cm40 | vertical opening (shaft or air shaft) | Henrico | 37.6087583, -77.6385118 |  | reclaimed Coalbrook emergency, location approximate, no markers (state inventory, 2012-03-13) | measured |
@@ -101,6 +168,7 @@ record as on Lauderdale Drive or within 250 m), context (up to 1.5 km).
 | inside | aml-cm39 | mine opening | Henrico | 37.60856, -77.6379168 |  | possible slope entrance, small area of subsidence with open hole likely used as animal den, hole approx 2' across (state | measured |
 | inside | aml-cm38 | mine opening | Henrico | 37.6084917, -77.6375885 | plan 15 x 10 ft (4.6 x 3.0 m); depth open 6 ft (1.83 m) | 15'x10', 6' deep, large amt of spoil (state inventory, 2012-03-13) | measured |
 | inside | lidar-l144 | depression (pit or collapsed shaft) | Henrico | 37.6082757, -77.6375801 | diameter 13.3 m; relief -1.01 m | visible in bare-earth lidar; ground not visited | measured |
+| inside | brymer1896-shaft-by-fan-house-coalbrook | shaft (1896 map) | Henrico | 37.608088, -77.63777 |  | See the AML points nearby. | inferred (+/- 120 m) |
 | inside | aml-cm1 | other | Henrico | 37.6059883, -77.637207 |  | Rail line with ground level, waterfilled brick walls | measured |
 | inside | tjrr-watering-trough | railroad structure: brick-lined trough on the grade | Henrico | 37.605988, -77.637207 |  | Brick walls at ground level, filled with water (AML Cm 1). | measured |
 | inside | aml-0532s001 | subsidence area | Henrico | 37.6058588, -77.6381315 |  | subsidence features, 15' circular with water and 20' area, no spoil, dry | measured |
@@ -172,21 +240,51 @@ record as on Lauderdale Drive or within 250 m), context (up to 1.5 km).
 | inside | county-line | land boundary | Henrico and Goochland | line or none |  | Unchanged; the Tuckahoe Creek Trail follows it. | measured |
 | inside | deep-run-turnpike | coal road (turnpike) | Henrico | line or none | width 40 ft (12.19 m) | US 250, the north edge of the box. | inferred |
 | inside | quioccasin-road-woodwards-bridge | coal road and creek crossing | Henrico | line or none |  | Unknown; a straight linear feature crosses the floodplain in the lidar near 37.638 N (tile t10), not yet matched. | guessed |
-| edge | saunders-shaft | shaft | Henrico | 37.6321178, -77.6383728 | 220 ft shaft; Coke seam at 200 ft; 20 ft sump | Developed land; see the AML points along Gayton Road (Ch 1, Ch 2, Cm 29-32). | guessed |
-| edge | aml-ch1 | vertical opening (shaft or air shaft) | Henrico | 37.6295525, -77.6380661 |  | reclaimed shaft, reclaimed by owner (state inventory, 2012-03-02) | measured |
-| edge | eureka-shaft | shaft | Henrico | 37.6275, -77.6382 | 230 ft to the Coke seam (Wilkes); 288 ft (Kimball 1866) | Developed land; see the AML points along Gayton Road (Ch 1, Ch 2, Cm 29-32). | guessed |
-| edge | gayton-shaft | shafts and slope | Henrico | 37.625371, -77.637601 | Breaker/Orchard shaft 180 ft; new shaft 325 ft; slope 1000 ft at 30 degrees; longest level 3000 ft | Developed land; see the AML points along Gayton Road (Ch 1, Ch 2, Cm 29-32). | measured (AML GPS) |
+| inside | henrico-rr-grade-deep-run-park | railroad grade (cut) | Henrico | line or none |  | Inside Deep Run Park, beside marker HC-4 "Old Coal Pit Railroad Bed". | measured (earthwork); inferred (identity, from the county marker) |
+| inside | henrico-rr-grade-raintree | railroad grade (bank) | Henrico | line or none |  | A straight bank in the woods and yards between Ridgefield Parkway and Patterson Avenue. | measured (earthwork); inferred (identity) |
+| inside | gilmer-1862-shafts | map record (Gilmer 1862) | Henrico | line or none |  | Compare the Brymer 1896 shafts. | guessed |
+| edge | aml-dg57 | SA | Henrico | 37.6471883, -77.5706668 |  | spoil piles, no obvious opening, possibly reclaimed during suburban construction (state inventory, 2011-12-15) | measured |
+| edge | aml-dg17 | vertical opening (shaft or air shaft) | Henrico | 37.6455257, -77.5733548 |  | emergency collapse in roadway, reclaimed by VDOT (state inventory, 2011-06-29) | measured |
 | edge | broad-branch-head | canal origin (creek mouth) | Goochland | 37.62294, -77.66573 |  | Creek mouth in the West Creek area, Goochland. | inferred |
-| edge | edge-hill-shaft | shaft | Henrico | 37.618457, -77.636113 | B coal at 264 ft; Coke seam at 180 ft | Developed land; see the AML points along Gayton Road (Ch 1, Ch 2, Cm 29-32). | guessed |
-| edge | barbershop-shaft | shaft | Henrico | 37.6184, -77.6385 | depth not recorded | Developed land; see the AML points along Gayton Road (Ch 1, Ch 2, Cm 29-32). | guessed |
-| edge | aml-cm30 | vertical opening (shaft or air shaft) | Henrico | 37.6145533, -77.6397568 |  | reclaimed Deep Shaft (state inventory, 2011-06-29) | measured |
 | edge | lidar-l215 | mound (spoil heap) | Goochland | 37.598427, -77.6416456 | diameter 24.8 m; relief 1.76 m | visible in bare-earth lidar; ground not visited | measured |
 | edge | lidar-l220 | depression (pit or collapsed shaft) | Goochland | 37.5981127, -77.6397185 | diameter 21.4 m; relief -1.18 m | visible in bare-earth lidar; ground not visited | measured |
-| context | aml-ch2 | vertical opening (shaft or air shaft) | Henrico | 37.625371, -77.6376006 |  | reclaimed Gayton emergency (state inventory, 2012-03-02) | measured |
-| context | aml-cm 33 | subsidence area | Henrico | 37.6230357, -77.6360823 |  | 3-2-12, large spoil pile, mine dump area? | measured |
-| context | aml-cm 34 | subsidence area | Henrico | 37.6220755, -77.6364569 |  | 3-2-12, mine dump | measured |
-| context | aml-cm 35 | subsidence area | Henrico | 37.6209752, -77.6365772 |  | 3-2-12, mine dump, photo | measured |
-| context | aml-cm32 | gob or spoil pile | Henrico | 37.6207367, -77.6363301 |  | spoil pile, no obvious opening (state inventory, 2012-03-02) | measured |
-| context | aml-cm31 | gob or spoil pile | Henrico | 37.6185983, -77.6375035 |  | spoil pile, no obvious opening (state inventory, 2012-03-02) | measured |
-| context | usgs-1943-mine-symbol | map record of a mine | Henrico | 37.61636, -77.63835 |  | Within 40 m of AML Cm 29, the shaft reclaimed under the NOVA swim center. | measured (map position, +/- 25 m) |
-| context | aml-cm29 | vertical opening (shaft or air shaft) | Henrico | 37.6162737, -77.6379119 |  | reclaimed during construction of NOVA swimming center, was located under building, water in pool kept draining out (stat | measured |
+| context | aml-dg22 | mine opening | Henrico | 37.6496533, -77.5710051 | diameter 20 ft (6.1 m); plan 10 x 20 ft (3.0 x 6.1 m); depth open 3 ft (0.91 m) | 10'x20' diameter, 3' deep, small amt of spoil (state inventory, 2011-11-30) | measured |
+| context | aml-dg19 | mine opening | Henrico | 37.6495867, -77.5709568 | diameter 10 ft (3.05 m); depth open 5 ft (1.52 m) | 10' circular diameter, 5' deep, small amt of spoil (state inventory, 2011-11-30) | measured |
+| context | aml-dg21 | mine opening | Henrico | 37.6495833, -77.5710735 | diameter 15 ft (4.57 m) | approx 15' circular diameter, depth unknown because full of trash and leaves, small amt of spoil (state inventory, 2011- | measured |
+| context | aml-dg20 | mine opening | Henrico | 37.6495817, -77.5709735 | depth open 6 ft (1.83 m) | slope entry, 20' long x 8' wide, 6' deep, very small amt of spoil (state inventory, 2011-11-30) | measured |
+| context | aml-dg18 | mine opening | Henrico | 37.6495333, -77.5708818 | plan 10 x 6 ft (3.0 x 1.8 m); depth open 4 ft (1.22 m) | 10'x6', 4' deep, small amt of water,  small amt of spoil (state inventory, 2011-11-30) | measured |
+| context | aml-dg53 | pit | Henrico | 37.6495267, -77.5676885 | plan 5 x 6 ft (1.5 x 1.8 m); depth open 2 ft (0.61 m) | 5'x6', 2' deep, very small amt of spoil (state inventory, 2011-12-01) | measured |
+| context | aml-dg26 | HWB | Henrico | 37.6494017, -77.5710885 |  | water body appprox. 70' long, 30' wide, depth unknown, signs of visitation, very close to houses (state inventory, 2011- | measured |
+| context | aml-dg23 | mine opening | Henrico | 37.64938, -77.5711385 | diameter 8 ft (2.44 m); depth open 3 ft (0.91 m) | 8' circular diamete, 3' deep, small amt of spoil (state inventory, 2011-11-30) | measured |
+| context | aml-dg52 | mine opening | Henrico | 37.6493283, -77.5681351 | depth open 5 ft (1.52 m) | 10' circular , 5' deep (state inventory, 2011-12-01) | measured |
+| context | aml-dg24 | HWB | Henrico | 37.6492733, -77.5711285 | plan 40 x 20 ft (12.2 x 6.1 m) | snowman shaped water body, depth unknown, approx 40'x20' and 10'x10', small amt of spoil (state inventory, 2011-11-30) | measured |
+| context | aml-dg51 | mine opening | Henrico | 37.64924, -77.5682985 | depth open 8 ft (2.44 m) | 12' circular , 8' deep (state inventory, 2011-12-01) | measured |
+| context | aml-dg49 | mine opening | Henrico | 37.6487867, -77.5682101 | depth open 4 ft (1.22 m) | 8' circular , 4' deep (state inventory, 2011-12-01) | measured |
+| context | aml-dg27 | vertical opening (shaft or air shaft) | Henrico | 37.6487717, -77.5708551 |  | reclaimed Deep Run Shaft (state inventory, 2011-11-30) | measured |
+| context | aml-dg48 | mine opening | Henrico | 37.64875, -77.5682301 | depth open 6 ft (1.83 m) | 12' circular , 6' deep (state inventory, 2011-12-01) | measured |
+| context | aml-dg46 | mine opening | Henrico | 37.6487, -77.5682335 | depth open 4 ft (1.22 m) | 20' circular , 4' deep (state inventory, 2011-12-01) | measured |
+| context | aml-dg45 | mine opening | Henrico | 37.6486733, -77.5683285 | depth open 5 ft (1.52 m) | 8' circular , 5' deep (state inventory, 2011-12-01) | measured |
+| context | aml-dg47 | mine opening | Henrico | 37.6486567, -77.5681985 | depth open 5 ft (1.52 m) | 10' circular , 5' deep (state inventory, 2011-12-01) | measured |
+| context | aml-dg44 | mine opening | Henrico | 37.64857, -77.5684751 | depth open 10 ft (3.05 m) | 10' circular , 10' deep (state inventory, 2011-12-01) | measured |
+| context | aml-dg42 | spoil pile | Henrico | 37.648405, -77.5682268 | diameter 15 ft (4.57 m); depth open 2 ft (0.61 m) | 15' circular diameter, 2' deep, no spoil (state inventory, 2011-12-01) | measured |
+| context | aml-dg36 | spoil pile | Henrico | 37.6483883, -77.5686101 | diameter 5 ft (1.52 m); depth open 3 ft (0.91 m) | 2 small slumps, 5' circular diameter & 3' circular diameter, 3' deep (state inventory, 2011-12-01) | measured |
+| context | aml-dg35 | spoil pile | Henrico | 37.6483583, -77.5685568 | plan 5 x 7 ft (1.5 x 2.1 m); depth open 3 ft (0.91 m) | 5'x7', 3' deep, no spoil (state inventory, 2011-12-01) | measured |
+| context | aml-dg40 | mine opening | Henrico | 37.6483567, -77.5689568 | diameter 10 ft (3.05 m); depth open 8 ft (2.44 m) | 10' circular diameter, 8' deep, moderate amt of spoil (state inventory, 2011-12-01) | measured |
+| context | aml-dg41 | mine opening | Henrico | 37.6483367, -77.5684685 | diameter 6 ft (1.83 m); depth open 6 ft (1.83 m) | 2 small mine openings, 5-6' deep, 6' circular diameter and 10' circular diameter, moderate amt of spoil (state inventory | measured |
+| context | aml-dg39 | mine opening | Henrico | 37.6483217, -77.5689401 | diameter 8 ft (2.44 m); depth open 6 ft (1.83 m) | 8' circular diameter, 6' deep, moderate amt of spoil (state inventory, 2011-12-01) | measured |
+| context | aml-dg37 | mine opening | Henrico | 37.64832, -77.5687685 | diameter 7 ft (2.13 m); depth open 5 ft (1.52 m) | 7' circular diameter, 5' deep, small amt of spoil (state inventory, 2011-12-01) | measured |
+| context | aml-dg34 | mine opening | Henrico | 37.6482917, -77.5686101 | diameter 8 ft (2.44 m); depth open 6 ft (1.83 m) | 8' circular diameter, 6' deep, moderate amt of spoil (state inventory, 2011-12-01) | measured |
+| context | aml-dg38 | mine opening | Henrico | 37.6482667, -77.5689451 | plan 10 x 8 ft (3.0 x 2.4 m); depth open 7 ft (2.13 m) | 10'x8', 7' deep, moderate amt of spoil (state inventory, 2011-12-01) | measured |
+| context | aml-dg14 | mine opening | Henrico | 37.6482383, -77.5718185 | depth open 3 ft (0.91 m) | oblong shape, 20' long, 10' wide, 3' deep, small amt of spoil (state inventory, 2011-06-29) | measured |
+| context | aml-dg31 | mine opening | Henrico | 37.6481683, -77.5687218 |  | slope entry, large amt of spoil (state inventory, 2011-12-01) | measured |
+| context | aml-dg12 | mine opening | Henrico | 37.6481267, -77.5719235 | diameter 7 ft (2.13 m); plan 5 x 7 ft (1.5 x 2.1 m); depth open 3 ft (0.91 m) | 5'x7' diameter, 3' deep, small amt of spoil (state inventory, 2011-06-29) | measured |
+| context | aml-dg32 | spoil pile | Henrico | 37.648085, -77.5686785 | diameter 3 ft (0.91 m) | probable slump, 2 small deep depressions, 3' circular diameter (state inventory, 2011-12-01) | measured |
+| context | aml-dg13 | mine opening | Henrico | 37.64806, -77.5719085 | diameter 8 ft (2.44 m); depth open 5 ft (1.52 m) | 8' circular diameter, 3'-5' deep, small amt of spoil (state inventory, 2011-06-29) | measured |
+| context | aml-dg33 | spoil pile | Henrico | 37.6480533, -77.5685168 | diameter 4 ft (1.22 m); depth open 3 ft (0.91 m) | 3 small slumps, approx 4' circular diameter, 3' deep, no spoil (state inventory, 2011-12-01) | measured |
+| context | aml-dg29 | mine opening | Henrico | 37.6480017, -77.5687701 | diameter 40 ft (12.19 m); depth open 15 ft (4.57 m) | 40' circular diameter, 15' deep, large amt of spoil (state inventory, 2011-12-01) | measured |
+| context | aml-dg11 | mine opening | Henrico | 37.6478833, -77.5721168 |  | probable opening, covered with concrete slab, void underneath (state inventory, 2011-06-29) | measured |
+| context | aml-dg30 | spoil pile | Henrico | 37.6478667, -77.5686485 | diameter 30 ft (9.14 m); depth open 3 ft (0.91 m) | 30' circular diameter, 3' deep, no spoil (state inventory, 2011-12-01) | measured |
+| context | aml-dg55 | mine opening | Henrico | 37.64773, -77.5689218 | diameter 25 ft (7.62 m); depth open 15 ft (4.57 m) | 25' circular diameter, 15' deep, large amt of spoil (state inventory, 2011-12-01) | measured |
+| context | aml-dg28 | mine opening | Henrico | 37.6477233, -77.5686935 | diameter 25 ft (7.62 m); depth open 1 ft (0.3 m) | 25' circular diameter, depth to water approx 6' on s side, 0' on n side where water enters, water depth 1' deep (state i | measured |
+| context | aml-dg54 | pit | Henrico | 37.64752, -77.5688868 |  | 20' across, 10' high in N side, ground level in S, borrow pit (state inventory, 2011-12-01) | measured |
+| context | aml-dg59 | SA | Henrico | 37.6470933, -77.5678985 |  | spoil pile, no obvious opening, next to apartment complex (state inventory, 2011-12-20) | measured |

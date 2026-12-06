@@ -1,0 +1,654 @@
+{
+"type": "FeatureCollection",
+"features": [
+{
+"type": "Feature",
+"id": 556,
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+-77.63599846818984,
+37.623346681612105
+],
+[
+-77.63620513390174,
+37.62328501491918
+],
+[
+-77.63622680063018,
+37.62319001469338
+],
+[
+-77.63622346742339,
+37.623095014532595
+],
+[
+-77.63623846730182,
+37.62300168140852
+],
+[
+-77.63621680137268,
+37.62291168119004
+],
+[
+-77.63628346826151,
+37.622838348382516
+],
+[
+-77.63634846790148,
+37.62275168115108
+],
+[
+-77.63621180095932,
+37.622756681352044
+],
+[
+-77.63615180115332,
+37.62283501490363
+],
+[
+-77.6360384675773,
+37.6228200143845
+],
+[
+-77.63593013460472,
+37.62288001431062
+],
+[
+-77.6358768005058,
+37.622966681549855
+],
+[
+-77.63586180124365,
+37.6230583476656
+],
+[
+-77.63586513414964,
+37.623156680879774
+],
+[
+-77.63598013389894,
+37.62318001502888
+],
+[
+-77.6360384675307,
+37.62326001457157
+],
+[
+-77.63599846818984,
+37.623346681612105
+]
+]
+]
+},
+"properties": {
+"OBJECTID": 556,
+"FeatureID": "Cm 33",
+"FeatureType": "GO",
+"Priority": 3,
+"Comment": "3-2-12, large spoil pile, mine dump area?",
+"DATA_COLLECTION": "GPS",
+"RECLAMATION_METHOD": null,
+"HYPERLINK": "",
+"WaterPresent": "No",
+"POT_IMPACT_HUM_WATER_USE": null,
+"POT_IMPACT_ECON": null,
+"RECLAM_PROJECT_LEVERAGE": null,
+"POT_IMPACT_STREAM_ECOLOGY": null,
+"POT_IMPACT_RARE_AQUATIC_BIOTA": null,
+"EROSION_STABILITY": null,
+"VEGETATION": null,
+"POT_IMPACT_AIR_QUALITY": null,
+"GPRA": null,
+"IN_AMLIS": null,
+"Picture": null,
+"GlobalID": "{A4C7F881-2E00-4B96-A311-407838B8E917}",
+"created_user": null,
+"created_date": null,
+"last_edited_user": null,
+"last_edited_date": null,
+"SHAPE.STArea()": 16442.160878640243,
+"SHAPE.STLength()": 621.819414099596,
+"Reclaimed": null,
+"DEPRECIATED": null,
+"_area": "inside"
+}
+},
+{
+"type": "Feature",
+"id": 557,
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+-77.63637346767757,
+37.62241168108611
+],
+[
+-77.6364868011787,
+37.622373348119254
+],
+[
+-77.63654180092789,
+37.62229334799009
+],
+[
+-77.63660013395588,
+37.62220334772868
+],
+[
+-77.63664846771437,
+37.622121681641644
+],
+[
+-77.63654513417863,
+37.62207668127453
+],
+[
+-77.63660180081231,
+37.62199001454203
+],
+[
+-77.63670846764344,
+37.62194668151011
+],
+[
+-77.63668846776298,
+37.62185501478949
+],
+[
+-77.63659346743674,
+37.62180501469041
+],
+[
+-77.63648846737674,
+37.62177001478555
+],
+[
+-77.63637680083404,
+37.621801681183925
+],
+[
+-77.63634013443405,
+37.6218900143569
+],
+[
+-77.63624846789698,
+37.621943348128944
+],
+[
+-77.63633013422199,
+37.622006680953675
+],
+[
+-77.63630513479941,
+37.622095014313594
+],
+[
+-77.63627346740347,
+37.622183347797794
+],
+[
+-77.63628180074363,
+37.622273348311154
+],
+[
+-77.63627513436721,
+37.6223683478027
+],
+[
+-77.63637346767757,
+37.62241168108611
+]
+]
+]
+},
+"properties": {
+"OBJECTID": 557,
+"FeatureID": "Cm 34",
+"FeatureType": "GO",
+"Priority": 3,
+"Comment": "3-2-12, mine dump",
+"DATA_COLLECTION": "GPS",
+"RECLAMATION_METHOD": null,
+"HYPERLINK": "",
+"WaterPresent": "No",
+"POT_IMPACT_HUM_WATER_USE": null,
+"POT_IMPACT_ECON": null,
+"RECLAM_PROJECT_LEVERAGE": null,
+"POT_IMPACT_STREAM_ECOLOGY": null,
+"POT_IMPACT_RARE_AQUATIC_BIOTA": null,
+"EROSION_STABILITY": null,
+"VEGETATION": null,
+"POT_IMPACT_AIR_QUALITY": null,
+"GPRA": null,
+"IN_AMLIS": null,
+"Picture": null,
+"GlobalID": "{0E1F3078-DA77-4174-9472-3D8B84839F5C}",
+"created_user": null,
+"created_date": null,
+"last_edited_user": null,
+"last_edited_date": null,
+"SHAPE.STArea()": 19137.23421676751,
+"SHAPE.STLength()": 643.4388379123741,
+"Reclaimed": null,
+"DEPRECIATED": null,
+"_area": "inside"
+}
+},
+{
+"type": "Feature",
+"id": 558,
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+-77.63637680128711,
+37.62132168164211
+],
+[
+-77.63646180114058,
+37.621388348262144
+],
+[
+-77.63656180135483,
+37.62134001459656
+],
+[
+-77.6365951342515,
+37.621248348382146
+],
+[
+-77.63657013469418,
+37.62114168125015
+],
+[
+-77.6366001343468,
+37.621043348122846
+],
+[
+-77.63666846737851,
+37.620961681528776
+],
+[
+-77.63677513400282,
+37.62090168141947
+],
+[
+-77.63688180066008,
+37.62084501425765
+],
+[
+-77.63692680140367,
+37.620760015084706
+],
+[
+-77.6369151346038,
+37.62066834770223
+],
+[
+-77.63680013431483,
+37.62067168146149
+],
+[
+-77.6366934678351,
+37.62070834759153
+],
+[
+-77.63658346725747,
+37.62074334762815
+],
+[
+-77.63647180105099,
+37.62077334804403
+],
+[
+-77.63640513391402,
+37.620846680978275
+],
+[
+-77.63637846770996,
+37.62094001487671
+],
+[
+-77.63636346755023,
+37.62103834807445
+],
+[
+-77.6363384674514,
+37.62112834752577
+],
+[
+-77.63637346744102,
+37.621216681408846
+],
+[
+-77.63637346796838,
+37.62131168168634
+],
+[
+-77.63637680128711,
+37.62132168164211
+]
+]
+]
+},
+"properties": {
+"OBJECTID": 558,
+"FeatureID": "Cm 35",
+"FeatureType": "GO",
+"Priority": 3,
+"Comment": "3-2-12, mine dump, photo",
+"DATA_COLLECTION": "GPS",
+"RECLAMATION_METHOD": null,
+"HYPERLINK": "",
+"WaterPresent": "No",
+"POT_IMPACT_HUM_WATER_USE": null,
+"POT_IMPACT_ECON": null,
+"RECLAM_PROJECT_LEVERAGE": null,
+"POT_IMPACT_STREAM_ECOLOGY": null,
+"POT_IMPACT_RARE_AQUATIC_BIOTA": null,
+"EROSION_STABILITY": null,
+"VEGETATION": null,
+"POT_IMPACT_AIR_QUALITY": null,
+"GPRA": null,
+"IN_AMLIS": "N",
+"Picture": null,
+"GlobalID": "{866703D6-B059-41E7-8380-641D94AD0FDB}",
+"created_user": null,
+"created_date": null,
+"last_edited_user": "DXK",
+"last_edited_date": 1431024841000,
+"SHAPE.STArea()": 20771.28652893586,
+"SHAPE.STLength()": 702.3523489049177,
+"Reclaimed": null,
+"DEPRECIATED": null,
+"_area": "inside"
+}
+},
+{
+"type": "Feature",
+"id": 2844,
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+-77.63816183590916,
+37.60587439287943
+],
+[
+-77.63816715786369,
+37.60585495943105
+],
+[
+-77.63814389924627,
+37.60583775308181
+],
+[
+-77.63812353309355,
+37.60583517046343
+],
+[
+-77.63809889100993,
+37.60584959599883
+],
+[
+-77.63809863031825,
+37.60587231185923
+],
+[
+-77.63813320877614,
+37.60588067625119
+],
+[
+-77.63816183590916,
+37.60587439287943
+]
+]
+]
+},
+"properties": {
+"OBJECTID": 2844,
+"FeatureID": "0532S001",
+"FeatureType": "S",
+"Priority": 3,
+"Comment": "subsidence features, 15' circular with water and 20' area, no spoil, dry",
+"DATA_COLLECTION": "GPS",
+"RECLAMATION_METHOD": null,
+"HYPERLINK": null,
+"WaterPresent": null,
+"POT_IMPACT_HUM_WATER_USE": null,
+"POT_IMPACT_ECON": null,
+"RECLAM_PROJECT_LEVERAGE": null,
+"POT_IMPACT_STREAM_ECOLOGY": null,
+"POT_IMPACT_RARE_AQUATIC_BIOTA": null,
+"EROSION_STABILITY": null,
+"VEGETATION": null,
+"POT_IMPACT_AIR_QUALITY": null,
+"GPRA": null,
+"IN_AMLIS": null,
+"Picture": null,
+"GlobalID": "{AAB9D0ED-F530-4284-BFF6-2392995FE9A8}",
+"created_user": "JLW",
+"created_date": 1559758250000,
+"last_edited_user": "JLW",
+"last_edited_date": 1559758332000,
+"SHAPE.STArea()": 245.53409529193826,
+"SHAPE.STLength()": 58.62353879166458,
+"Reclaimed": "No",
+"DEPRECIATED": null,
+"_area": "inside"
+}
+},
+{
+"type": "Feature",
+"id": 2845,
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+-77.63846114617063,
+37.6049132253173
+],
+[
+-77.63845996589181,
+37.60487789032656
+],
+[
+-77.63845929200247,
+37.604857749238356
+],
+[
+-77.63841959650317,
+37.60484557590437
+],
+[
+-77.63837695621362,
+37.604872998486805
+],
+[
+-77.63840148813391,
+37.60490486903284
+],
+[
+-77.63846114617063,
+37.6049132253173
+]
+]
+]
+},
+"properties": {
+"OBJECTID": 2845,
+"FeatureID": "0532S002",
+"FeatureType": "S",
+"Priority": 3,
+"Comment": "10' diameter, 3' deep, dry, small amount of spoil, two other subsidence features to N, no spoil",
+"DATA_COLLECTION": "GPS",
+"RECLAMATION_METHOD": null,
+"HYPERLINK": null,
+"WaterPresent": null,
+"POT_IMPACT_HUM_WATER_USE": null,
+"POT_IMPACT_ECON": null,
+"RECLAM_PROJECT_LEVERAGE": null,
+"POT_IMPACT_STREAM_ECOLOGY": null,
+"POT_IMPACT_RARE_AQUATIC_BIOTA": null,
+"EROSION_STABILITY": null,
+"VEGETATION": null,
+"POT_IMPACT_AIR_QUALITY": null,
+"GPRA": null,
+"IN_AMLIS": "N",
+"Picture": null,
+"GlobalID": "{46652FBE-C60B-423D-B5AD-A673A44DB99E}",
+"created_user": "JLW",
+"created_date": 1559758435000,
+"last_edited_user": "JLW",
+"last_edited_date": 1559758476000,
+"SHAPE.STArea()": 416.6496457216112,
+"SHAPE.STLength()": 79.57057690468513,
+"Reclaimed": "No",
+"DEPRECIATED": null,
+"_area": "inside"
+}
+},
+{
+"type": "Feature",
+"id": 2846,
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+-77.63850818669705,
+37.60450219177716
+],
+[
+-77.63852435222498,
+37.60448202517326
+],
+[
+-77.63850068497995,
+37.60446157026713
+],
+[
+-77.63848312962101,
+37.60446397841347
+],
+[
+-77.63847017998235,
+37.604481631851584
+],
+[
+-77.63847155526688,
+37.60450065800508
+],
+[
+-77.63850818669705,
+37.60450219177716
+]
+]
+]
+},
+"properties": {
+"OBJECTID": 2846,
+"FeatureID": "0532S003",
+"FeatureType": "S",
+"Priority": 3,
+"Comment": "3 circular openings, each 20' diameter and 2' to water, small amt. of spoil",
+"DATA_COLLECTION": "GPS",
+"RECLAMATION_METHOD": null,
+"HYPERLINK": null,
+"WaterPresent": null,
+"POT_IMPACT_HUM_WATER_USE": null,
+"POT_IMPACT_ECON": null,
+"RECLAM_PROJECT_LEVERAGE": null,
+"POT_IMPACT_STREAM_ECOLOGY": null,
+"POT_IMPACT_RARE_AQUATIC_BIOTA": null,
+"EROSION_STABILITY": null,
+"VEGETATION": null,
+"POT_IMPACT_AIR_QUALITY": null,
+"GPRA": null,
+"IN_AMLIS": null,
+"Picture": null,
+"GlobalID": "{1A08515B-24F9-477C-A2E5-C02674843113}",
+"created_user": "JLW",
+"created_date": 1559758523000,
+"last_edited_user": "JLW",
+"last_edited_date": 1559758558000,
+"SHAPE.STArea()": 167.2515515865055,
+"SHAPE.STLength()": 49.00146388002081,
+"Reclaimed": null,
+"DEPRECIATED": null,
+"_area": "inside"
+}
+},
+{
+"type": "Feature",
+"id": 2847,
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+-77.63841629642332,
+37.60417825511403
+],
+[
+-77.63842136743858,
+37.604152937644166
+],
+[
+-77.63840188868078,
+37.60415893158436
+],
+[
+-77.63837967968597,
+37.604175454515385
+],
+[
+-77.63841629642332,
+37.60417825511403
+]
+]
+]
+},
+"properties": {
+"OBJECTID": 2847,
+"FeatureID": "0530S004",
+"FeatureType": "S",
+"Priority": 3,
+"Comment": "3 circular openings lined up N to S, no spoil except at southern most opening",
+"DATA_COLLECTION": "GPS",
+"RECLAMATION_METHOD": null,
+"HYPERLINK": null,
+"WaterPresent": "Yes",
+"POT_IMPACT_HUM_WATER_USE": null,
+"POT_IMPACT_ECON": null,
+"RECLAM_PROJECT_LEVERAGE": null,
+"POT_IMPACT_STREAM_ECOLOGY": null,
+"POT_IMPACT_RARE_AQUATIC_BIOTA": null,
+"EROSION_STABILITY": null,
+"VEGETATION": null,
+"POT_IMPACT_AIR_QUALITY": null,
+"GPRA": null,
+"IN_AMLIS": "N",
+"Picture": null,
+"GlobalID": "{6A0E7E9F-2BB1-42B6-86F9-44ACD6B5DCC4}",
+"created_user": "JLW",
+"created_date": 1559758586000,
+"last_edited_user": "JLW",
+"last_edited_date": 1559758725000,
+"SHAPE.STArea()": 59.59618843759304,
+"SHAPE.STLength()": 34.8500949408449,
+"Reclaimed": "No",
+"DEPRECIATED": null,
+"_area": "inside"
+}
+}
+]
+}

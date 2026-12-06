@@ -4,7 +4,7 @@ from shapely.geometry import shape
 from shapely.ops import transform
 from pyproj import Transformer
 fw = Transformer.from_crs(4326, 26918, always_xy=True).transform
-box = transform(fw, shape(json.load(open('data/box.geojson'))['features'][0]['geometry']))
+box = transform(fw, shape(json.load(open('data/box-wide.geojson'))['features'][0]['geometry']))
 gj = json.load(open('gazetteer.geojson'))
 bad = []
 for f in gj['features']:

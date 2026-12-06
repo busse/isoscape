@@ -75,3 +75,28 @@ November 21, 2026. Each step has a dated, numbered folder beside this log. Files
   their parts and a failed first copy are in `lidar/_to_delete/` for Chris to remove.
 - Board: `story-henrico-coal` added at research, waiting on Chris; `board.py check` passes.
 - Round 2 of the marked figure (in `research/lidar/`) draws the straight trace; it runs 4-8 m northeast of the bank's crest, inside the trace's stated accuracy.
+
+## 2026-12-06, step 05: widened east, the old maps opened (11:01-11:40)
+
+- 11:01 Chris: widen east to Gayton, Deep Run Park, Raintree and Cedarfield (Three Chopt); use
+  Claude in Chrome on any site; readers who know the historic maps and USGS topos should find
+  them on the page. The widened area is the land inside US 250, Gaskins Road, VA 6 and VA 288
+  (45.46 km²); all four named places fall inside.
+- 11:13 Chris approved downloading the five map scans (question and answer in this session).
+- LVA: the "Gayton" map is G. W. Brymer's blueprint of March 10, 1896, 1 in = 100 ft, north to
+  the left. Its descriptive panel was read from screenshots after a JavaScript read of the page
+  was refused by a safety check; the image came through the LVA's IIIF server. Every label in
+  the building band was read in seven half-resolution crops (on the Mac in `maps/_working/`).
+- The blueprint was fitted to three inventory shafts (Gayton Ch 2, Deep Cm 30, Coalbrook Cm 40)
+  by a similarity transform: 0.2523 m per half-resolution pixel against 0.258 from the stated
+  scale, residuals 40-120 m. A mirrored fit was tried and rejected: north-left with east at the
+  top is a plain rotation, and the text reads correctly.
+- UNC (Gilmer): a bot check page cleared by itself after a few seconds; the 818 MB original TIFF
+  came down to the Mac. Not georeferenced yet.
+- LOC (Redd 1887, 1901, 1916; De Bow 1856) and Yale (De Bow 1858) through their IIIF services.
+- USGS 1963 Glen Allen and 1964 Bon Air label an "OLD RAILROAD GRADE" past a pond on Stony Run;
+  the lidar shows a straight 1.36 km bank on that line in today's Raintree, and a straight cut
+  through the site of county marker HC-4 in Deep Run Park.
+- Wide DEM: six more tiles; the review image ran out of memory once at full size and was
+  rebuilt in 2,500-px column blocks.
+- Gazetteer: 172 entries (127 inside the widened area); `check.py` passes against the wide box.

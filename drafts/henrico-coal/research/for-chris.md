@@ -1,9 +1,34 @@
 # For Chris: decisions
 
+## Answered December 6, 11:01-11:13
+
+- **Edge of the box (old item 1):** widened east to Gaskins Road (Gayton, Deep Run Park,
+  Raintree, Cedarfield, Three Chopt). Done: `data/box-wide.geojson`, 45.46 km².
+- **Chrome (old item 3):** allowed on any site. Done: LVA, UNC, LOC, Yale opened.
+- **Downloads:** approved for the five maps. Done; full files on the Mac under `maps/`.
+- **Historic maps and topos on the page for context:** catalog and figures in `maps.md`.
+
+## Open
+
+A. **Saunders Shaft's place.** The fitted Brymer map puts it at 37.63089, -77.63831, about 140 m
+   from the Gayton Road / Lauderdale Drive corner where Garlock places it, and 150 m north of the
+   inventory shaft on California Drive (Ch 1). You may know the ground: does the fitted point sit
+   where the old pile or engine-house blocks were?
+
+B. **Georeference Gilmer and the Redd maps?** About an hour each. Recommendation: yes for Gilmer
+   1862 (it shows three shafts and the railroad terminus) and Redd 1901 (owners); 1887 and 1916
+   can stay as pictures.
+
+C. **The "then and now" strip** in `maps.md`: Gilmer, USGS 1890, Brymer 1896, USGS 1943, USGS
+   1963-64, lidar. Which of these do your readers know best? Recommendation: lead with the
+   1963-64 sheets.
+
+## Earlier items (December 6, morning)
+
 Each is one question with a recommendation. The session ran without you, so each was given a
 working answer, written here; change any of them and the files follow.
 
-1. **The edge of the box.** Most named Carbon Hill shafts (Saunders, Eureka, Gayton, Edge Hill,
+1. ~~**The edge of the box.**~~ Answered (widened). Most named Carbon Hill shafts (Saunders, Eureka, Gayton, Edge Hill,
    Barbershop, Deep) sit on Lauderdale Drive or 50-700 m east of it. Count them in the article?
    *Working answer:* yes, as "edge" entries in the gazetteer, with the box's own features first.
    *Recommendation:* widen the article's frame east to Gayton Road (about 500 m) so the district
@@ -13,7 +38,7 @@ working answer, written here; change any of them and the files follow.
    are covered. Sidings and plant buildings at Coalbrook and Gayton are known only from the 1896
    map, not yet opened. Did you mean something else?
 
-3. **Open the LVA 1896 "Gayton" map, the Gilmer 1862 map and the Redd maps in your Chrome?** No
+3. ~~**Open the maps in your Chrome?**~~ Answered (yes). No
    cloud browser was available, and you asked for the cloud browser, so your own Chrome was left
    alone. *Recommendation:* allow Claude in Chrome for public map viewers only (LVA, UNC, LOC,
    Yale), no sign-in. These are the biggest missing sources.

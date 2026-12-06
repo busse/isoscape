@@ -56,3 +56,17 @@ about 300 m to the northeast, within that sheet's error.
 No tracing of the creek bottom for dredged reaches or landings at 1 m; no automated line
 detection; no check of candidates in developed ground (161 inside the box), where filled shafts
 can still settle.
+
+## East extension (December 6, after 11:01)
+
+Six more 3DEP tiles (2,125 x 2,750 m each) carry the DEM east to x = 273,550 (Gaskins Road);
+the wide DEM is on the Mac as `dem-3dep-1m-utm18n-wide.tif` (114 MB, SHA-256 e282b648…ddd,
+checked after transfer). `overview-wide-4m.png` shows the whole widened area with every
+gazetteer entry.
+
+No automated candidate pass was run east of the first box. Eight 2 km tiles were viewed
+(`casestudy/2026-12-06-05-widened/`), then three close crops: Deep Run Park around marker HC-4,
+Raintree and its pond, and Kingsley. Two railroad earthworks were traced as vertices read off the
+local relief model (cut at HC-4, bank at Raintree); Kingsley and Cedarfield show only subdivision
+grading. The Cedarfield shafts sit in developed ground, as the inventory says ("reclaimed by
+others").

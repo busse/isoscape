@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-06",
  "box": "research/data/box.geojson",
- "count": 97,
+ "count": 172,
  "features": [
   {
    "id": "aml-cm57",
@@ -10,6 +10,7 @@
    "kind": "other",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-04-17",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -66,6 +67,7 @@
    "kind": "mine opening",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -134,6 +136,7 @@
    "kind": "gob or spoil pile",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -190,6 +193,7 @@
    "kind": "gob or spoil pile",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -249,6 +253,7 @@
    "kind": "gob or spoil pile",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -308,6 +313,7 @@
    "kind": "gob or spoil pile",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -367,6 +373,7 @@
    "kind": "vertical opening (shaft or air shaft)",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -435,6 +442,7 @@
    "kind": "pit",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -499,6 +507,7 @@
    "kind": "pit",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -555,6 +564,7 @@
    "kind": "spoil pile",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -616,6 +626,7 @@
    "kind": "pit",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -677,6 +688,7 @@
    "kind": "spoil pile",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -742,6 +754,7 @@
    "kind": "spoil pile",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -807,6 +820,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -875,6 +889,7 @@
    "kind": "gob or spoil pile",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -934,6 +949,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -1002,6 +1018,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -1067,6 +1084,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -1135,6 +1153,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -1203,6 +1222,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -1271,6 +1291,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -1336,6 +1357,7 @@
    "kind": "pit",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -1401,6 +1423,7 @@
    "kind": "vertical opening (shaft or air shaft)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -1457,6 +1480,7 @@
    "kind": "equipment or facility (relict structure)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -1516,6 +1540,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -1584,6 +1609,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -1640,6 +1666,7 @@
    "kind": "vertical opening (shaft or air shaft)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -1696,6 +1723,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -1761,6 +1789,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -1829,6 +1858,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -1897,6 +1927,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -1965,6 +1996,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -2030,6 +2062,7 @@
    "kind": "pit",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-03-13",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -2098,6 +2131,7 @@
    "kind": "other",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -2154,6 +2188,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -2222,6 +2257,7 @@
    "kind": "spoil pile",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -2290,6 +2326,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -2358,6 +2395,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -2426,6 +2464,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -2494,6 +2533,7 @@
    "kind": "other",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -2553,6 +2593,7 @@
    "kind": "pit",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated in the service",
     "inventory_survey": null
@@ -2614,6 +2655,7 @@
    "kind": "mine opening",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-04-17",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -2682,6 +2724,7 @@
    "kind": "pit",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2012-04-17",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -2750,6 +2793,7 @@
    "kind": "vertical opening (shaft or air shaft)",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated (hand-drawn entry)",
     "inventory_survey": null
@@ -2811,6 +2855,7 @@
    "kind": "vertical opening (shaft or air shaft)",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated (hand-drawn entry)",
     "inventory_survey": null
@@ -2872,6 +2917,7 @@
    "kind": "vertical opening (shaft or air shaft)",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated (hand-drawn entry)",
     "inventory_survey": null
@@ -2933,6 +2979,7 @@
    "kind": "vertical opening (shaft or air shaft)",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated (hand-drawn entry)",
     "inventory_survey": null
@@ -2994,6 +3041,7 @@
    "kind": "vertical opening (shaft or air shaft)",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated (hand-drawn entry)",
     "inventory_survey": null
@@ -3055,6 +3103,7 @@
    "kind": "vertical opening (shaft or air shaft)",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated (hand-drawn entry)",
     "inventory_survey": null
@@ -3116,6 +3165,7 @@
    "kind": "vertical opening (shaft or air shaft)",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "undated (hand-drawn entry)",
     "inventory_survey": null
@@ -3171,12 +3221,382 @@
    }
   },
   {
+   "id": "aml-dg11",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 11",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (279 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-06-29",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.6478833,
+    "lon": -77.5721168,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "probable opening, covered with concrete slab, void underneath (state inventory, 2011-06-29)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 11, OBJECTID 2375"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.57211680097163,
+     37.64788334765122
+    ]
+   }
+  },
+  {
+   "id": "aml-dg12",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 12",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (309 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-06-29",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 7,
+     "m": 2.13
+    },
+    "plan": {
+     "value_ft": "5 x 7",
+     "m": "1.5 x 2.1"
+    },
+    "depth_open": {
+     "value_ft": 3,
+     "m": 0.91
+    }
+   },
+   "location": {
+    "lat": 37.6481267,
+    "lon": -77.5719235,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "5'x7' diameter, 3' deep, small amt of spoil (state inventory, 2011-06-29)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 12, OBJECTID 2376"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.57192346836415,
+     37.64812668127618
+    ]
+   }
+  },
+  {
+   "id": "aml-dg13",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 13",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (302 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-06-29",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 8,
+     "m": 2.44
+    },
+    "depth_open": {
+     "value_ft": 5,
+     "m": 1.52
+    }
+   },
+   "location": {
+    "lat": 37.64806,
+    "lon": -77.5719085,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "8' circular diameter, 3'-5' deep, small amt of spoil (state inventory, 2011-06-29)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 13, OBJECTID 2377"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.57190846808399,
+     37.6480600149149
+    ]
+   }
+  },
+  {
+   "id": "aml-dg14",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 14",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (323 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-06-29",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "depth_open": {
+     "value_ft": 3,
+     "m": 0.91
+    }
+   },
+   "location": {
+    "lat": 37.6482383,
+    "lon": -77.5718185,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "oblong shape, 20' long, 10' wide, 3' deep, small amt of spoil (state inventory, 2011-06-29)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 14, OBJECTID 2378"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.57181846842276,
+     37.6482383476679
+    ]
+   }
+  },
+  {
+   "id": "aml-dg15",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 15",
+   "other_names": [],
+   "kind": "vertical opening (shaft or air shaft)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-06-29",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.6452917,
+    "lon": -77.5735568,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "reclaimed Broad St subsidence (state inventory, 2011-06-29)",
+   "reclaimed": true,
+   "water_present": "No",
+   "inventory_priority": null,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 15, OBJECTID 2379"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.5735568008891,
+     37.64529168165886
+    ]
+   }
+  },
+  {
+   "id": "aml-dg16",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 16",
+   "other_names": [],
+   "kind": "vertical opening (shaft or air shaft)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-06-29",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.6453383,
+    "lon": -77.5733785,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "reclaimed Broad St emergency (state inventory, 2011-06-29)",
+   "reclaimed": true,
+   "water_present": "No",
+   "inventory_priority": null,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 16, OBJECTID 2380"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.5733784678555,
+     37.64533834824765
+    ]
+   }
+  },
+  {
    "id": "aml-cm30",
    "name": "Deep Shaft (Snead's, Crouch and Snead's): AML Cm 30",
    "other_names": [],
    "kind": "vertical opening (shaft or air shaft)",
    "county": "Henrico",
-   "box": "edge (54 m outside)",
+   "box": "inside",
+   "first_box": false,
    "dates": {
     "recorded": "2011-06-29",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -3227,12 +3647,70 @@
    }
   },
   {
+   "id": "aml-dg17",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 17",
+   "other_names": [],
+   "kind": "vertical opening (shaft or air shaft)",
+   "county": "Henrico",
+   "box": "edge (3 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-06-29",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.6455257,
+    "lon": -77.5733548,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "emergency collapse in roadway, reclaimed by VDOT (state inventory, 2011-06-29)",
+   "reclaimed": true,
+   "water_present": "No",
+   "inventory_priority": null,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 17, OBJECTID 2382"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.57335480607132,
+     37.64552565649469
+    ]
+   }
+  },
+  {
    "id": "aml-cm29",
    "name": "Shaft under the NOVA swim center (Deep Shaft group or Barbershop Shaft): AML Cm 29",
    "other_names": [],
    "kind": "vertical opening (shaft or air shaft)",
    "county": "Henrico",
-   "box": "context (305 m outside)",
+   "box": "inside",
+   "first_box": false,
    "dates": {
     "recorded": "2011-06-29",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -3247,7 +3725,7 @@
     "confidence": "measured"
    },
    "lidar": {
-    "match": "none within 15 m"
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
    },
    "now": "reclaimed during construction of NOVA swimming center, was located under building, water in pool kept draining out (state inventory, 2011-06-29)",
    "reclaimed": true,
@@ -3279,12 +3757,1043 @@
    }
   },
   {
+   "id": "aml-dg29",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 29",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (400 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 40,
+     "m": 12.19
+    },
+    "depth_open": {
+     "value_ft": 15,
+     "m": 4.57
+    }
+   },
+   "location": {
+    "lat": 37.6480017,
+    "lon": -77.5687701,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "40' circular diameter, 15' deep, large amt of spoil (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 29, OBJECTID 2416"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56877013491518,
+     37.648001681159535
+    ]
+   }
+  },
+  {
+   "id": "aml-dg30",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 30",
+   "other_names": [],
+   "kind": "spoil pile",
+   "county": "Henrico",
+   "box": "context (392 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 30,
+     "m": 9.14
+    },
+    "depth_open": {
+     "value_ft": 3,
+     "m": 0.91
+    }
+   },
+   "location": {
+    "lat": 37.6478667,
+    "lon": -77.5686485,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "30' circular diameter, 3' deep, no spoil (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 30, OBJECTID 2417"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56864846813696,
+     37.64786668151264
+    ]
+   }
+  },
+  {
+   "id": "aml-dg31",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 31",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (419 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.6481683,
+    "lon": -77.5687218,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "slope entry, large amt of spoil (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 31, OBJECTID 2418"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.568721801399,
+     37.648168347947355
+    ]
+   }
+  },
+  {
+   "id": "aml-dg32",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 32",
+   "other_names": [],
+   "kind": "spoil pile",
+   "county": "Henrico",
+   "box": "context (412 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 3,
+     "m": 0.91
+    }
+   },
+   "location": {
+    "lat": 37.648085,
+    "lon": -77.5686785,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "probable slump, 2 small deep depressions, 3' circular diameter (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 32, OBJECTID 2419"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56867846779049,
+     37.648085014452775
+    ]
+   }
+  },
+  {
+   "id": "aml-dg33",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 33",
+   "other_names": [],
+   "kind": "spoil pile",
+   "county": "Henrico",
+   "box": "context (416 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 4,
+     "m": 1.22
+    },
+    "depth_open": {
+     "value_ft": 3,
+     "m": 0.91
+    }
+   },
+   "location": {
+    "lat": 37.6480533,
+    "lon": -77.5685168,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "3 small slumps, approx 4' circular diameter, 3' deep, no spoil (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 33, OBJECTID 2420"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56851680157088,
+     37.648053347809004
+    ]
+   }
+  },
+  {
+   "id": "aml-dg34",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 34",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (435 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 8,
+     "m": 2.44
+    },
+    "depth_open": {
+     "value_ft": 6,
+     "m": 1.83
+    }
+   },
+   "location": {
+    "lat": 37.6482917,
+    "lon": -77.5686101,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "8' circular diameter, 6' deep, moderate amt of spoil (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 34, OBJECTID 2421"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56861013454262,
+     37.64829168120888
+    ]
+   }
+  },
+  {
+   "id": "aml-dg35",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 35",
+   "other_names": [],
+   "kind": "spoil pile",
+   "county": "Henrico",
+   "box": "context (444 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "plan": {
+     "value_ft": "5 x 7",
+     "m": "1.5 x 2.1"
+    },
+    "depth_open": {
+     "value_ft": 3,
+     "m": 0.91
+    }
+   },
+   "location": {
+    "lat": 37.6483583,
+    "lon": -77.5685568,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "5'x7', 3' deep, no spoil (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 35, OBJECTID 2422"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.5685568017616,
+     37.64835834806008
+    ]
+   }
+  },
+  {
+   "id": "aml-dg36",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 36",
+   "other_names": [],
+   "kind": "spoil pile",
+   "county": "Henrico",
+   "box": "context (445 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 5,
+     "m": 1.52
+    },
+    "depth_open": {
+     "value_ft": 3,
+     "m": 0.91
+    }
+   },
+   "location": {
+    "lat": 37.6483883,
+    "lon": -77.5686101,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "2 small slumps, 5' circular diameter & 3' circular diameter, 3' deep (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 36, OBJECTID 2423"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56861013513979,
+     37.6483883484614
+    ]
+   }
+  },
+  {
+   "id": "aml-dg37",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 37",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (432 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 7,
+     "m": 2.13
+    },
+    "depth_open": {
+     "value_ft": 5,
+     "m": 1.52
+    }
+   },
+   "location": {
+    "lat": 37.64832,
+    "lon": -77.5687685,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "7' circular diameter, 5' deep, small amt of spoil (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 37, OBJECTID 2424"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56876846786288,
+     37.6483200146657
+    ]
+   }
+  },
+  {
+   "id": "aml-dg38",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 38",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (419 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "plan": {
+     "value_ft": "10 x 8",
+     "m": "3.0 x 2.4"
+    },
+    "depth_open": {
+     "value_ft": 7,
+     "m": 2.13
+    }
+   },
+   "location": {
+    "lat": 37.6482667,
+    "lon": -77.5689451,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "10'x8', 7' deep, moderate amt of spoil (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 38, OBJECTID 2425"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56894513483427,
+     37.64826668121467
+    ]
+   }
+  },
+  {
+   "id": "aml-dg39",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 39",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (424 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 8,
+     "m": 2.44
+    },
+    "depth_open": {
+     "value_ft": 6,
+     "m": 1.83
+    }
+   },
+   "location": {
+    "lat": 37.6483217,
+    "lon": -77.5689401,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "8' circular diameter, 6' deep, moderate amt of spoil (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 39, OBJECTID 2426"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56894013493358,
+     37.648321681810145
+    ]
+   }
+  },
+  {
+   "id": "aml-dg40",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 40",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (427 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 10,
+     "m": 3.05
+    },
+    "depth_open": {
+     "value_ft": 8,
+     "m": 2.44
+    }
+   },
+   "location": {
+    "lat": 37.6483567,
+    "lon": -77.5689568,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "10' circular diameter, 8' deep, moderate amt of spoil (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 40, OBJECTID 2427"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56895680146933,
+     37.64835668105543
+    ]
+   }
+  },
+  {
+   "id": "aml-dg41",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 41",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (446 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 6,
+     "m": 1.83
+    },
+    "depth_open": {
+     "value_ft": 6,
+     "m": 1.83
+    }
+   },
+   "location": {
+    "lat": 37.6483367,
+    "lon": -77.5684685,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "2 small mine openings, 5-6' deep, 6' circular diameter and 10' circular diameter, moderate amt of spoil (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 41, OBJECTID 2428"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56846846784296,
+     37.64833668180396
+    ]
+   }
+  },
+  {
+   "id": "aml-dg42",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 42",
+   "other_names": [],
+   "kind": "spoil pile",
+   "county": "Henrico",
+   "box": "context (463 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 15,
+     "m": 4.57
+    },
+    "depth_open": {
+     "value_ft": 2,
+     "m": 0.61
+    }
+   },
+   "location": {
+    "lat": 37.648405,
+    "lon": -77.5682268,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "15' circular diameter, 2' deep, no spoil (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 42, OBJECTID 2429"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56822680155007,
+     37.648405014488475
+    ]
+   }
+  },
+  {
+   "id": "aml-dg44",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 44",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (468 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "depth_open": {
+     "value_ft": 10,
+     "m": 3.05
+    }
+   },
+   "location": {
+    "lat": 37.64857,
+    "lon": -77.5684751,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "10' circular , 10' deep (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 44, OBJECTID 2430"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56847513440248,
+     37.648570014654894
+    ]
+   }
+  },
+  {
+   "id": "aml-dg63",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 63",
+   "other_names": [],
+   "kind": "pit",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "recorded": "2012-01-12",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.6442483,
+    "lon": -77.5747885,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "possible mine feature, cuts railroad in half, large rock covering pit (put there on purpose?) (state inventory, 2012-01-12)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 63, OBJECTID 2443"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.57478846810874,
+     37.644248347699005
+    ]
+   }
+  },
+  {
    "id": "aml-ch1",
    "name": "Shaft on California Drive (Garlock: probably a Saunders air shaft): AML Ch 1",
    "other_names": [],
    "kind": "vertical opening (shaft or air shaft)",
    "county": "Henrico",
-   "box": "edge (195 m outside)",
+   "box": "inside",
+   "first_box": false,
    "dates": {
     "recorded": "2012-03-02",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -3340,7 +4849,8 @@
    "other_names": [],
    "kind": "gob or spoil pile",
    "county": "Henrico",
-   "box": "context (530 m outside)",
+   "box": "inside",
+   "first_box": false,
    "dates": {
     "recorded": "2012-03-02",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -3355,7 +4865,7 @@
     "confidence": "measured"
    },
    "lidar": {
-    "match": "none within 15 m"
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
    },
    "now": "spoil pile, no obvious opening (state inventory, 2012-03-02)",
    "reclaimed": false,
@@ -3392,7 +4902,8 @@
    "other_names": [],
    "kind": "gob or spoil pile",
    "county": "Henrico",
-   "box": "context (675 m outside)",
+   "box": "inside",
+   "first_box": false,
    "dates": {
     "recorded": "2012-03-02",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -3407,7 +4918,7 @@
     "confidence": "measured"
    },
    "lidar": {
-    "match": "none within 15 m"
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
    },
    "now": "spoil pile, no obvious opening (state inventory, 2012-03-02)",
    "reclaimed": false,
@@ -3444,7 +4955,8 @@
    "other_names": [],
    "kind": "vertical opening (shaft or air shaft)",
    "county": "Henrico",
-   "box": "context (493 m outside)",
+   "box": "inside",
+   "first_box": false,
    "dates": {
     "recorded": "2012-03-02",
     "inventory_survey": "2011-2012 field survey (dates in comments)"
@@ -3459,7 +4971,7 @@
     "confidence": "measured"
    },
    "lidar": {
-    "match": "none within 15 m"
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
    },
    "now": "reclaimed Gayton emergency (state inventory, 2012-03-02)",
    "reclaimed": true,
@@ -3495,12 +5007,1954 @@
    }
   },
   {
+   "id": "aml-dg5",
+   "name": "Deep Run district shaft at Cedarfield (Three Chopt Road west of Gaskins): AML Dg 5",
+   "other_names": [],
+   "kind": "vertical opening (shaft or air shaft)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "recorded": "undated in the service",
+    "inventory_survey": null
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.634037,
+    "lon": -77.5835539,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "Previously reclaimed shaft, shaft reclaimed by others",
+   "reclaimed": true,
+   "water_present": "No",
+   "inventory_priority": null,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 5, OBJECTID 3736"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 4"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.58355387420251,
+     37.63403699984819
+    ]
+   }
+  },
+  {
+   "id": "aml-dg45",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 45",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (485 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "depth_open": {
+     "value_ft": 5,
+     "m": 1.52
+    }
+   },
+   "location": {
+    "lat": 37.6486733,
+    "lon": -77.5683285,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "8' circular , 5' deep (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 45, OBJECTID 3865"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56832846842772,
+     37.64867334780528
+    ]
+   }
+  },
+  {
+   "id": "aml-dg46",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 46",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (491 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "depth_open": {
+     "value_ft": 4,
+     "m": 1.22
+    }
+   },
+   "location": {
+    "lat": 37.6487,
+    "lon": -77.5682335,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "20' circular , 4' deep (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 46, OBJECTID 3866"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56823346792297,
+     37.6487000144967
+    ]
+   }
+  },
+  {
+   "id": "aml-dg47",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 47",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (488 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "depth_open": {
+     "value_ft": 5,
+     "m": 1.52
+    }
+   },
+   "location": {
+    "lat": 37.6486567,
+    "lon": -77.5681985,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "10' circular , 5' deep (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 47, OBJECTID 3867"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56819846825519,
+     37.64865668147967
+    ]
+   }
+  },
+  {
+   "id": "aml-dg48",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 48",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (496 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "depth_open": {
+     "value_ft": 6,
+     "m": 1.83
+    }
+   },
+   "location": {
+    "lat": 37.64875,
+    "lon": -77.5682301,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "12' circular , 6' deep (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 48, OBJECTID 3868"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56823013423072,
+     37.64875001460678
+    ]
+   }
+  },
+  {
+   "id": "aml-dg49",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 49",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (501 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "depth_open": {
+     "value_ft": 4,
+     "m": 1.22
+    }
+   },
+   "location": {
+    "lat": 37.6487867,
+    "lon": -77.5682101,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "8' circular , 4' deep (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 49, OBJECTID 3869"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56821013498974,
+     37.64878668150564
+    ]
+   }
+  },
+  {
+   "id": "aml-dg51",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 51",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (541 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "depth_open": {
+     "value_ft": 8,
+     "m": 2.44
+    }
+   },
+   "location": {
+    "lat": 37.64924,
+    "lon": -77.5682985,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "12' circular , 8' deep (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 51, OBJECTID 3870"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56829846801502,
+     37.64924001519935
+    ]
+   }
+  },
+  {
+   "id": "aml-dg52",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 52",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (557 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "depth_open": {
+     "value_ft": 5,
+     "m": 1.52
+    }
+   },
+   "location": {
+    "lat": 37.6493283,
+    "lon": -77.5681351,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "10' circular , 5' deep (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 52, OBJECTID 3871"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56813513513326,
+     37.649328347925405
+    ]
+   }
+  },
+  {
+   "id": "aml-dg53",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 53",
+   "other_names": [],
+   "kind": "pit",
+   "county": "Henrico",
+   "box": "context (595 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "plan": {
+     "value_ft": "5 x 6",
+     "m": "1.5 x 1.8"
+    },
+    "depth_open": {
+     "value_ft": 2,
+     "m": 0.61
+    }
+   },
+   "location": {
+    "lat": 37.6495267,
+    "lon": -77.5676885,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "5'x6', 2' deep, very small amt of spoil (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 53, OBJECTID 3872"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56768846755766,
+     37.649526681785886
+    ]
+   }
+  },
+  {
+   "id": "aml-dg54",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 54",
+   "other_names": [],
+   "kind": "pit",
+   "county": "Henrico",
+   "box": "context (348 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.64752,
+    "lon": -77.5688868,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "20' across, 10' high in N side, ground level in S, borrow pit (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 54, OBJECTID 3873"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.5688868014391,
+     37.6475200149878
+    ]
+   }
+  },
+  {
+   "id": "aml-dg55",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 55",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (368 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 25,
+     "m": 7.62
+    },
+    "depth_open": {
+     "value_ft": 15,
+     "m": 4.57
+    }
+   },
+   "location": {
+    "lat": 37.64773,
+    "lon": -77.5689218,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "25' circular diameter, 15' deep, large amt of spoil (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 55, OBJECTID 3874"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56892180173287,
+     37.64773001439453
+    ]
+   }
+  },
+  {
+   "id": "aml-dg57",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 57",
+   "other_names": [],
+   "kind": "SA",
+   "county": "Henrico",
+   "box": "edge (244 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-15",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.6471883,
+    "lon": -77.5706668,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "spoil piles, no obvious opening, possibly reclaimed during suburban construction (state inventory, 2011-12-15)",
+   "reclaimed": true,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 57, OBJECTID 3875"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.57066680151434,
+     37.647188347902485
+    ]
+   }
+  },
+  {
+   "id": "aml-dg59",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 59",
+   "other_names": [],
+   "kind": "SA",
+   "county": "Henrico",
+   "box": "context (348 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-20",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.6470933,
+    "lon": -77.5678985,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "spoil pile, no obvious opening, next to apartment complex (state inventory, 2011-12-20)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 59, OBJECTID 3877"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56789846751782,
+     37.64709334769744
+    ]
+   }
+  },
+  {
+   "id": "aml-dg18",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 18",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (484 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-11-30",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "plan": {
+     "value_ft": "10 x 6",
+     "m": "3.0 x 1.8"
+    },
+    "depth_open": {
+     "value_ft": 4,
+     "m": 1.22
+    }
+   },
+   "location": {
+    "lat": 37.6495333,
+    "lon": -77.5708818,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "10'x6', 4' deep, small amt of water,  small amt of spoil (state inventory, 2011-11-30)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 18, OBJECTID 4029"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.5708818016395,
+     37.64953334831769
+    ]
+   }
+  },
+  {
+   "id": "aml-dg19",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 19",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (487 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-11-30",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 10,
+     "m": 3.05
+    },
+    "depth_open": {
+     "value_ft": 5,
+     "m": 1.52
+    }
+   },
+   "location": {
+    "lat": 37.6495867,
+    "lon": -77.5709568,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "10' circular diameter, 5' deep, small amt of spoil (state inventory, 2011-11-30)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 19, OBJECTID 4030"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.5709568015427,
+     37.64958668178368
+    ]
+   }
+  },
+  {
+   "id": "aml-dg20",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 20",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (486 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-11-30",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "depth_open": {
+     "value_ft": 6,
+     "m": 1.83
+    }
+   },
+   "location": {
+    "lat": 37.6495817,
+    "lon": -77.5709735,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "slope entry, 20' long x 8' wide, 6' deep, very small amt of spoil (state inventory, 2011-11-30)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 20, OBJECTID 4031"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.57097346801488,
+     37.64958168153214
+    ]
+   }
+  },
+  {
+   "id": "aml-dg21",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 21",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (484 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-11-30",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 15,
+     "m": 4.57
+    }
+   },
+   "location": {
+    "lat": 37.6495833,
+    "lon": -77.5710735,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "approx 15' circular diameter, depth unknown because full of trash and leaves, small amt of spoil (state inventory, 2011-11-30)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 21, OBJECTID 4032"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.5710734681203,
+     37.649583347925955
+    ]
+   }
+  },
+  {
+   "id": "aml-dg22",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 22",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (493 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-11-30",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 20,
+     "m": 6.1
+    },
+    "plan": {
+     "value_ft": "10 x 20",
+     "m": "3.0 x 6.1"
+    },
+    "depth_open": {
+     "value_ft": 3,
+     "m": 0.91
+    }
+   },
+   "location": {
+    "lat": 37.6496533,
+    "lon": -77.5710051,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "10'x20' diameter, 3' deep, small amt of spoil (state inventory, 2011-11-30)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 22, OBJECTID 4033"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.57100513514172,
+     37.64965334775988
+    ]
+   }
+  },
+  {
+   "id": "aml-dg23",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 23",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (461 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-11-30",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 8,
+     "m": 2.44
+    },
+    "depth_open": {
+     "value_ft": 3,
+     "m": 0.91
+    }
+   },
+   "location": {
+    "lat": 37.64938,
+    "lon": -77.5711385,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "8' circular diamete, 3' deep, small amt of spoil (state inventory, 2011-11-30)",
+   "reclaimed": false,
+   "water_present": "No",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 23, OBJECTID 4034"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.5711384680354,
+     37.64938001475972
+    ]
+   }
+  },
+  {
+   "id": "aml-dg24",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 24",
+   "other_names": [],
+   "kind": "HWB",
+   "county": "Henrico",
+   "box": "context (450 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-11-30",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "plan": {
+     "value_ft": "40 x 20",
+     "m": "12.2 x 6.1"
+    }
+   },
+   "location": {
+    "lat": 37.6492733,
+    "lon": -77.5711285,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "snowman shaped water body, depth unknown, approx 40'x20' and 10'x10', small amt of spoil (state inventory, 2011-11-30)",
+   "reclaimed": false,
+   "water_present": "Yes",
+   "inventory_priority": 2,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 24, OBJECTID 4035"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.57112846792737,
+     37.649273347693885
+    ]
+   }
+  },
+  {
+   "id": "aml-dg26",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 26",
+   "other_names": [],
+   "kind": "HWB",
+   "county": "Henrico",
+   "box": "context (464 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-11-30",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.6494017,
+    "lon": -77.5710885,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "water body appprox. 70' long, 30' wide, depth unknown, signs of visitation, very close to houses (state inventory, 2011-11-30)",
+   "reclaimed": false,
+   "water_present": "Yes",
+   "inventory_priority": 2,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 26, OBJECTID 4036"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.57108846787625,
+     37.6494016816523
+    ]
+   }
+  },
+  {
+   "id": "aml-dg27",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 27",
+   "other_names": [],
+   "kind": "vertical opening (shaft or air shaft)",
+   "county": "Henrico",
+   "box": "context (404 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-11-30",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.6487717,
+    "lon": -77.5708551,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "reclaimed Deep Run Shaft (state inventory, 2011-11-30)",
+   "reclaimed": true,
+   "water_present": "No",
+   "inventory_priority": null,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 27, OBJECTID 4037"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.57085513469825,
+     37.6487716816342
+    ]
+   }
+  },
+  {
+   "id": "aml-dg28",
+   "name": "Deep Run district shaft or pit by West Broad Street near Gaskins Road: AML Dg 28",
+   "other_names": [],
+   "kind": "mine opening",
+   "county": "Henrico",
+   "box": "context (376 m outside)",
+   "first_box": false,
+   "dates": {
+    "recorded": "2011-12-01",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": {
+    "diameter": {
+     "value_ft": 25,
+     "m": 7.62
+    },
+    "depth_open": {
+     "value_ft": 1,
+     "m": 0.3
+    }
+   },
+   "location": {
+    "lat": 37.6477233,
+    "lon": -77.5686935,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "25' circular diameter, depth to water approx 6' on s side, 0' on n side where water enters, water depth 1' deep (state inventory, 2011-12-01)",
+   "reclaimed": false,
+   "water_present": "Yes",
+   "inventory_priority": 3,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "measured (field estimate in feet)"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 28, OBJECTID 4038"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 3"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.56869346824725,
+     37.6477233478291
+    ]
+   }
+  },
+  {
+   "id": "aml-dg64",
+   "name": "Deep Run district shaft at Cedarfield (Three Chopt Road west of Gaskins): AML Dg 64",
+   "other_names": [],
+   "kind": "pit",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "recorded": "2012-01-19",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.6325767,
+    "lon": -77.5840268,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "Cedarfield shaft 11, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012-01-19)",
+   "reclaimed": true,
+   "water_present": "No",
+   "inventory_priority": null,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 64, OBJECTID 4039"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 4"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.58402680136759,
+     37.63257668161449
+    ]
+   }
+  },
+  {
+   "id": "aml-dg65",
+   "name": "Deep Run district shaft at Cedarfield (Three Chopt Road west of Gaskins): AML Dg 65",
+   "other_names": [],
+   "kind": "pit",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "recorded": "2012-01-19",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.6325967,
+    "lon": -77.5840035,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "Cedarfield shaft 12, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012-01-19)",
+   "reclaimed": true,
+   "water_present": "No",
+   "inventory_priority": null,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 65, OBJECTID 4040"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 4"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.58400346783586,
+     37.632596680972036
+    ]
+   }
+  },
+  {
+   "id": "aml-dg66",
+   "name": "Deep Run district shaft at Cedarfield (Three Chopt Road west of Gaskins): AML Dg 66",
+   "other_names": [],
+   "kind": "pit",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "recorded": "2012-01-19",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.6327733,
+    "lon": -77.5840418,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "Cedarfield shaft 14, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012-01-19)",
+   "reclaimed": true,
+   "water_present": "No",
+   "inventory_priority": null,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 66, OBJECTID 4041"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 4"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.58404180151705,
+     37.63277334822964
+    ]
+   }
+  },
+  {
+   "id": "aml-dg67",
+   "name": "Deep Run district shaft at Cedarfield (Three Chopt Road west of Gaskins): AML Dg 67",
+   "other_names": [],
+   "kind": "pit",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "recorded": "2012-01-19",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.6326217,
+    "lon": -77.5838501,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "Cedarfield shaft 13, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012-01-19)",
+   "reclaimed": true,
+   "water_present": "No",
+   "inventory_priority": null,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 67, OBJECTID 4042"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 4"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.58385013444348,
+     37.632621681746755
+    ]
+   }
+  },
+  {
+   "id": "aml-dg68",
+   "name": "Deep Run district shaft at Cedarfield (Three Chopt Road west of Gaskins): AML Dg 68",
+   "other_names": [],
+   "kind": "pit",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "recorded": "2012-01-19",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.633545,
+    "lon": -77.5838135,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "Cedarfield shaft 7, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012-01-19)",
+   "reclaimed": true,
+   "water_present": "No",
+   "inventory_priority": null,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 68, OBJECTID 4043"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 4"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.58381346796287,
+     37.63354501499482
+    ]
+   }
+  },
+  {
+   "id": "aml-dg69",
+   "name": "Deep Run district shaft at Cedarfield (Three Chopt Road west of Gaskins): AML Dg 69",
+   "other_names": [],
+   "kind": "pit",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "recorded": "2012-01-19",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.6335517,
+    "lon": -77.5836518,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "Cedarfield shaft 8, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012-01-19)",
+   "reclaimed": true,
+   "water_present": "No",
+   "inventory_priority": null,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 69, OBJECTID 4044"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 4"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.58365180091722,
+     37.63355168114846
+    ]
+   }
+  },
+  {
+   "id": "aml-dg70",
+   "name": "Deep Run district shaft at Cedarfield (Three Chopt Road west of Gaskins): AML Dg 70",
+   "other_names": [],
+   "kind": "pit",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "recorded": "2012-01-19",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.6337083,
+    "lon": -77.5837901,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "Cedarfield shaft 6, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012-01-19)",
+   "reclaimed": true,
+   "water_present": "No",
+   "inventory_priority": null,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 70, OBJECTID 4045"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 4"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.58379013421965,
+     37.63370834806378
+    ]
+   }
+  },
+  {
+   "id": "aml-dg71",
+   "name": "Deep Run district shaft at Cedarfield (Three Chopt Road west of Gaskins): AML Dg 71",
+   "other_names": [],
+   "kind": "pit",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "recorded": "2012-01-19",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.633795,
+    "lon": -77.5834868,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "Cedarfield shaft 4, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012-01-19)",
+   "reclaimed": true,
+   "water_present": "No",
+   "inventory_priority": null,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 71, OBJECTID 4046"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 4"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.58348680159634,
+     37.63379501475064
+    ]
+   }
+  },
+  {
+   "id": "aml-dg72",
+   "name": "Deep Run district shaft at Cedarfield (Three Chopt Road west of Gaskins): AML Dg 72",
+   "other_names": [],
+   "kind": "pit",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "recorded": "2012-01-19",
+    "inventory_survey": "2011-2012 field survey (dates in comments)"
+   },
+   "who": null,
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.633855,
+    "lon": -77.5836335,
+    "how": "Virginia Energy AML point, DATA_COLLECTION=GPS",
+    "confidence": "measured"
+   },
+   "lidar": {
+    "match": "candidate pass not run here (east extension reviewed by eye only)"
+   },
+   "now": "Cedarfield shaft 5, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012-01-19)",
+   "reclaimed": true,
+   "water_present": "No",
+   "inventory_priority": null,
+   "confidence": {
+    "location": "measured",
+    "identity": "inferred",
+    "size": "unknown"
+   },
+   "sources": [
+    {
+     "id": "va-energy-aml",
+     "where": "layer 1, FeatureID Dg 72, OBJECTID 4047"
+    },
+    {
+     "id": "va-energy-aml",
+     "where": ""
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.148 cluster 4"
+    }
+   ],
+   "rights": "Commonwealth of Virginia data; no license stated; may be reproduced as facts with credit",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.58363346772624,
+     37.633855014750495
+    ]
+   }
+  },
+  {
    "id": "aml-cm 33",
    "name": "Subsidence area, AML Cm 33",
    "other_names": [],
    "kind": "subsidence area",
    "county": "Henrico",
-   "box": "context (671 m outside)",
+   "box": "inside",
+   "first_box": false,
    "dates": {
     "recorded": "2019-06-05 (created_date in the service)"
    },
@@ -3615,7 +7069,8 @@
    "other_names": [],
    "kind": "subsidence area",
    "county": "Henrico",
-   "box": "context (641 m outside)",
+   "box": "inside",
+   "first_box": false,
    "dates": {
     "recorded": "2019-06-05 (created_date in the service)"
    },
@@ -3738,7 +7193,8 @@
    "other_names": [],
    "kind": "subsidence area",
    "county": "Henrico",
-   "box": "context (623 m outside)",
+   "box": "inside",
+   "first_box": false,
    "dates": {
     "recorded": "2019-06-05 (created_date in the service)"
    },
@@ -3870,6 +7326,7 @@
    "kind": "subsidence area",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2019-06-05 (created_date in the service)"
    },
@@ -3945,6 +7402,7 @@
    "kind": "subsidence area",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2019-06-05 (created_date in the service)"
    },
@@ -4016,6 +7474,7 @@
    "kind": "subsidence area",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2019-06-05 (created_date in the service)"
    },
@@ -4087,6 +7546,7 @@
    "kind": "subsidence area",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "2019-06-05 (created_date in the service)"
    },
@@ -4159,6 +7619,7 @@
    "kind": "slope mine with shafts (main slope, Mule Shaft, Engine Shaft, No. 3 Slope)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "opened": "about 1848 (slope driven by T. and R. Crouch)",
     "worked": "1848-1865; 1873-1914 with gaps; last attempt failed 1944",
@@ -4256,6 +7717,7 @@
    "kind": "canal landing",
    "county": "Henrico",
    "box": "inside (by description)",
+   "first_box": null,
    "dates": {
     "built": "1828 or after",
     "disused": "by about 1840"
@@ -4298,6 +7760,7 @@
    "kind": "railroad structure: brick-lined trough on the grade",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "built": "1893-94 or later if for steam (standard gauge from 1893)",
     "recorded": "1988 (Route 288 Phase I/II survey); 2012 (AML Cm 1)"
@@ -4355,6 +7818,7 @@
    "kind": "railroad grade (low embankment)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "built": "opened March 1839; whole line July 1840; rebuilt to standard gauge 1893-94",
     "abandoned": "by 1915 (Garlock); rails gone before the 1943 USGS sheet"
@@ -4441,6 +7905,7 @@
    "kind": "railroad line (map trace)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "mapped": "1890 (survey 1888-89 per sheet series)"
    },
@@ -4525,6 +7990,7 @@
    "kind": "creek navigation (dredged or sluiced channel) with landings",
    "county": "Henrico and Goochland",
    "box": "inside (by description)",
+   "first_box": null,
    "dates": {
     "chartered": "1813 and 1820 (companies); Tuckahoe Canal Co. incorporated 1827",
     "opened": "1828 (Wilkes) or 1829 to Cottrell's pits (Manarin and Dowdey via Hoffman 1988)",
@@ -4587,6 +8053,7 @@
    "kind": "canal origin (creek mouth)",
    "county": "Goochland",
    "box": "edge (214 m outside)",
+   "first_box": false,
    "dates": {
     "built": "1828"
    },
@@ -4630,6 +8097,7 @@
    "kind": "land boundary",
    "county": "Henrico and Goochland",
    "box": "inside (by description)",
+   "first_box": null,
    "dates": {
     "set": "1728, when Goochland was formed from Henrico"
    },
@@ -4669,6 +8137,7 @@
    "kind": "coal road (turnpike)",
    "county": "Henrico",
    "box": "inside (by description)",
+   "first_box": null,
    "dates": {
     "chartered": "1802"
    },
@@ -4715,6 +8184,7 @@
    "kind": "coal road and creek crossing",
    "county": "Henrico",
    "box": "inside (by description)",
+   "first_box": null,
    "dates": {
     "mapped": "1850s (map reproduced by Garlock as Map 21)"
    },
@@ -4752,7 +8222,8 @@
    "other_names": [],
    "kind": "map record of a mine",
    "county": "Henrico",
-   "box": "context (288 m outside)",
+   "box": "inside",
+   "first_box": false,
    "dates": {
     "mapped": "1943"
    },
@@ -4791,7 +8262,8 @@
    "other_names": [],
    "kind": "shaft",
    "county": "Henrico",
-   "box": "edge (named in the record as on Lauderdale Drive or east of it)",
+   "box": "inside",
+   "first_box": false,
    "dates": {
     "worked": "early 1800s?; worked after 1873; closed 1902"
    },
@@ -4841,7 +8313,8 @@
    "other_names": [],
    "kind": "shaft",
    "county": "Henrico",
-   "box": "edge (named in the record as on Lauderdale Drive or east of it)",
+   "box": "inside",
+   "first_box": false,
    "dates": {
     "worked": "1853"
    },
@@ -4891,7 +8364,8 @@
    "other_names": [],
    "kind": "shafts and slope",
    "county": "Henrico",
-   "box": "edge (named in the record as on Lauderdale Drive or east of it)",
+   "box": "inside",
+   "first_box": false,
    "dates": {
     "worked": "before 1819; 180 ft shaft about 1850; 325 ft shaft about 1887; last coal 1901"
    },
@@ -4941,7 +8415,8 @@
    "other_names": [],
    "kind": "shaft",
    "county": "Henrico",
-   "box": "edge (named in the record as on Lauderdale Drive or east of it)",
+   "box": "inside",
+   "first_box": false,
    "dates": {
     "worked": "worked 1842-1876 at least; boiler explosion 1876-10-17"
    },
@@ -4991,7 +8466,8 @@
    "other_names": [],
    "kind": "shaft",
    "county": "Henrico",
-   "box": "edge (named in the record as on Lauderdale Drive or east of it)",
+   "box": "inside",
+   "first_box": false,
    "dates": {
     "worked": "undated"
    },
@@ -5036,12 +8512,885 @@
    }
   },
   {
+   "id": "brymer1896-gayton-shaft",
+   "name": "Gayton Shaft, on the Brymer map of 1896",
+   "other_names": [],
+   "kind": "shaft (1896 map)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "mapped": "1896-03-10 (surface); workings tracing dated 1896-06-16"
+   },
+   "who": "Virginia Coal and Coke Co. (property); G. W. Brymer, engineer",
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.62541,
+    "lon": -77.638047,
+    "how": "Brymer blueprint (LVA) at half resolution, fitted to AML Ch 2 (Gayton), Cm 30 (Deep Shaft) and Cm 40 (Coalbrook) by a similarity transform: 0.2523 m/px against 0.258 from the stated scale; residuals 40-120 m",
+    "confidence": "inferred (+/- 120 m)"
+   },
+   "now": "See the AML points nearby.",
+   "confidence": {
+    "location": "inferred (+/- 120 m)"
+   },
+   "sources": [
+    {
+     "id": "brymer-1896",
+     "where": "LVA map accession 5463, FL4173537"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.638047,
+     37.62541
+    ]
+   }
+  },
+  {
+   "id": "brymer1896-coalbrook-slope-head",
+   "name": "Coalbrook Slope (head), on the Brymer map of 1896",
+   "other_names": [],
+   "kind": "slope mine head (1896 map)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": true,
+   "dates": {
+    "mapped": "1896-03-10 (surface); workings tracing dated 1896-06-16"
+   },
+   "who": "Virginia Coal and Coke Co. (property); G. W. Brymer, engineer",
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.608915,
+    "lon": -77.639392,
+    "how": "Brymer blueprint (LVA) at half resolution, fitted to AML Ch 2 (Gayton), Cm 30 (Deep Shaft) and Cm 40 (Coalbrook) by a similarity transform: 0.2523 m/px against 0.258 from the stated scale; residuals 40-120 m",
+    "confidence": "inferred (+/- 120 m)"
+   },
+   "now": "See the AML points nearby.",
+   "confidence": {
+    "location": "inferred (+/- 120 m)"
+   },
+   "sources": [
+    {
+     "id": "brymer-1896",
+     "where": "LVA map accession 5463, FL4173537"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.639392,
+     37.608915
+    ]
+   }
+  },
+  {
+   "id": "brymer1896-deep-shaft",
+   "name": "Deep Shaft, on the Brymer map of 1896",
+   "other_names": [],
+   "kind": "shaft (1896 map)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "mapped": "1896-03-10 (surface); workings tracing dated 1896-06-16"
+   },
+   "who": "Virginia Coal and Coke Co. (property); G. W. Brymer, engineer",
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.614357,
+    "lon": -77.638431,
+    "how": "Brymer blueprint (LVA) at half resolution, fitted to AML Ch 2 (Gayton), Cm 30 (Deep Shaft) and Cm 40 (Coalbrook) by a similarity transform: 0.2523 m/px against 0.258 from the stated scale; residuals 40-120 m",
+    "confidence": "inferred (+/- 120 m)"
+   },
+   "now": "See the AML points nearby.",
+   "confidence": {
+    "location": "inferred (+/- 120 m)"
+   },
+   "sources": [
+    {
+     "id": "brymer-1896",
+     "where": "LVA map accession 5463, FL4173537"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.638431,
+     37.614357
+    ]
+   }
+  },
+  {
+   "id": "brymer1896-air-shaft",
+   "name": "Air Shaft, on the Brymer map of 1896",
+   "other_names": [],
+   "kind": "shaft (1896 map)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "mapped": "1896-03-10 (surface); workings tracing dated 1896-06-16"
+   },
+   "who": "Virginia Coal and Coke Co. (property); G. W. Brymer, engineer",
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.6145,
+    "lon": -77.638158,
+    "how": "Brymer blueprint (LVA) at half resolution, fitted to AML Ch 2 (Gayton), Cm 30 (Deep Shaft) and Cm 40 (Coalbrook) by a similarity transform: 0.2523 m/px against 0.258 from the stated scale; residuals 40-120 m",
+    "confidence": "inferred (+/- 120 m)"
+   },
+   "now": "See the AML points nearby.",
+   "confidence": {
+    "location": "inferred (+/- 120 m)"
+   },
+   "sources": [
+    {
+     "id": "brymer-1896",
+     "where": "LVA map accession 5463, FL4173537"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.638158,
+     37.6145
+    ]
+   }
+  },
+  {
+   "id": "brymer1896-saunders-shaft",
+   "name": "Saunders Shaft, on the Brymer map of 1896",
+   "other_names": [],
+   "kind": "shaft (1896 map)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "mapped": "1896-03-10 (surface); workings tracing dated 1896-06-16"
+   },
+   "who": "Virginia Coal and Coke Co. (property); G. W. Brymer, engineer",
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.63089,
+    "lon": -77.638305,
+    "how": "Brymer blueprint (LVA) at half resolution, fitted to AML Ch 2 (Gayton), Cm 30 (Deep Shaft) and Cm 40 (Coalbrook) by a similarity transform: 0.2523 m/px against 0.258 from the stated scale; residuals 40-120 m",
+    "confidence": "inferred (+/- 120 m)"
+   },
+   "now": "See the AML points nearby.",
+   "confidence": {
+    "location": "inferred (+/- 120 m)"
+   },
+   "sources": [
+    {
+     "id": "brymer-1896",
+     "where": "LVA map accession 5463, FL4173537"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.638305,
+     37.63089
+    ]
+   }
+  },
+  {
+   "id": "brymer1896-old-shaft-red-near-eggette-plant",
+   "name": "Old Shaft (red, near Eggette Plant), on the Brymer map of 1896",
+   "other_names": [],
+   "kind": "shaft (1896 map)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "mapped": "1896-03-10 (surface); workings tracing dated 1896-06-16"
+   },
+   "who": "Virginia Coal and Coke Co. (property); G. W. Brymer, engineer",
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.627685,
+    "lon": -77.638128,
+    "how": "Brymer blueprint (LVA) at half resolution, fitted to AML Ch 2 (Gayton), Cm 30 (Deep Shaft) and Cm 40 (Coalbrook) by a similarity transform: 0.2523 m/px against 0.258 from the stated scale; residuals 40-120 m",
+    "confidence": "inferred (+/- 120 m)"
+   },
+   "now": "See the AML points nearby.",
+   "confidence": {
+    "location": "inferred (+/- 120 m)"
+   },
+   "sources": [
+    {
+     "id": "brymer-1896",
+     "where": "LVA map accession 5463, FL4173537"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.638128,
+     37.627685
+    ]
+   }
+  },
+  {
+   "id": "brymer1896-old-shaft-no-buildings",
+   "name": "Old Shaft, no buildings, on the Brymer map of 1896",
+   "other_names": [],
+   "kind": "shaft (1896 map)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "mapped": "1896-03-10 (surface); workings tracing dated 1896-06-16"
+   },
+   "who": "Virginia Coal and Coke Co. (property); G. W. Brymer, engineer",
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.621349,
+    "lon": -77.638767,
+    "how": "Brymer blueprint (LVA) at half resolution, fitted to AML Ch 2 (Gayton), Cm 30 (Deep Shaft) and Cm 40 (Coalbrook) by a similarity transform: 0.2523 m/px against 0.258 from the stated scale; residuals 40-120 m",
+    "confidence": "inferred (+/- 120 m)"
+   },
+   "now": "See the AML points nearby.",
+   "confidence": {
+    "location": "inferred (+/- 120 m)"
+   },
+   "sources": [
+    {
+     "id": "brymer-1896",
+     "where": "LVA map accession 5463, FL4173537"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.638767,
+     37.621349
+    ]
+   }
+  },
+  {
+   "id": "brymer1896-shaft-no-buildings-1-mile-to-north-gayton",
+   "name": "Shaft, no buildings (1 mile to North Gayton), on the Brymer map of 1896",
+   "other_names": [],
+   "kind": "shaft (1896 map)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": true,
+   "dates": {
+    "mapped": "1896-03-10 (surface); workings tracing dated 1896-06-16"
+   },
+   "who": "Virginia Coal and Coke Co. (property); G. W. Brymer, engineer",
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.632437,
+    "lon": -77.638403,
+    "how": "Brymer blueprint (LVA) at half resolution, fitted to AML Ch 2 (Gayton), Cm 30 (Deep Shaft) and Cm 40 (Coalbrook) by a similarity transform: 0.2523 m/px against 0.258 from the stated scale; residuals 40-120 m",
+    "confidence": "inferred (+/- 120 m)"
+   },
+   "now": "See the AML points nearby.",
+   "confidence": {
+    "location": "inferred (+/- 120 m)"
+   },
+   "sources": [
+    {
+     "id": "brymer-1896",
+     "where": "LVA map accession 5463, FL4173537"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.638403,
+     37.632437
+    ]
+   }
+  },
+  {
+   "id": "brymer1896-commissary",
+   "name": "Commissary, on the Brymer map of 1896",
+   "other_names": [],
+   "kind": "building (1896 map)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "mapped": "1896-03-10 (surface); workings tracing dated 1896-06-16"
+   },
+   "who": "Virginia Coal and Coke Co. (property); G. W. Brymer, engineer",
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.623886,
+    "lon": -77.638683,
+    "how": "Brymer blueprint (LVA) at half resolution, fitted to AML Ch 2 (Gayton), Cm 30 (Deep Shaft) and Cm 40 (Coalbrook) by a similarity transform: 0.2523 m/px against 0.258 from the stated scale; residuals 40-120 m",
+    "confidence": "inferred (+/- 120 m)"
+   },
+   "now": "See the AML points nearby.",
+   "confidence": {
+    "location": "inferred (+/- 120 m)"
+   },
+   "sources": [
+    {
+     "id": "brymer-1896",
+     "where": "LVA map accession 5463, FL4173537"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.638683,
+     37.623886
+    ]
+   }
+  },
+  {
+   "id": "brymer1896-locomotive-house",
+   "name": "Locomotive House, on the Brymer map of 1896",
+   "other_names": [],
+   "kind": "building (1896 map)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "mapped": "1896-03-10 (surface); workings tracing dated 1896-06-16"
+   },
+   "who": "Virginia Coal and Coke Co. (property); G. W. Brymer, engineer",
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.622585,
+    "lon": -77.638419,
+    "how": "Brymer blueprint (LVA) at half resolution, fitted to AML Ch 2 (Gayton), Cm 30 (Deep Shaft) and Cm 40 (Coalbrook) by a similarity transform: 0.2523 m/px against 0.258 from the stated scale; residuals 40-120 m",
+    "confidence": "inferred (+/- 120 m)"
+   },
+   "now": "See the AML points nearby.",
+   "confidence": {
+    "location": "inferred (+/- 120 m)"
+   },
+   "sources": [
+    {
+     "id": "brymer-1896",
+     "where": "LVA map accession 5463, FL4173537"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.638419,
+     37.622585
+    ]
+   }
+  },
+  {
+   "id": "brymer1896-hotel",
+   "name": "Hotel, on the Brymer map of 1896",
+   "other_names": [],
+   "kind": "building (1896 map)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "mapped": "1896-03-10 (surface); workings tracing dated 1896-06-16"
+   },
+   "who": "Virginia Coal and Coke Co. (property); G. W. Brymer, engineer",
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.617583,
+    "lon": -77.63747,
+    "how": "Brymer blueprint (LVA) at half resolution, fitted to AML Ch 2 (Gayton), Cm 30 (Deep Shaft) and Cm 40 (Coalbrook) by a similarity transform: 0.2523 m/px against 0.258 from the stated scale; residuals 40-120 m",
+    "confidence": "inferred (+/- 120 m)"
+   },
+   "now": "See the AML points nearby.",
+   "confidence": {
+    "location": "inferred (+/- 120 m)"
+   },
+   "sources": [
+    {
+     "id": "brymer-1896",
+     "where": "LVA map accession 5463, FL4173537"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.63747,
+     37.617583
+    ]
+   }
+  },
+  {
+   "id": "brymer1896-coke-ovens",
+   "name": "Coke ovens, on the Brymer map of 1896",
+   "other_names": [],
+   "kind": "coke ovens (1896 map)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": true,
+   "dates": {
+    "mapped": "1896-03-10 (surface); workings tracing dated 1896-06-16"
+   },
+   "who": "Virginia Coal and Coke Co. (property); G. W. Brymer, engineer",
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.609566,
+    "lon": -77.639511,
+    "how": "Brymer blueprint (LVA) at half resolution, fitted to AML Ch 2 (Gayton), Cm 30 (Deep Shaft) and Cm 40 (Coalbrook) by a similarity transform: 0.2523 m/px against 0.258 from the stated scale; residuals 40-120 m",
+    "confidence": "inferred (+/- 120 m)"
+   },
+   "now": "See the AML points nearby.",
+   "confidence": {
+    "location": "inferred (+/- 120 m)"
+   },
+   "sources": [
+    {
+     "id": "brymer-1896",
+     "where": "LVA map accession 5463, FL4173537"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.639511,
+     37.609566
+    ]
+   }
+  },
+  {
+   "id": "brymer1896-shaft-by-fan-house-coalbrook",
+   "name": "Shaft by fan house, Coalbrook, on the Brymer map of 1896",
+   "other_names": [],
+   "kind": "shaft (1896 map)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": true,
+   "dates": {
+    "mapped": "1896-03-10 (surface); workings tracing dated 1896-06-16"
+   },
+   "who": "Virginia Coal and Coke Co. (property); G. W. Brymer, engineer",
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.608088,
+    "lon": -77.63777,
+    "how": "Brymer blueprint (LVA) at half resolution, fitted to AML Ch 2 (Gayton), Cm 30 (Deep Shaft) and Cm 40 (Coalbrook) by a similarity transform: 0.2523 m/px against 0.258 from the stated scale; residuals 40-120 m",
+    "confidence": "inferred (+/- 120 m)"
+   },
+   "now": "See the AML points nearby.",
+   "confidence": {
+    "location": "inferred (+/- 120 m)"
+   },
+   "sources": [
+    {
+     "id": "brymer-1896",
+     "where": "LVA map accession 5463, FL4173537"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.63777,
+     37.608088
+    ]
+   }
+  },
+  {
+   "id": "brymer1896-eggette-plant",
+   "name": "Eggette Plant, on the Brymer map of 1896",
+   "other_names": [],
+   "kind": "works building (1896 map)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "mapped": "1896-03-10 (surface); workings tracing dated 1896-06-16"
+   },
+   "who": "Virginia Coal and Coke Co. (property); G. W. Brymer, engineer",
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.627615,
+    "lon": -77.637891,
+    "how": "Brymer blueprint (LVA) at half resolution, fitted to AML Ch 2 (Gayton), Cm 30 (Deep Shaft) and Cm 40 (Coalbrook) by a similarity transform: 0.2523 m/px against 0.258 from the stated scale; residuals 40-120 m",
+    "confidence": "inferred (+/- 120 m)"
+   },
+   "now": "See the AML points nearby.",
+   "confidence": {
+    "location": "inferred (+/- 120 m)"
+   },
+   "sources": [
+    {
+     "id": "brymer-1896",
+     "where": "LVA map accession 5463, FL4173537"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.637891,
+     37.627615
+    ]
+   }
+  },
+  {
+   "id": "brymer1896-old-stone-no-buildings",
+   "name": "Old Stone (no buildings), on the Brymer map of 1896",
+   "other_names": [],
+   "kind": "building (1896 map)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "mapped": "1896-03-10 (surface); workings tracing dated 1896-06-16"
+   },
+   "who": "Virginia Coal and Coke Co. (property); G. W. Brymer, engineer",
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.620529,
+    "lon": -77.639954,
+    "how": "Brymer blueprint (LVA) at half resolution, fitted to AML Ch 2 (Gayton), Cm 30 (Deep Shaft) and Cm 40 (Coalbrook) by a similarity transform: 0.2523 m/px against 0.258 from the stated scale; residuals 40-120 m",
+    "confidence": "inferred (+/- 120 m)"
+   },
+   "now": "See the AML points nearby.",
+   "confidence": {
+    "location": "inferred (+/- 120 m)"
+   },
+   "sources": [
+    {
+     "id": "brymer-1896",
+     "where": "LVA map accession 5463, FL4173537"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.639954,
+     37.620529
+    ]
+   }
+  },
+  {
+   "id": "henrico-rr-grade-deep-run-park",
+   "name": "Railroad cut at the county marker in Deep Run Park",
+   "other_names": [
+    "Coal Pit Railroad",
+    "Henrico Railroad",
+    "New York and Richmond Railroad (to the north)"
+   ],
+   "kind": "railroad grade (cut)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "built": "1880s (Henrico Railroad) on or beside the 1838-56 coal line; marker erected 1996"
+   },
+   "who": "Henrico Coal Mining Co. (W. H. Barnum); County of Henrico (marker HC-4)",
+   "produced": "coal from the Deep Run and Springfield pits",
+   "size": {
+    "length_traced_m": 225
+   },
+   "location": {
+    "lat": null,
+    "lon": null,
+    "how": "Straight cut traced in the 3DEP 1 m local relief model through the marker site; marker coordinates through HMdb",
+    "confidence": "measured (earthwork); inferred (identity, from the county marker)"
+   },
+   "now": "Inside Deep Run Park, beside marker HC-4 \"Old Coal Pit Railroad Bed\".",
+   "confidence": {
+    "location": "measured (earthwork); inferred (identity, from the county marker)"
+   },
+   "sources": [
+    {
+     "id": "henrico-marker-hc4",
+     "where": "County of Henrico, 1996"
+    },
+    {
+     "id": "usgs-3dep",
+     "where": "wide DEM"
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.137"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [
+    {
+     "q": "Which line is this: the 1838 RF&P coal branch, the 1856 New York and Richmond line, or the 1880s Henrico Railroad?",
+     "record": "Redd 1887 (LOC) georeferenced; Board of Public Works reports; Hoffman 1988"
+    }
+   ],
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -77.5847555867445,
+      37.626873171393875
+     ],
+     [
+      -77.5860548090676,
+      37.625132572520464
+     ]
+    ]
+   }
+  },
+  {
+   "id": "henrico-rr-grade-raintree",
+   "name": "Old railroad grade past the Raintree pond (labeled on the 1963-64 USGS sheets)",
+   "other_names": [
+    "Henrico Railroad",
+    "Coal Pit Railroad"
+   ],
+   "kind": "railroad grade (bank)",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "built": "1880s",
+    "mapped": "USGS Glen Allen 1963 and Bon Air 1964: \"OLD RAILROAD GRADE\""
+   },
+   "who": "Henrico Coal Mining Co.; Henrico Railroad Co.",
+   "produced": "coal to the R&A (C&O) at Lorraine",
+   "size": {
+    "length_traced_m": 1360
+   },
+   "location": {
+    "lat": null,
+    "lon": null,
+    "how": "Straight bank traced in the 3DEP 1 m local relief model along the east side of the pond in Raintree; same line as the 1963-64 USGS label",
+    "confidence": "measured (earthwork); inferred (identity)"
+   },
+   "now": "A straight bank in the woods and yards between Ridgefield Parkway and Patterson Avenue.",
+   "confidence": {
+    "location": "measured (earthwork); inferred (identity)"
+   },
+   "sources": [
+    {
+     "id": "usgs-3dep",
+     "where": "wide DEM"
+    },
+    {
+     "id": "usgs-glen-allen-1963",
+     "where": "sheet"
+    },
+    {
+     "id": "usgs-bon-air-1964",
+     "where": "sheet"
+    },
+    {
+     "id": "garlock-2025",
+     "where": "p.192 (Gregory's Pond)"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [
+    {
+     "q": "Is the pond the \"Gregory's Pond\" Garlock names?",
+     "record": "Henrico County GIS hydrography names; Redd 1916"
+    }
+   ],
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -77.58826112617574,
+      37.61819065974424
+     ],
+     [
+      -77.5910054056074,
+      37.61403033553324
+     ],
+     [
+      -77.59600771221886,
+      37.609991477324094
+     ]
+    ]
+   }
+  },
+  {
+   "id": "marker-hc4",
+   "name": "County marker HC-4, \"Old Coal Pit Railroad Bed\", Deep Run Park",
+   "other_names": [],
+   "kind": "historical marker",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "erected": "1996"
+   },
+   "who": "County of Henrico",
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": 37.62535,
+    "lon": -77.58603,
+    "how": "Marker GPS as published by HMdb (37 37.521 N, 77 35.162 W); not visited",
+    "confidence": "inferred"
+   },
+   "now": "Standing (as of HMdb's 2010 photographs).",
+   "confidence": {
+    "location": "inferred"
+   },
+   "sources": [
+    {
+     "id": "henrico-marker-hc4",
+     "where": ""
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.58603,
+     37.62535
+    ]
+   }
+  },
+  {
+   "id": "gayton-village",
+   "name": "Village of Gayton (company houses, commissary, clubhouse, church, hotel)",
+   "other_names": [
+    "Gayton Town",
+    "Carbon Hill"
+   ],
+   "kind": "miners' village",
+   "county": "Henrico",
+   "box": "inside",
+   "first_box": false,
+   "dates": {
+    "built": "1880s-1900s",
+    "recorded": "1968 (E. F. Heite, Virginia Historic Landmarks Commission)"
+   },
+   "who": "Richmond Coal Mining and Manufacturing Co.; Old Dominion Development Co.",
+   "produced": null,
+   "size": {
+    "as_recorded": "about 40 duplex miners' houses of 6-8 rooms (Garlock from period accounts)"
+   },
+   "location": {
+    "lat": 37.624,
+    "lon": -77.611,
+    "how": "Garlock: the DHR area \"off of present-day Gayton Road west of Pump Run in the current Kingsley neighborhood\"; point is a guess at that neighborhood; the 1896 map puts the slate-roofed rows along the railroad and Gayton Road farther west (see brymer1896 entries)",
+    "confidence": "guessed (+/- 400 m)"
+   },
+   "now": "Kingsley subdivision; no structures survive per Garlock.",
+   "confidence": {
+    "location": "guessed (+/- 400 m)"
+   },
+   "sources": [
+    {
+     "id": "garlock-2025",
+     "where": "pp.207-228"
+    },
+    {
+     "id": "heite-1968",
+     "where": "through garlock-2025 p.213"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [
+    {
+     "q": "The DHR site number and boundary",
+     "record": "VCRIS (DHR) record for the Village of Gayton; Heite 1976 inventory"
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.611,
+     37.624
+    ]
+   }
+  },
+  {
+   "id": "gilmer-1862-shafts",
+   "name": "Coal Pits railroad terminus and three \"Shaft\" labels on the Gilmer map",
+   "other_names": [],
+   "kind": "map record (Gilmer 1862)",
+   "county": "Henrico",
+   "box": "inside (by description)",
+   "first_box": null,
+   "dates": {
+    "mapped": "about 1862 (UNC dates it 1861-12-31)"
+   },
+   "who": "Confederate Engineers (J. F. Gilmer)",
+   "produced": null,
+   "size": null,
+   "location": {
+    "lat": null,
+    "lon": null,
+    "how": "The map draws the railroad north along Copperas Creek to a terminus marked \"Shaft\" near T. Redd, with two more \"Shaft\" labels south of it beside \"Mrs Werth\" and opposite \"Crouch\"; not georeferenced",
+    "confidence": "guessed"
+   },
+   "now": "Compare the Brymer 1896 shafts.",
+   "confidence": {
+    "location": "guessed"
+   },
+   "sources": [
+    {
+     "id": "gilmer-1862",
+     "where": "UNC 00276_op0318_0001"
+    }
+   ],
+   "rights": "facts from the cited sources; no pictures reproduced",
+   "open_questions": [
+    {
+     "q": "Georeference the sheet",
+     "record": "control points: Short Pump, Copperas Creek mouth, Quioccasin Road, Tuckahoe Creek bends"
+    }
+   ],
+   "geometry": null
+  },
+  {
    "id": "lidar-l142",
    "name": "Lidar mound L142 in the Carbon Hill mine ground",
    "other_names": [],
    "kind": "mound (spoil heap)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06"
    },
@@ -5097,6 +9446,7 @@
    "kind": "depression (pit or collapsed shaft)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06"
    },
@@ -5152,6 +9502,7 @@
    "kind": "mound (spoil heap)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06"
    },
@@ -5207,6 +9558,7 @@
    "kind": "mound (spoil heap)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06"
    },
@@ -5262,6 +9614,7 @@
    "kind": "mound (spoil heap)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06"
    },
@@ -5317,6 +9670,7 @@
    "kind": "depression (pit or collapsed shaft)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06"
    },
@@ -5372,6 +9726,7 @@
    "kind": "depression (pit or collapsed shaft)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06"
    },
@@ -5427,6 +9782,7 @@
    "kind": "depression (pit or collapsed shaft)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06"
    },
@@ -5482,6 +9838,7 @@
    "kind": "mound (spoil heap)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06"
    },
@@ -5537,6 +9894,7 @@
    "kind": "depression (pit or collapsed shaft)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06"
    },
@@ -5592,6 +9950,7 @@
    "kind": "mound (spoil heap)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06"
    },
@@ -5647,6 +10006,7 @@
    "kind": "mound (spoil heap)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06"
    },
@@ -5702,6 +10062,7 @@
    "kind": "mound (spoil heap)",
    "county": "Henrico",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06"
    },
@@ -5757,6 +10118,7 @@
    "kind": "mound (spoil heap)",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06"
    },
@@ -5812,6 +10174,7 @@
    "kind": "depression (pit or collapsed shaft)",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06"
    },
@@ -5867,6 +10230,7 @@
    "kind": "mound (spoil heap)",
    "county": "Goochland",
    "box": "inside",
+   "first_box": true,
    "dates": {
     "recorded": "lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06"
    },
@@ -5921,7 +10285,8 @@
    "other_names": [],
    "kind": "mound (spoil heap)",
    "county": "Goochland",
-   "box": "edge (37 m outside)",
+   "box": "edge (39 m outside)",
+   "first_box": false,
    "dates": {
     "recorded": "lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06"
    },
@@ -5976,7 +10341,8 @@
    "other_names": [],
    "kind": "depression (pit or collapsed shaft)",
    "county": "Goochland",
-   "box": "edge (60 m outside)",
+   "box": "edge (63 m outside)",
+   "first_box": false,
    "dates": {
     "recorded": "lidar 2019-12 to 2020-01 (or 2014), read 2026-12-06"
    },
