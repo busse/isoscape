@@ -17,6 +17,11 @@ What the widening adds:
   shafts are now inside. The Brymer blueprint of March 10, 1896 (Library of Virginia, 1 in = 100
   ft) shows them with every building of the works and the company village; fitted to three
   state-inventory shafts it places 15 named features within about 120 m [brymer-1896].
+- **Saunders Shaft: Chris's decision, to be confirmed.** The fitted 1896 point falls about 30 m
+  from the middle of the Discovery United Methodist Church building. Chris remembers the shaft
+  there and accepted the point on December 6 (11:42); the page should present it as his
+  decision with the 1896 map behind it, and more confirmation is wanted from people who know
+  the church site.
 - **The Deep Run district's southern end.** Nine Cedarfield shafts "reclaimed by others"
   (located by the state from an engineers' map) and a shaft and subsidence "reclaimed Broad St
   emergency" by Gaskins Road [va-energy-aml].

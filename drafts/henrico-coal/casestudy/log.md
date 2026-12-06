@@ -101,3 +101,4 @@ November 21, 2026. Each step has a dated, numbered folder beside this log. Files
   rebuilt in 2,500-px column blocks.
 - Gazetteer: 172 entries (127 inside the widened area); `check.py` passes against the wide box.
 - 11:35 Chris asked for PNGs to judge the Saunders Shaft placement: `08-` (round 1, labels unreadable), `09-saunders-three-panels-round2.png`, `10-brymer-1896-saunders-as-drawn.png`. The fitted Saunders point falls 28 m from the center of the Discovery UMC footprint in OSM.
+- 11:42 Chris: "I remember" the Saunders Shaft at the fitted 1896 point by the church. Recorded in the gazetteer, `legends.md`, `for-chris.md` and `report.md` as his decision, flagged for more confirmation from people connected with the church (Chris to ask; nobody contacted from this session).

@@ -41,6 +41,8 @@ listed as the lead instead.
 | va-energy-midlothian | "Mid-Lothian Mines Park" page (history in brief) | Virginia Energy. <https://energy.virginia.gov/mineral-mining/MidLothianMinePark.shtml> | State page; cite. |
 | pawlett-goochland-roads | Nathaniel Mason Pawlett, *Goochland County Road Orders 1728-1744*, Virginia Highway and Transportation Research Council | <https://rosap.ntl.bts.gov/view/dot/18713/dot_18713_DS1.pdf> | Public (state research report). |
 
+| owner-2026-12-06 | Chris Busse's recollection of the Saunders Shaft site, given December 6, 2026, 11:42, after comparing the fitted 1896 map with the lidar and the 1963 sheet. Recorded as his decision, not as a source of fact; more confirmation wanted. | this session | n/a |
+
 ## Through (named by an opened source; originals not yet opened)
 
 | id | Source | Reached through | Where to open it |

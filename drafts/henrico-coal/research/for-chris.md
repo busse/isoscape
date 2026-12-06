@@ -10,7 +10,7 @@
 
 ## Open
 
-A. **Saunders Shaft's place.** The fitted Brymer map puts it at 37.63089, -77.63831, about 140 m
+A. **Saunders Shaft's place.** *Decided 11:42: you remember it this way; recorded in the gazetteer as your decision, marked for more confirmation from people connected with the church (you to ask).* The fitted Brymer map puts it at 37.63089, -77.63831, about 140 m
    from the Gayton Road / Lauderdale Drive corner where Garlock places it, and 150 m north of the
    inventory shaft on California Drive (Ch 1). You may know the ground: does the fitted point sit
    where the old pile or engine-house blocks were?

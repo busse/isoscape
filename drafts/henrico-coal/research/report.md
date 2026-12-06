@@ -17,6 +17,11 @@ What the widening adds:
   shafts are now inside. The Brymer blueprint of March 10, 1896 (Library of Virginia, 1 in = 100
   ft) shows them with every building of the works and the company village; fitted to three
   state-inventory shafts it places 15 named features within about 120 m [brymer-1896].
+- **Saunders Shaft: Chris's decision, to be confirmed.** The fitted 1896 point falls about 30 m
+  from the middle of the Discovery United Methodist Church building. Chris remembers the shaft
+  there and accepted the point on December 6 (11:42); the page should present it as his
+  decision with the 1896 map behind it, and more confirmation is wanted from people who know
+  the church site.
 - **The Deep Run district's southern end.** Nine Cedarfield shafts "reclaimed by others"
   (located by the state from an engineers' map) and a shaft and subsidence "reclaimed Broad St
   emergency" by Gaskins Road [va-energy-aml].
@@ -130,7 +135,7 @@ record as on Lauderdale Drive or within 250 m), context (up to 1.5 km).
 | inside | aml-dg65 | pit | Henrico | 37.6325967, -77.5840035 |  | Cedarfield shaft 12, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012 | measured |
 | inside | aml-dg64 | pit | Henrico | 37.6325767, -77.5840268 |  | Cedarfield shaft 11, reclaimed by others, location approximate based on map provided by engineers (state inventory, 2012 | measured |
 | inside | brymer1896-shaft-no-buildings-1-mile-to-north-gayton | shaft (1896 map) | Henrico | 37.632437, -77.638403 |  | See the AML points nearby. | inferred (+/- 120 m) |
-| inside | saunders-shaft | shaft | Henrico | 37.6321178, -77.6383728 | 220 ft shaft; Coke seam at 200 ft; 20 ft sump | Developed land; see the AML points along Gayton Road (Ch 1, Ch 2, Cm 29-32). | guessed |
+| inside | saunders-shaft | shaft | Henrico | 37.63089, -77.638305 | 220 ft shaft; Coke seam at 200 ft; 20 ft sump | Developed land; see the AML points along Gayton Road (Ch 1, Ch 2, Cm 29-32). | inferred (1896 map fit) and owner recollection; awaiting confirmation |
 | inside | brymer1896-saunders-shaft | shaft (1896 map) | Henrico | 37.63089, -77.638305 |  | See the AML points nearby. | inferred (+/- 120 m) |
 | inside | aml-ch1 | vertical opening (shaft or air shaft) | Henrico | 37.6295525, -77.6380661 |  | reclaimed shaft, reclaimed by owner (state inventory, 2012-03-02) | measured |
 | inside | brymer1896-old-shaft-red-near-eggette-plant | shaft (1896 map) | Henrico | 37.627685, -77.638128 |  | See the AML points nearby. | inferred (+/- 120 m) |

@@ -8273,16 +8273,20 @@
     "as_recorded": "220 ft shaft; Coke seam at 200 ft; 20 ft sump"
    },
    "location": {
-    "lat": 37.6321178,
-    "lon": -77.6383728,
-    "how": "Gayton Road and Lauderdale Drive, near Discovery United Methodist Church and the Wilde Lake causeway; point is that intersection (OSM), not the shaft",
-    "confidence": "guessed"
+    "lat": 37.63089,
+    "lon": -77.638305,
+    "how": "Point from the Brymer blueprint of 1896 fitted to three AML shafts (+/- 120 m); it falls about 30 m from the center of the Discovery United Methodist Church footprint (OSM), where Garlock places the shaft from the founding pastor's account. DECISION (Chris Busse, 2026-12-06 11:42): he remembers it this way and accepts the point; more confirmation is wanted, from people connected with the church who may know the filled shafts and the slag pile",
+    "confidence": "inferred (1896 map fit) and owner recollection; awaiting confirmation"
    },
    "now": "Developed land; see the AML points along Gayton Road (Ch 1, Ch 2, Cm 29-32).",
    "confidence": {
-    "location": "guessed"
+    "location": "inferred (1896 map fit) and owner recollection; awaiting confirmation"
    },
    "sources": [
+    {
+     "id": "brymer-1896",
+     "where": "FL4173537"
+    },
     {
      "id": "wilkes-1988",
      "where": "p.11 loc. 1"
@@ -8290,20 +8294,24 @@
     {
      "id": "garlock-2025",
      "where": "pp.63-71"
+    },
+    {
+     "id": "owner-2026-12-06",
+     "where": "decision"
     }
    ],
    "rights": "facts from the cited sources; no pictures reproduced",
    "open_questions": [
     {
-     "q": "Exact shaft position",
-     "record": "LVA \"Gayton VA - 15 miles from Richmond\" (1896); Wilkes Plate 1 inset, georeferenced"
+     "q": "Confirm the position on the church lot (Chris's decision of 2026-12-06 rests on the 1896 fit and his memory)",
+     "record": "accounts from people connected with Discovery UMC (Chris to ask); the church's site plans and the core-drilling record Garlock mentions; Virginia Energy AML records for the shaft at the causeway"
     }
    ],
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -77.6383728,
-     37.6321178
+     -77.638305,
+     37.63089
     ]
    }
   },
@@ -8347,7 +8355,7 @@
    "open_questions": [
     {
      "q": "Exact shaft position",
-     "record": "LVA \"Gayton VA - 15 miles from Richmond\" (1896); Wilkes Plate 1 inset, georeferenced"
+     "record": "Brymer 1896 fit (see brymer1896 entries); Wilkes Plate 1 inset, georeferenced"
     }
    ],
    "geometry": {
@@ -8398,7 +8406,7 @@
    "open_questions": [
     {
      "q": "Exact shaft position",
-     "record": "LVA \"Gayton VA - 15 miles from Richmond\" (1896); Wilkes Plate 1 inset, georeferenced"
+     "record": "Brymer 1896 fit (see brymer1896 entries); Wilkes Plate 1 inset, georeferenced"
     }
    ],
    "geometry": {
@@ -8449,7 +8457,7 @@
    "open_questions": [
     {
      "q": "Exact shaft position",
-     "record": "LVA \"Gayton VA - 15 miles from Richmond\" (1896); Wilkes Plate 1 inset, georeferenced"
+     "record": "Brymer 1896 fit (see brymer1896 entries); Wilkes Plate 1 inset, georeferenced"
     }
    ],
    "geometry": {
@@ -8500,7 +8508,7 @@
    "open_questions": [
     {
      "q": "Exact shaft position",
-     "record": "LVA \"Gayton VA - 15 miles from Richmond\" (1896); Wilkes Plate 1 inset, georeferenced"
+     "record": "Brymer 1896 fit (see brymer1896 entries); Wilkes Plate 1 inset, georeferenced"
     }
    ],
    "geometry": {
