@@ -81,3 +81,21 @@ Small calls already made: the box is the area enclosed by the four road centerli
 features within 250 m of the edge are "edge", within 1.5 km "context"; genealogy-site patent
 abstracts are listed as unverified leads; Garlock's own opinions (Saunders under Discovery UMC)
 are labeled as his.
+
+## Set working draft d1 (2026-12-06, 13:55)
+
+Decided (12:50, with your answers): the image work is at working draft; the big map is a
+pair, 1896 and today with the lost works drawn over it; three trains (Coalbrook switcher, C&O
+at Lorraine, Henrico Railroad). Calls made without asking, to undo if wrong:
+
+- The story stays at research: "worth pursuing" was read as approving the images, not as
+  "take it to an outline". Say so if you meant both.
+- Box 1 is the Tuckahoe Canal at Broad Branch, not Short Pump: with Short Pump at the top and
+  Lorraine at the bottom the menu's map window cannot hold both.
+- Goochland has no year built, so its side of 1896 shows no houses.
+- Roads in 1896 are those on the 1936/1943 USGS sheets (an upper bound).
+
+Open for d2: more boxes (nine of up to fourteen; candidates: Gayton village, Cedarfield shafts,
+the pit field by Copperas Creek, Short Pump as its own print); a lost-work style for the lines
+on today's map; the T&JR and Henrico Railroad below Patterson Avenue from Redd 1916 instead of
+guessed straight runs.
