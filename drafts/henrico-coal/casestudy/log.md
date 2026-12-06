@@ -31,3 +31,46 @@ November 21, 2026. Each step has a dated, numbered folder beside this log. Files
   See `research/for-chris.md`, question 1.
 - Big files on the Mac: `isoscape-work/henrico-coal/raw/` (OSM extracts), `lidar/` (DEM and
   hillshades).
+
+## 2026-12-06, step 02: the lidar pass (about 09:00-09:50)
+
+- 3DEP 1 m, six tiles; one tile returned HTTP 502 twice and came through on the third try.
+  Local relief model and multidirectional hillshade (`research/tools/`).
+- Automated blobs: 3,102 at ±0.6 m; 470 at ±1 m; 231 of those away from buildings and roads.
+  Too many to trust on their own: the review image was then looked at tile by tile (14 tiles,
+  `casestudy/.../review-tile-*.png` on the Mac; three small ones in git as
+  `06-tiles-t00-t02-t12.png`). Only the south third shows coal earthworks.
+- The first look at the south end (`02-first-look-south-hillshade.png`) showed a straight bank
+  running northwest-southeast through the pit field, which the AML calls an "old railroad
+  grade" (Cm 57). The first trace of it followed a crest-finder at 50 m stations and wandered off
+  the bank (`marked-mine-ground` before the fix); the second is a straight line between the bank's
+  visible ends, 940 m. Averaged cross-profiles put it only 0.1-0.3 m above the ground beside it,
+  which is less than the single stations (up to 1.8 m) suggested.
+- AML points sit 10-40 m from the pits they describe in many places; 26 of 50 match a lidar blob
+  within 15 m.
+
+## 2026-12-06, step 03: old maps
+
+- USGS historical sheets as GeoTIFFs (the GeoPDFs would not open: the PDF driver here has no
+  renderer). Reprojected to the DEM grid at 2 m and clipped at the quad lines.
+- 1890 Goochland 1:125,000: the T&JR runs from Gayton south and southeast through the box,
+  about 300 m northeast of the lidar bank.
+- 1943 Midlothian: no railroad; one mine symbol 40 m from AML Cm 29 (NOVA swim center shaft).
+- Wilkes Plate 1, Carbon Hill inset, rendered at 300 dpi; not georeferenced (for-chris item 4).
+- The LVA, UNC, LOC and Yale viewers were not opened: no cloud browser in this session.
+
+## 2026-12-06, step 04: writing and checks (about 09:50-10:10)
+
+- `research/tools/build_gazetteer.py` writes the gazetteer (97 entries: 79 inside, 10 edge, 8
+  context; 92 with coordinates); `build_report_table.py` writes the table into `report.md`;
+  `check.py` (output in this folder) checks the GeoJSON against the box, that every mine
+  feature has coordinates, that every source id is listed, and that no Wikipedia or enthusiast
+  site is cited.
+- The first check listed three edge shafts (Eureka, Edge Hill, Barbershop) without coordinates;
+  they now carry guessed points from the street descriptions, and the Gayton Shaft takes the
+  AML point the inventory calls "Gayton emergency" (Ch 2).
+- Transfer to the Mac: files sent as images were rewritten in transit (a TIFF part and the PNG
+  hillshade came back a few kilobytes larger). The DEM was re-sent gzipped and checks out
+  (SHA-256 387f8f96…c12). The PNGs on the Mac may differ from the originals in metadata only;
+  their parts and a failed first copy are in `lidar/_to_delete/` for Chris to remove.
+- Board: `story-henrico-coal` added at research, waiting on Chris; `board.py check` passes.

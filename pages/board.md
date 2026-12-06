@@ -9,29 +9,30 @@ unlisted: true
 
 Every piece of work on isoscape, from a first look at a subject to a print for sale, moves through the same stages: rough draft, working draft, final draft and final production. A version number in a print's title block is given only at final production, and names an edition someone could own. Before that, work is counted in draft rounds (d1, d2) and release candidates (rc1, rc2). The rules are in [Changes](changes.md#how-versions-work-from-here) and [How it's made](how-its-made.md#stages-and-inspection).
 
-This page is generated from the project's board (`catalog/pipeline.json`) by `tools/release/board.py page`. It was last updated on November 26, 2026. The page and the board were set up with Claude.
+This page is generated from the project's board (`catalog/pipeline.json`) by `tools/release/board.py page`. It was last updated on December 6, 2026. The page and the board were set up with Claude.
 
 | Stage | Entries |
 |---|---|
-| research | 2 |
+| research | 4 |
 | final draft | 1 |
 | final production | 47 |
-| outline | 1 |
-| published | 1 |
-| in work | 6 |
+| published | 2 |
+| in work | 8 |
 | owner test | 1 |
-| live | 4 |
+| live | 5 |
 | on hold | 55 |
 | blocked | 1 |
 | backlog | 3 |
 
 ## Waiting on a decision
 
-- **Richmond's floods over time: how much went under, before and after the floodwall**: Final draft rc3 passed the independent recheck (2026-11-25); the owner confirmed the Gaston sheet's look and the shorter title. The release decision is deferred by the owner until he has read the editorial (story-richmond-floods). Branches feature/flood-surface and feature/flood-rain, unmerged. Record: drafts/richmond-floods/casestudy/.
+- **Richmond's floods over time: how much went under, before and after the floodwall**: The series' drawings are published inside the story page (2026-11-26). The ten print sheets stay at final draft 1.0.0-rc3, passed by the independent recheck, not for sale: whether any are sold is the owner's decision, not yet made. Full-resolution sheets and the case study's images are on the Mac under ISO-TEST/isoscape-work/richmond-floods/.
 - **Downtown Richmond through time: its own page in the explorer (year view, timeline, compare two years)**: Merged and published 2026-11-23 (main cb7b545) on the owner's word to ship and review on production. Owner is reviewing the live page; not yet checked on a real phone (touch drag, pinch, iOS Safari).
-- **Richmond's floods, drawn on the ground they covered: the editorial for the floods series**: Ready to publish (owner, 2026-11-26: ship). The 14 fact-check fixes applied; title shortened; listed (pdf: true, nav and front page); editorial release record v1 (releases/story-richmond-floods/v1.json; rebuild check reproduced both steps). The coordinator merges, publishes and sets the stage to published once live. No outside parties contacted.
 - **Shop: default to the unframed print, curated collections and sort order, story and set links, menu**: Reviewed 2026-11-22 (ISO-TEST/handoff/shop-review/REVIEW.md). Handed to the Opus 5.5 explorer session, which shows a change sheet first; nothing applied to the live store until the owner says yes.
 - **Explorer on a phone: no sideways scroll; compare sliders by thumb**: approved for production by the owner on 2026-11-21; merged and published. Tested in Chrome's phone emulation only: the owner's check on an iPhone is still worth doing (no sideways scroll; slider drag, tap and swipe; lightbox buttons).
+- **Richmond Underground: what lies under the city (research brief)**: Choose a form (or none) from drafts/richmond-underground/research/report.md and answer research/for-chris.md, including the sensitive items (burial grounds, the well, Lumpkin’s Jail, the tunnel).
+- **Figure index at the top of articles**: Try the figure strip under the deck on a few pages in the local preview (floods, Jackson Ward, a cutaway page) on desktop and phone. It appears on every page with three figures or more; say whether that default is right, then merge.
+- **Coal on Tuckahoe Creek: the Carbon Hill mines in the west end of Henrico (story)**: Take it to an outline? Answer drafts/henrico-coal/research/for-chris.md (edge of the box, opening the 1896 and 1862 maps in Chrome, georeferencing Wilkes, form).
 
 ## Research
 
@@ -39,6 +40,8 @@ This page is generated from the project's board (`catalog/pipeline.json`) by `to
 |---|---|---|---|---|
 | — | Our own transcription of Richmond's 48 HOLC area-description forms, from the public-domain scans | research | — | no |
 | — | Trace the 1952 streets of Navy Hill and Gilpin Court for the Jackson Ward views | research | — | no |
+| — | Richmond Underground: what lies under the city (research brief) | research | — | no |
+| — | Coal on Tuckahoe Creek: the Carbon Hill mines in the west end of Henrico (story) | story | — | no |
 
 ## Final draft
 
@@ -98,16 +101,11 @@ This page is generated from the project's board (`catalog/pipeline.json`) by `to
 | STC·M | Richmond's Streetcars, 1925: The System Map | set map | 4.0.0 | yes, version 4 |
 | — | Why does it always seem like there's a Dollar General on the edge of town? (editorial poster, 24x36) | print | 1.0.0 | no |
 
-## Outline
-
-| Plate | Title | Kind | Version | On sale |
-|---|---|---|---|---|
-| — | Richmond's floods, drawn on the ground they covered: the editorial for the floods series | story | — | no |
-
 ## Published
 
 | Plate | Title | Kind | Version | On sale |
 |---|---|---|---|---|
+| — | Richmond's floods, drawn on the ground they covered: the editorial for the floods series | story | — | no |
 | — | Data visualization: why is there a Dollar General on the edge of town? (Virginia) | story | — | no |
 
 ## In work
@@ -120,6 +118,8 @@ This page is generated from the project's board (`catalog/pipeline.json`) by `to
 | — | Shop: default to the unframed print, curated collections and sort order, story and set links, menu | site | — | no |
 | — | Shop: product template, hero layouts for the four cutaways and four collections, Richmond descriptions, place-first titles | site | — | no |
 | — | Shop: from holiday shop to a continuing shop with a holiday promotion; Coming soon, The 2026 Annual; room for photography | site | — | no |
+| — | Sweep the site, README and stories for wording that treats Claude as a person | site | — | no |
+| — | Separate isoscape the open-source tool from Chris Busse's work made with it, and move heavy media to Cloudflare R2 | site | — | no |
 
 ## Owner test
 
@@ -132,6 +132,7 @@ This page is generated from the project's board (`catalog/pipeline.json`) by `to
 | Plate | Title | Kind | Version | On sale |
 |---|---|---|---|---|
 | — | Explorer on a phone: no sideways scroll; compare sliders by thumb | site | — | no |
+| — | Figure index at the top of articles | site | — | no |
 | — | Story PDFs: phone and large-screen editions of each story page | site | — | no |
 | — | Tutorial: exploring a place with a chat, with Rapa Nui (Easter Island) as the example | site | — | no |
 | — | Tutorial: draw a neighborhood's history from old maps and open data with an AI chat, using Jackson Ward in Richmond | site | — | no |

@@ -1,0 +1,4 @@
+geojson features 92 box marking faults []
+mine features 54 without coordinates: []
+source ids used but not listed: []
+mention sources.md wikipedia :: those facts stay secondary until the original is read. No entry cites Wikipedia or an
