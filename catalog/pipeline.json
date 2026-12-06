@@ -3849,6 +3849,35 @@
     "2026-12-06: owner: definitely worth pursuing (12:50); the pair of years (1896 and today) and all three trains chosen",
     "2026-12-06: rough draft -> working draft"
    ]
+  },
+  "story-big-swamp": {
+   "title": "Big Swamp: Tuckahoe Creek between Broad Street and Patterson Avenue (story)",
+   "plate": null,
+   "kind": "story",
+   "stage": "outline",
+   "status": "active",
+   "asset_version": null,
+   "published_version": null,
+   "live_version": null,
+   "on_sale": false,
+   "orders": null,
+   "rounds": 0,
+   "waiting_on": "owner",
+   "decision": "First draft written (pages/big-swamp.md, unlisted). Next: owner reads it; fact check",
+   "accepted_faults": [],
+   "planned_edition": null,
+   "last_inspected": null,
+   "branch": "research/henrico-coal",
+   "worktree": null,
+   "links": [
+    "tools/stories/big-swamp/story.md",
+    "pages/big-swamp.md",
+    "drafts/big-swamp/casestudy/log.md"
+   ],
+   "log": [
+    "2026-12-06: owner asked for a page on the first area, named Big Swamp (15:08); first draft written",
+    "2026-12-06: rough draft -> outline"
+   ]
   }
  }
 }

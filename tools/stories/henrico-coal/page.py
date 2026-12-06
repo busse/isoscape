@@ -88,9 +88,9 @@ def size(sz):
     return str(sz)
 
 
-def places():
+def places(only=None):
     geo = {f['properties']['id']: f.get('geometry') for f in json.load(open(os.path.join(RES, 'gazetteer.geojson')))['features']}
-    F = [{'properties': p, 'geometry': geo.get(p['id'])} for p in json.load(open(os.path.join(RES, 'gazetteer.json')))['features']]
+    F = [{'properties': p, 'geometry': geo.get(p['id'])} for p in json.load(open(os.path.join(RES, 'gazetteer.json')))['features'] if only is None or only(p)]
     order = {'inside': 0, 'edge': 1, 'context': 2}
     F.sort(key=lambda f: order.get(f['properties']['box'].split(' ')[0], 3))
     rows = ['| # | Place | Coordinates (lat, lon) | Recorded; how sure; sources |', '|---|---|---|---|']

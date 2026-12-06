@@ -17,7 +17,7 @@ This page is generated from the project's board (`catalog/pipeline.json`) by `to
 | working draft | 1 |
 | final draft | 1 |
 | final production | 47 |
-| outline | 1 |
+| outline | 2 |
 | published | 2 |
 | in work | 8 |
 | owner test | 1 |
@@ -30,6 +30,7 @@ This page is generated from the project's board (`catalog/pipeline.json`) by `to
 
 - **Richmond's floods over time: how much went under, before and after the floodwall**: The series' drawings are published inside the story page (2026-11-26). The ten print sheets stay at final draft 1.0.0-rc3, passed by the independent recheck, not for sale: whether any are sold is the owner's decision, not yet made. Full-resolution sheets and the case study's images are on the Mac under ISO-TEST/isoscape-work/richmond-floods/.
 - **Downtown Richmond through time: its own page in the explorer (year view, timeline, compare two years)**: Merged and published 2026-11-23 (main cb7b545) on the owner's word to ship and review on production. Owner is reviewing the live page; not yet checked on a real phone (touch drag, pinch, iOS Safari).
+- **Big Swamp: Tuckahoe Creek between Broad Street and Patterson Avenue (story)**: First draft written (pages/big-swamp.md, unlisted). Next: owner reads it; fact check
 - **Coal in the west end: Carbon Hill, Deep Run and the railroads, Tuckahoe Creek to Gaskins Road (story)**: First draft written (pages/henrico-coal.md, unlisted). Next: fact check against the sources; owner to read the draft
 - **Shop: default to the unframed print, curated collections and sort order, story and set links, menu**: Reviewed 2026-11-22 (ISO-TEST/handoff/shop-review/REVIEW.md). Handed to the Opus 5.5 explorer session, which shows a change sheet first; nothing applied to the live store until the owner says yes.
 - **Explorer on a phone: no sideways scroll; compare sliders by thumb**: approved for production by the owner on 2026-11-21; merged and published. Tested in Chrome's phone emulation only: the owner's check on an iPhone is still worth doing (no sideways scroll; slider drag, tap and swipe; lightbox buttons).
@@ -112,6 +113,7 @@ This page is generated from the project's board (`catalog/pipeline.json`) by `to
 
 | Plate | Title | Kind | Version | On sale |
 |---|---|---|---|---|
+| — | Big Swamp: Tuckahoe Creek between Broad Street and Patterson Avenue (story) | story | — | no |
 | — | Coal in the west end: Carbon Hill, Deep Run and the railroads, Tuckahoe Creek to Gaskins Road (story) | story | — | no |
 
 ## Published

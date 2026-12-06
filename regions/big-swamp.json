@@ -1,0 +1,37 @@
+{
+  "title": "Big Swamp: Tuckahoe Creek between Broad Street and Patterson Avenue, Route 288 to Lauderdale Drive",
+  "center": [
+    -77.6422,
+    37.631
+  ],
+  "width": 4700,
+  "depth": 7700,
+  "bearing": 0,
+  "snap": false,
+  "scale": 0.42,
+  "squash": 0.55,
+  "exaggeration": 1.0,
+  "slab": 30,
+  "palette": "paper",
+  "bridgeDeck": 7,
+  "minBuildingArea": 30,
+  "dots": "roof",
+  "fetchTile": 1600,
+  "terrain": {
+    "exaggeration": 3,
+    "cell": 6,
+    "contour": 5,
+    "majorEvery": 4,
+    "source": "3dep",
+    "demResolution": 2
+  },
+  "time": {
+    "history": "history/henrico-coal.json",
+    "yearBuilt": {
+      "url": "https://portal.henrico.gov/mapping/rest/services/Layers/Tax_Parcels_and_CAMA_Data_External/FeatureServer/0",
+      "field": "YEAR_BUILT",
+      "credit": "Buildings dated from Henrico County assessor records (YEAR_BUILT)"
+    }
+  },
+  "railPiersOverWater": true
+}

@@ -200,3 +200,4 @@ November 21, 2026. Each step has a dated, numbered folder beside this log. Files
   scrolls sideways, as on the other story pages). Screens in `2026-12-06-09-first-draft/`.
 - Not done: the fact check (next stage), Gilmer and Redd placement, the section figure (form 3)
   and the workings plate (form 2) from the outline; Wilkes's figures stay out (state copyright).
+- 15:20 The Henrico YEAR_BUILT file was refetched in order (the first fetch, without `orderByFields`, repeated and skipped pages): 34,194 unique parcels. The set's d1 renders used the first file; the next round uses the new one. See `drafts/big-swamp/casestudy/log.md`.

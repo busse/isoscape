@@ -182,7 +182,11 @@ hist = {
     'switches': {'lost': {'note': 'The coal railroads and the 1896 works drawn over today\'s map.'}},
     'features': features,
     'rules': rules,
-    'dates': [],
+    'dates': [
+        {'id': 'w710602976', 'name': 'Nuckols Farm house (Locust Grove)', 'year': 1750,
+         'source': 'Henrico County assessor, 3501 Gayton Hills Lane: YEAR_BUILT 1750; Henrico County Historical Society: "circa 1750 home of Israel Richmond Nuckols and Jane W. Nuckols who purchased it in 1849"',
+         'note': "The county's own page (HP 33) gives the family's years, 1849 to 1972, and no date for the house; the year is the assessor's and the Society's, not confirmed. The farm's outbuildings share the parcel and are left undated."},
+    ],
     'traced': [],
 }
 json.dump(hist, open('history/henrico-coal.json', 'w'), indent=1)
