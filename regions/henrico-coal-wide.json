@@ -1,0 +1,23 @@
+{
+  "title": "West Henrico and eastern Goochland: Tuckahoe Creek to Gaskins Road, US 250 to Patterson Avenue (Henrico coal research, rough draft)",
+  "center": [-77.6178, 37.6302],
+  "width": 8900,
+  "depth": 7700,
+  "bearing": 0,
+  "snap": false,
+  "scale": 0.42,
+  "squash": 0.5,
+  "exaggeration": 1.0,
+  "slab": 30,
+  "palette": "paper",
+  "bridgeDeck": 7,
+  "minBuildingArea": 30,
+  "dots": "roof",
+  "terrain": {
+    "exaggeration": 3,
+    "cell": 5,
+    "contour": 5,
+    "majorEvery": 4,
+    "source": "3dep"
+  }
+}

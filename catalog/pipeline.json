@@ -3811,7 +3811,8 @@
    "log": [
     "2026-12-06: research started (brief from the owner, handoff confirmed 08:52); first pass, lidar pass and outline on branch research/henrico-coal",
     "2026-12-06: rough draft -> research",
-    "2026-12-06: area widened east to Gaskins Road (owner, 11:01); historic maps opened in Chrome and downloaded (owner approval 11:13)"
+    "2026-12-06: area widened east to Gaskins Road (owner, 11:01); historic maps opened in Chrome and downloaded (owner approval 11:13)",
+    "2026-12-06: then-and-now strip first draft and the first isoscape rough render (regions/henrico-coal-wide.json) shown to the owner"
    ],
    "note": "Large files (DEM, hillshades, review tiles, source PDFs, reprojected USGS sheets) are on the Mac under ISO-TEST/isoscape-work/henrico-coal/. Mine locations are not sensitive (owner, 2026-12-06 07:23)."
   }

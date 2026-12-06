@@ -102,3 +102,25 @@ November 21, 2026. Each step has a dated, numbered folder beside this log. Files
 - Gazetteer: 172 entries (127 inside the widened area); `check.py` passes against the wide box.
 - 11:35 Chris asked for PNGs to judge the Saunders Shaft placement: `08-` (round 1, labels unreadable), `09-saunders-three-panels-round2.png`, `10-brymer-1896-saunders-as-drawn.png`. The fitted Saunders point falls 28 m from the center of the Discovery UMC footprint in OSM.
 - 11:42 Chris: "I remember" the Saunders Shaft at the fitted 1896 point by the church. Recorded in the gazetteer, `legends.md`, `for-chris.md` and `report.md` as his decision, flagged for more confirmation from people connected with the church (Chris to ask; nobody contacted from this session).
+
+## 2026-12-06, step 06: then-and-now strip, first draft (11:48-12:00)
+
+- `strip.py`: one frame across USGS 1890, Brymer 1896 (warped by its fit), USGS 1936/43, USGS
+  1963/64 and lidar. Whole area at 16 m/px; Gayton-Coalbrook close-up at 4 m/px. Round 1 of the
+  close-up used the plain hillshade, which reads flat at 4 m/px; round 2 swaps in the local
+  relief image. Both kept. Sent to Chris: round 2 and the whole-area strip.
+
+## 2026-12-06, step 07: first isoscape render (11:50-12:40)
+
+- `regions/henrico-coal-wide.json`: 8.9 x 7.7 km frame centered on the widened area, camera
+  facing north (from the south), no snap, terrain x3, 5 m contours, minimum building 30 m².
+- Fetch: 30 OSM tiles (Overpass at capacity; mail.ru mirror answered; five rounds over about 20
+  minutes) and 42 3DEP pieces (two 502s, retried). 39,157 OSM elements; 19,956 buildings, 93 with
+  levels, the rest guessed heights.
+- Build with `--png --width 5200`: about 1 minute; 68 MB SVG. Archived in the explorer as
+  20261206-123443-henrico-coal-wide.
+- `iso_marks.py` places the gazetteer on the PNG with `isoscape locate` (2,230 vertices). The
+  first marked image carried a draft number in its title; rough drafts take none (README), so
+  it was redrawn without one.
+- Board: the story entry stays at research; the render is a rough draft of a story figure, not
+  a plate, so it has no board entry of its own.
