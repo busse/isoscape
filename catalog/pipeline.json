@@ -3815,6 +3815,35 @@
     "2026-12-06: then-and-now strip first draft and the first isoscape rough render (regions/henrico-coal-wide.json) shown to the owner"
    ],
    "note": "Large files (DEM, hillshades, review tiles, source PDFs, reprojected USGS sheets) are on the Mac under ISO-TEST/isoscape-work/henrico-coal/. Mine locations are not sensitive (owner, 2026-12-06 07:23)."
+  },
+  "set-henrico-coal-1896": {
+   "title": "Coal in the West End, 1896 (set: the 1896 map and today's, with numbered places)",
+   "plate": null,
+   "kind": "set map",
+   "stage": "working draft",
+   "status": "active",
+   "asset_version": "1.0.0-d1",
+   "published_version": null,
+   "live_version": null,
+   "on_sale": false,
+   "orders": null,
+   "rounds": 1,
+   "waiting_on": "agent",
+   "decision": "Build d1: 1896 map and today's as a pair, three trains (Coalbrook switcher, C&O at Lorraine, Henrico Railroad), nine boxes",
+   "accepted_faults": [],
+   "planned_edition": null,
+   "last_inspected": null,
+   "branch": "research/henrico-coal",
+   "worktree": null,
+   "links": [
+    "sets/henrico-coal-1896.json",
+    "history/henrico-coal.json",
+    "regions/henrico-coal.json"
+   ],
+   "log": [
+    "2026-12-06: owner: definitely worth pursuing (12:50); the pair of years (1896 and today) and all three trains chosen",
+    "2026-12-06: rough draft -> working draft"
+   ]
   }
  }
 }

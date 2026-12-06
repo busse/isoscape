@@ -1,0 +1,180 @@
+{
+ "about": "The coal works of Carbon Hill and Gayton in 1896, the railroads that carried their coal to the James at Lorraine, and the places around them. Working draft d1, made with tools/sets/set.py; research in drafts/henrico-coal/.",
+ "slug": "henrico-coal-1896",
+ "title": "Coal in the West End, 1896",
+ "subtitle": "The Carbon Hill and Gayton mines on Tuckahoe Creek, and the railroads to the James",
+ "note": "The coal works are placed from G. W. Brymer's map of 1896 fitted to the state's abandoned-mine inventory (within about 40 to 120 m); their sizes and heights are illustrative. The railroads are measured in the lidar where their banks survive and follow the USGS sheet of 1890 elsewhere; the runs south of Patterson Avenue to Lorraine are guessed. Henrico buildings are today's that stood by the year, by the county's recorded year built; Goochland records give no year, so its side shows no houses. Roads are those on the USGS sheets of 1936 and 1943. Trains are illustrative.",
+ "credit": "isoscape by Chris Busse  ·  Map data © OpenStreetMap contributors (ODbL)  ·  Elevation: USGS 3DEP  ·  Buildings dated from Henrico County assessor records  ·  Coal works after G. W. Brymer, 1896 (Library of Virginia), and Virginia Energy's AML inventory",
+ "ground_note": "The ground is today’s, from lidar: Route 288, West Creek and the subdivisions have cut and filled it since.",
+ "map": {
+  "region": "henrico-coal",
+  "year": 1896
+ },
+ "ground": {
+  "menu": 1300,
+  "box": 1500
+ },
+ "box_label": "Coal in the West End, 1896",
+ "boxes": [
+  {
+   "n": 1,
+   "id": "tuckahoe-canal",
+   "title": "The Tuckahoe Canal",
+   "subtitle": "Broad Branch, 1828",
+   "at": [
+    -77.662,
+    37.621
+   ],
+   "ground": 1300,
+   "note": "Before the railroad, coal went down the creek. The Tuckahoe Canal Company, incorporated in 1827, dredged and sluiced Tuckahoe Creek from the mouth of Broad Branch down past today’s Patterson Avenue, with landings on the high ground below the Carbon Hill pits, and opened it in 1828. The railroad of 1839–40 took its trade.",
+   "sources": [
+    "https://energy.virginia.gov/commercedocs/PUB_85.pdf",
+    "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/Garlock_CoalMiningHistory_2ndEdition.pdf"
+   ],
+   "map_at": [
+    -77.66573,
+    37.62294
+   ]
+  },
+  {
+   "n": 2,
+   "id": "saunders-shaft",
+   "title": "Saunders Shaft",
+   "subtitle": "The north end of the works",
+   "at": [
+    -77.638,
+    37.63
+   ],
+   "ground": 1100,
+   "note": "Brymer's map of 1896 puts the Saunders Shaft, with its shifting house and incline, at the north end of the works, under today's Discovery United Methodist Church on Pump Road. Chris Busse remembers it so; people at the church have yet to confirm it.",
+   "sources": [
+    "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/Garlock_CoalMiningHistory_2ndEdition.pdf",
+    "https://energy.virginia.gov/gis/rest/services/AML/AML/MapServer"
+   ]
+  },
+  {
+   "n": 3,
+   "id": "gayton-shaft",
+   "title": "Gayton Shaft",
+   "subtitle": "Breaker, commissary and locomotive house",
+   "at": [
+    -77.6383,
+    37.624
+   ],
+   "ground": 1100,
+   "note": "The heart of the Richmond Coal Mining and Manufacturing Company's works: the Gayton Shaft and its breaker, the Eggette Plant that pressed coal dust into fuel, shops, a commissary and the locomotive house, with rows of miners' houses beside them. The company's president, Ware B. Gay, gave the village its name; the post office moved here from Lorraine in 1888.",
+   "sources": [
+    "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/Garlock_CoalMiningHistory_2ndEdition.pdf",
+    "https://energy.virginia.gov/gis/rest/services/AML/AML/MapServer"
+   ]
+  },
+  {
+   "n": 4,
+   "id": "deep-shaft",
+   "title": "Deep Shaft and the Air Shaft",
+   "subtitle": "Carbon Hill, first sunk about 1851",
+   "at": [
+    -77.6383,
+    37.615
+   ],
+   "ground": 1100,
+   "note": "Snead began the Deep Shaft group on the Crouch land about 1851; the James River Coal Company reopened it in 1873–75 and sold its natural coke as “Carbonite.” In 1896 Brymer drew the Deep Shaft and an air shaft beside it, and a hotel up the hill. The 1943 USGS sheet still marks a mine here.",
+   "sources": [
+    "https://energy.virginia.gov/commercedocs/PUB_85.pdf",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Midlothian_8031310_1943_24000_geo.tif"
+   ]
+  },
+  {
+   "n": 5,
+   "id": "coalbrook",
+   "title": "Coalbrook",
+   "subtitle": "The slope, the coke ovens and the switcher",
+   "at": [
+    -77.638,
+    37.608
+   ],
+   "ground": 1100,
+   "note": "Thomas and Richard Crouch drove the Coalbrook Slope about 1848, 1,658 feet down the coal. Here the railroad's one engine, thought to be an old 0-6-0 switcher, made up coal trains beside the coke ovens. Six explosions between 1909 and 1912 killed 28 men; the mine closed in 1923, the last in the Richmond coalfield.",
+   "sources": [
+    "https://energy.virginia.gov/commercedocs/PUB_85.pdf",
+    "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/Garlock_CoalMiningHistory_2ndEdition.pdf"
+   ]
+  },
+  {
+   "n": 6,
+   "id": "tjrr-bank",
+   "title": "The railroad bank",
+   "subtitle": "Tuckahoe and James River Railroad, 1839",
+   "at": [
+    -77.634,
+    37.6045
+   ],
+   "ground": 1100,
+   "note": "Opened in 1839–40 as a mule tramway to the Kanawha Canal and rebuilt to standard gauge in 1893–94, the railroad left a straight bank and ditch 940 m long southeast of Coalbrook that the lidar still shows, with a brick-walled trough beside it. It was out of use by 1915.",
+   "sources": [
+    "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+    "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/Garlock_CoalMiningHistory_2ndEdition.pdf"
+   ]
+  },
+  {
+   "n": 7,
+   "id": "lorraine",
+   "title": "Lorraine",
+   "subtitle": "Where the coal met the C&O",
+   "at": [
+    -77.62,
+    37.569
+   ],
+   "ground": 1300,
+   "note": "At the foot of today's South Gaskins Road, the coal railroads met the Richmond and Alleghany, laid on the old canal towpath in 1880 and the C&O's from 1890. A wye turned the engines; its west leg came up in 1922. Lorraine Station took its name from Edouard Lorraine, the canal's chief engineer. Nothing of it stands.",
+   "sources": [
+    "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/Garlock_CoalMiningHistory_2ndEdition.pdf",
+    "https://www.loc.gov/item/2011586687/"
+   ]
+  },
+  {
+   "n": 8,
+   "id": "henrico-rr",
+   "title": "The Henrico Railroad",
+   "subtitle": "Raintree, 1883",
+   "at": [
+    -77.592,
+    37.614
+   ],
+   "year": 1883,
+   "ground": 1300,
+   "note": "Senator W. H. Barnum's Henrico Coal Company built this line south from the Deep Run pits to Lorraine in the early 1880s and gave it up in September 1884. Its bank runs straight past the pond in Raintree; the 1963–64 USGS sheets still labeled it “Old Railroad Grade.”",
+   "sources": [
+    "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/Garlock_CoalMiningHistory_2ndEdition.pdf",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Bon_Air_184168_1964_24000_geo.tif"
+   ]
+  },
+  {
+   "n": 9,
+   "id": "deep-run-park",
+   "title": "Deep Run Park",
+   "subtitle": "The Old Coal Pit Railroad Bed",
+   "at": [
+    -77.5855,
+    37.626
+   ],
+   "year": 1883,
+   "ground": 1100,
+   "note": "A straight cut through the woods of Deep Run Park is the Henrico Railroad's bed. The county's marker HC-4, put up in 1996, says it carried coal from the Deep Run and Springfield pits, two miles northeast, south to the James.",
+   "sources": [
+    "https://henrico.gov/locations/old-coal-pit-railroad-bed/",
+    "https://www.hmdb.org/m.asp?m=29574"
+   ]
+  }
+ ],
+ "page": {
+  "slug": "henrico-coal",
+  "noun": "place",
+  "title": "Coal in the West End",
+  "summary": "The coal mines of Carbon Hill and Gayton on Tuckahoe Creek, and the railroads that carried their coal to the James.",
+  "intro": "Working draft: page text comes with the article.",
+  "image_alt": "The 1896 map of the west end coal works, framed by its places",
+  "boxes_heading": "The places",
+  "how": "Made in code with isoscape, in Claude sessions run by Chris Busse. See the research notes in drafts/henrico-coal/."
+ }
+}

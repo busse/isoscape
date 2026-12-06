@@ -1,0 +1,1484 @@
+{
+ "title": "Coal in the west end, 1896 and today",
+ "present": 2026,
+ "railScale": 4,
+ "about": "Coal was mined along Tuckahoe Creek from the 1700s to 1914, and carried to the James at Lorraine.",
+ "method": "Buildings in Henrico are dated by the county assessor\u2019s YEAR_BUILT; Goochland gives no year, so its buildings appear in today\u2019s scene only. The coal works are placed from the Brymer map of 1896 fitted to the state abandoned-mine inventory, the railroads from the 2014 lidar and the USGS sheets of 1890 and 1963-64, with guessed runs said so. Roads are those on the USGS sheets of 1936 and 1943. The map and its parts were made in code, in Claude sessions run by Chris Busse.",
+ "epochs": [
+  {
+   "year": 1896,
+   "title": "The Carbon Hill mines",
+   "note": "The year of the Brymer map: Gayton and Coalbrook working, the T&JR on standard gauge to Lorraine."
+  },
+  {
+   "year": 1883,
+   "title": "The Henrico Railroad",
+   "note": "Barnum's line from the Deep Run pits to Lorraine, worked 1882-84."
+  }
+ ],
+ "switches": {
+  "lost": {
+   "note": "The coal railroads and the 1896 works drawn over today's map."
+  }
+ },
+ "features": [
+  {
+   "id": "tjrr",
+   "name": "Tuckahoe and James River Railroad",
+   "kind": "rail",
+   "from": 1839,
+   "to": 1915,
+   "width": 3.0,
+   "line": [
+    [
+     -77.6372,
+     37.6309
+    ],
+    [
+     -77.636729,
+     37.6292367
+    ],
+    [
+     -77.6375073,
+     37.6256149
+    ],
+    [
+     -77.6377691,
+     37.6202024
+    ],
+    [
+     -77.6376036,
+     37.6155204
+    ],
+    [
+     -77.6368354,
+     37.6130145
+    ],
+    [
+     -77.6388,
+     37.609
+    ],
+    [
+     -77.6385361,
+     37.6066507
+    ],
+    [
+     -77.6309427,
+     37.603306
+    ],
+    [
+     -77.6292172,
+     37.6025515
+    ],
+    [
+     -77.6223953,
+     37.6018023
+    ],
+    [
+     -77.6202572,
+     37.5989663
+    ],
+    [
+     -77.6198665,
+     37.5942892
+    ],
+    [
+     -77.6196,
+     37.583
+    ],
+    [
+     -77.620558,
+     37.568101
+    ]
+   ],
+   "note": "The Tuckahoe and James River Railroad: chartered 1837, a mule tramway of 19 lb rail from 1839-40, rebuilt to standard gauge with a wye at Lorraine about 1893-94 and worked by one 0-6-0 switcher (Board of Public Works reports 1897-1901, via Garlock), out of use by 1915. Assembled from pieces of different certainty: the 940 m bank southeast of Coalbrook is measured in the 2014 lidar; the line north to the Carbon Hill shafts and south toward Patterson Avenue follows the USGS Goochland sheet of 1890 (1:125,000, placement about +/-100 m); the run from Patterson Avenue down to Lorraine is guessed, a straight line along Tuckahoe Creek, because no map opened so far draws it.",
+   "sources": [
+    "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/Garlock_CoalMiningHistory_2ndEdition.pdf",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Goochland_188956_1890_125000_geo.tif",
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)",
+    "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer"
+   ]
+  },
+  {
+   "id": "henrico-rr",
+   "name": "Henrico Railroad (Coal Pit Railroad)",
+   "kind": "rail",
+   "from": 1881,
+   "to": 1885,
+   "width": 3.0,
+   "line": [
+    [
+     -77.5701,
+     37.6395
+    ],
+    [
+     -77.5847556,
+     37.6268732
+    ],
+    [
+     -77.5860548,
+     37.6251326
+    ],
+    [
+     -77.5882611,
+     37.6181907
+    ],
+    [
+     -77.5910054,
+     37.6140303
+    ],
+    [
+     -77.5960077,
+     37.6099915
+    ],
+    [
+     -77.603,
+     37.595
+    ],
+    [
+     -77.612,
+     37.574
+    ],
+    [
+     -77.615469,
+     37.566014
+    ]
+   ],
+   "note": "The Henrico Railroad, also called the Coal Pit Railroad: Senator W. H. Barnum's Henrico Coal Company (formed 1881) built it south from the Springfield and Deep Run pits to meet the Richmond and Alleghany at Lorraine; the company stopped in September 1884 and the R&A gave up working the line (Garlock, citing Bruce 2018). The cut in Deep Run Park (county marker HC-4) and the 1.36 km bank past the Raintree pond are measured in the lidar; the 1963-64 USGS sheets label the second OLD RAILROAD GRADE. North of the park and south of the Raintree bank the line is guessed.",
+   "sources": [
+    "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/Garlock_CoalMiningHistory_2ndEdition.pdf",
+    "https://henrico.gov/locations/old-coal-pit-railroad-bed/",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Glen_Allen_185141_1963_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Bon_Air_184168_1964_24000_geo.tif",
+    "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer"
+   ]
+  },
+  {
+   "id": "coalbrook-switcher",
+   "name": "Coalbrook: the 0-6-0 switcher and coal cars",
+   "kind": "rail",
+   "from": 1894,
+   "to": 1915,
+   "width": 3.0,
+   "line": [
+    [
+     -77.6388,
+     37.609
+    ],
+    [
+     -77.6385361,
+     37.6066507
+    ],
+    [
+     -77.6309427,
+     37.603306
+    ]
+   ],
+   "train": {
+    "cars": 5,
+    "at": 20,
+    "power": "steam",
+    "kind": "freight"
+   },
+   "note": "The T&JR owned one freight locomotive (Board of Public Works reports 1897, 1898, 1901), thought from two faded photographs to be an old 0-6-0 switcher, sold with the mine assets in 1914 (Garlock). The reports list one coal car; the five cars drawn are illustrative, and so is where it stands.",
+   "sources": [
+    "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/Garlock_CoalMiningHistory_2ndEdition.pdf"
+   ]
+  },
+  {
+   "id": "henrico-rr-train",
+   "name": "Henrico Railroad coal train",
+   "kind": "rail",
+   "from": 1882,
+   "to": 1885,
+   "width": 3.0,
+   "line": [
+    [
+     -77.5960077,
+     37.6099915
+    ],
+    [
+     -77.5910054,
+     37.6140303
+    ],
+    [
+     -77.5882611,
+     37.6181907
+    ]
+   ],
+   "train": {
+    "cars": 8,
+    "at": 200,
+    "power": "steam",
+    "kind": "freight"
+   },
+   "note": "A loaded train bound for Lorraine on the bank past the Raintree pond. No record opened describes the Henrico Railroad's engines or cars: the train is illustrative.",
+   "sources": [
+    "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/Garlock_CoalMiningHistory_2ndEdition.pdf",
+    "https://henrico.gov/locations/old-coal-pit-railroad-bed/"
+   ]
+  },
+  {
+   "id": "lorraine-co-train",
+   "name": "A C&O train at Lorraine",
+   "kind": "rail",
+   "from": 1890,
+   "to": 1922,
+   "width": 3.0,
+   "line": [
+    [
+     -77.611,
+     37.565866
+    ],
+    [
+     -77.613602,
+     37.565877
+    ],
+    [
+     -77.615469,
+     37.566014
+    ],
+    [
+     -77.617188,
+     37.566337
+    ],
+    [
+     -77.618969,
+     37.567122
+    ],
+    [
+     -77.620558,
+     37.568101
+    ],
+    [
+     -77.622289,
+     37.568834
+    ],
+    [
+     -77.624489,
+     37.569258
+    ],
+    [
+     -77.62899,
+     37.569288
+    ]
+   ],
+   "train": {
+    "cars": 10,
+    "at": 620,
+    "power": "steam",
+    "kind": "freight"
+   },
+   "note": "The Richmond and Alleghany laid its line on the canal towpath in 1880; the C&O took it over in 1890. Lorraine Station stood at the foot of today\u2019s South Gaskins Road and was still in the Official Guide of June 1918; the west leg of the wye was taken up in January 1922 (Garlock). The train and its place on the line are illustrative.",
+   "sources": [
+    "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/Garlock_CoalMiningHistory_2ndEdition.pdf"
+   ]
+  },
+  {
+   "id": "b96-commissary",
+   "name": "Commissary",
+   "kind": "landmark",
+   "from": 1882,
+   "to": 1915,
+   "ring": [
+    [
+     -77.6387851,
+     37.6238408
+    ],
+    [
+     -77.6385809,
+     37.6238408
+    ],
+    [
+     -77.6385809,
+     37.6239312
+    ],
+    [
+     -77.6387851,
+     37.6239312
+    ]
+   ],
+   "height": 6,
+   "note": "Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ]
+  },
+  {
+   "id": "b96-locomotive-house",
+   "name": "Locomotive House",
+   "kind": "landmark",
+   "from": 1882,
+   "to": 1915,
+   "ring": [
+    [
+     -77.6385551,
+     37.6225488
+    ],
+    [
+     -77.6382829,
+     37.6225488
+    ],
+    [
+     -77.6382829,
+     37.6226212
+    ],
+    [
+     -77.6385551,
+     37.6226212
+    ]
+   ],
+   "height": 6,
+   "note": "Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ]
+  },
+  {
+   "id": "b96-hotel",
+   "name": "Hotel",
+   "kind": "landmark",
+   "from": 1882,
+   "to": 1915,
+   "ring": [
+    [
+     -77.6375834,
+     37.6175287
+    ],
+    [
+     -77.6373566,
+     37.6175287
+    ],
+    [
+     -77.6373566,
+     37.6176373
+    ],
+    [
+     -77.6375834,
+     37.6176373
+    ]
+   ],
+   "height": 8,
+   "note": "Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ]
+  },
+  {
+   "id": "b96-eggette-plant",
+   "name": "Eggette Plant",
+   "kind": "landmark",
+   "from": 1882,
+   "to": 1915,
+   "ring": [
+    [
+     -77.6380611,
+     37.6275472
+    ],
+    [
+     -77.6377209,
+     37.6275472
+    ],
+    [
+     -77.6377209,
+     37.6276828
+    ],
+    [
+     -77.6380611,
+     37.6276828
+    ]
+   ],
+   "height": 9,
+   "note": "Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ]
+  },
+  {
+   "id": "b96-coke-ovens",
+   "name": "Coke ovens",
+   "kind": "landmark",
+   "from": 1882,
+   "to": 1915,
+   "ring": [
+    [
+     -77.6397378,
+     37.6095298
+    ],
+    [
+     -77.6392842,
+     37.6095298
+    ],
+    [
+     -77.6392842,
+     37.6096022
+    ],
+    [
+     -77.6397378,
+     37.6096022
+    ]
+   ],
+   "height": 3,
+   "note": "Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ]
+  },
+  {
+   "id": "b96-shaft-by-fan-house-coalbrook",
+   "name": "Fan house, Coalbrook",
+   "kind": "landmark",
+   "from": 1882,
+   "to": 1915,
+   "ring": [
+    [
+     -77.6378267,
+     37.6080518
+    ],
+    [
+     -77.6377133,
+     37.6080518
+    ],
+    [
+     -77.6377133,
+     37.6081242
+    ],
+    [
+     -77.6378267,
+     37.6081242
+    ]
+   ],
+   "height": 6,
+   "note": "Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ]
+  },
+  {
+   "id": "b96-saunders-shaft",
+   "name": "Saunders Shaft head house",
+   "kind": "landmark",
+   "from": 1882,
+   "to": 1915,
+   "ring": [
+    [
+     -77.6383504,
+     37.6308538
+    ],
+    [
+     -77.6382596,
+     37.6308538
+    ],
+    [
+     -77.6382596,
+     37.6309262
+    ],
+    [
+     -77.6383504,
+     37.6309262
+    ]
+   ],
+   "height": 12,
+   "note": "Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ]
+  },
+  {
+   "id": "b96-gayton-shaft",
+   "name": "Gayton Shaft head house",
+   "kind": "landmark",
+   "from": 1882,
+   "to": 1915,
+   "ring": [
+    [
+     -77.6380924,
+     37.6253738
+    ],
+    [
+     -77.6380016,
+     37.6253738
+    ],
+    [
+     -77.6380016,
+     37.6254462
+    ],
+    [
+     -77.6380924,
+     37.6254462
+    ]
+   ],
+   "height": 12,
+   "note": "Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ]
+  },
+  {
+   "id": "b96-deep-shaft",
+   "name": "Deep Shaft head house",
+   "kind": "landmark",
+   "from": 1882,
+   "to": 1915,
+   "ring": [
+    [
+     -77.6384764,
+     37.6143208
+    ],
+    [
+     -77.6383856,
+     37.6143208
+    ],
+    [
+     -77.6383856,
+     37.6143932
+    ],
+    [
+     -77.6384764,
+     37.6143932
+    ]
+   ],
+   "height": 12,
+   "note": "Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ]
+  },
+  {
+   "id": "b96-air-shaft",
+   "name": "Air Shaft head house",
+   "kind": "landmark",
+   "from": 1882,
+   "to": 1915,
+   "ring": [
+    [
+     -77.6382034,
+     37.6144638
+    ],
+    [
+     -77.6381126,
+     37.6144638
+    ],
+    [
+     -77.6381126,
+     37.6145362
+    ],
+    [
+     -77.6382034,
+     37.6145362
+    ]
+   ],
+   "height": 12,
+   "note": "Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ]
+  },
+  {
+   "id": "b96-coalbrook-slope-head",
+   "name": "Coalbrook Slope head house",
+   "kind": "landmark",
+   "from": 1882,
+   "to": 1915,
+   "ring": [
+    [
+     -77.6394374,
+     37.6088788
+    ],
+    [
+     -77.6393466,
+     37.6088788
+    ],
+    [
+     -77.6393466,
+     37.6089512
+    ],
+    [
+     -77.6394374,
+     37.6089512
+    ]
+   ],
+   "height": 12,
+   "note": "Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ]
+  },
+  {
+   "id": "tjrr-today",
+   "name": "Tuckahoe and James River Railroad",
+   "kind": "rail",
+   "from": 2026,
+   "width": 3.0,
+   "line": [
+    [
+     -77.6372,
+     37.6309
+    ],
+    [
+     -77.636729,
+     37.6292367
+    ],
+    [
+     -77.6375073,
+     37.6256149
+    ],
+    [
+     -77.6377691,
+     37.6202024
+    ],
+    [
+     -77.6376036,
+     37.6155204
+    ],
+    [
+     -77.6368354,
+     37.6130145
+    ],
+    [
+     -77.6388,
+     37.609
+    ],
+    [
+     -77.6385361,
+     37.6066507
+    ],
+    [
+     -77.6309427,
+     37.603306
+    ],
+    [
+     -77.6292172,
+     37.6025515
+    ],
+    [
+     -77.6223953,
+     37.6018023
+    ],
+    [
+     -77.6202572,
+     37.5989663
+    ],
+    [
+     -77.6198665,
+     37.5942892
+    ],
+    [
+     -77.6196,
+     37.583
+    ],
+    [
+     -77.620558,
+     37.568101
+    ]
+   ],
+   "note": "Drawn over today's map where it stood (built with --with lost). The Tuckahoe and James River Railroad: chartered 1837, a mule tramway of 19 lb rail from 1839-40, rebuilt to standard gauge with a wye at Lorraine about 1893-94 and worked by one 0-6-0 switcher (Board of Public Works reports 1897-1901, via Garlock), out of use by 1915. Assembled from pieces of different certainty: the 940 m bank southeast of Coalbrook is measured in the 2014 lidar; the line north to the Carbon Hill shafts and south toward Patterson Avenue follows the USGS Goochland sheet of 1890 (1:125,000, placement about +/-100 m); the run from Patterson Avenue down to Lorraine is guessed, a straight line along Tuckahoe Creek, because no map opened so far draws it.",
+   "sources": [
+    "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/Garlock_CoalMiningHistory_2ndEdition.pdf",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Goochland_188956_1890_125000_geo.tif",
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)",
+    "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer"
+   ],
+   "switch": "lost"
+  },
+  {
+   "id": "henrico-rr-today",
+   "name": "Henrico Railroad (Coal Pit Railroad)",
+   "kind": "rail",
+   "from": 2026,
+   "width": 3.0,
+   "line": [
+    [
+     -77.5701,
+     37.6395
+    ],
+    [
+     -77.5847556,
+     37.6268732
+    ],
+    [
+     -77.5860548,
+     37.6251326
+    ],
+    [
+     -77.5882611,
+     37.6181907
+    ],
+    [
+     -77.5910054,
+     37.6140303
+    ],
+    [
+     -77.5960077,
+     37.6099915
+    ],
+    [
+     -77.603,
+     37.595
+    ],
+    [
+     -77.612,
+     37.574
+    ],
+    [
+     -77.615469,
+     37.566014
+    ]
+   ],
+   "note": "Drawn over today's map where it stood (built with --with lost). The Henrico Railroad, also called the Coal Pit Railroad: Senator W. H. Barnum's Henrico Coal Company (formed 1881) built it south from the Springfield and Deep Run pits to meet the Richmond and Alleghany at Lorraine; the company stopped in September 1884 and the R&A gave up working the line (Garlock, citing Bruce 2018). The cut in Deep Run Park (county marker HC-4) and the 1.36 km bank past the Raintree pond are measured in the lidar; the 1963-64 USGS sheets label the second OLD RAILROAD GRADE. North of the park and south of the Raintree bank the line is guessed.",
+   "sources": [
+    "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/Garlock_CoalMiningHistory_2ndEdition.pdf",
+    "https://henrico.gov/locations/old-coal-pit-railroad-bed/",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Glen_Allen_185141_1963_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Bon_Air_184168_1964_24000_geo.tif",
+    "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer"
+   ],
+   "switch": "lost"
+  },
+  {
+   "id": "b96-commissary-today",
+   "name": "Commissary",
+   "kind": "landmark",
+   "from": 2026,
+   "ring": [
+    [
+     -77.6387851,
+     37.6238408
+    ],
+    [
+     -77.6385809,
+     37.6238408
+    ],
+    [
+     -77.6385809,
+     37.6239312
+    ],
+    [
+     -77.6387851,
+     37.6239312
+    ]
+   ],
+   "height": 6,
+   "note": "Drawn over today's map where it stood (built with --with lost). Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ],
+   "switch": "lost"
+  },
+  {
+   "id": "b96-locomotive-house-today",
+   "name": "Locomotive House",
+   "kind": "landmark",
+   "from": 2026,
+   "ring": [
+    [
+     -77.6385551,
+     37.6225488
+    ],
+    [
+     -77.6382829,
+     37.6225488
+    ],
+    [
+     -77.6382829,
+     37.6226212
+    ],
+    [
+     -77.6385551,
+     37.6226212
+    ]
+   ],
+   "height": 6,
+   "note": "Drawn over today's map where it stood (built with --with lost). Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ],
+   "switch": "lost"
+  },
+  {
+   "id": "b96-hotel-today",
+   "name": "Hotel",
+   "kind": "landmark",
+   "from": 2026,
+   "ring": [
+    [
+     -77.6375834,
+     37.6175287
+    ],
+    [
+     -77.6373566,
+     37.6175287
+    ],
+    [
+     -77.6373566,
+     37.6176373
+    ],
+    [
+     -77.6375834,
+     37.6176373
+    ]
+   ],
+   "height": 8,
+   "note": "Drawn over today's map where it stood (built with --with lost). Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ],
+   "switch": "lost"
+  },
+  {
+   "id": "b96-eggette-plant-today",
+   "name": "Eggette Plant",
+   "kind": "landmark",
+   "from": 2026,
+   "ring": [
+    [
+     -77.6380611,
+     37.6275472
+    ],
+    [
+     -77.6377209,
+     37.6275472
+    ],
+    [
+     -77.6377209,
+     37.6276828
+    ],
+    [
+     -77.6380611,
+     37.6276828
+    ]
+   ],
+   "height": 9,
+   "note": "Drawn over today's map where it stood (built with --with lost). Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ],
+   "switch": "lost"
+  },
+  {
+   "id": "b96-coke-ovens-today",
+   "name": "Coke ovens",
+   "kind": "landmark",
+   "from": 2026,
+   "ring": [
+    [
+     -77.6397378,
+     37.6095298
+    ],
+    [
+     -77.6392842,
+     37.6095298
+    ],
+    [
+     -77.6392842,
+     37.6096022
+    ],
+    [
+     -77.6397378,
+     37.6096022
+    ]
+   ],
+   "height": 3,
+   "note": "Drawn over today's map where it stood (built with --with lost). Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ],
+   "switch": "lost"
+  },
+  {
+   "id": "b96-shaft-by-fan-house-coalbrook-today",
+   "name": "Fan house, Coalbrook",
+   "kind": "landmark",
+   "from": 2026,
+   "ring": [
+    [
+     -77.6378267,
+     37.6080518
+    ],
+    [
+     -77.6377133,
+     37.6080518
+    ],
+    [
+     -77.6377133,
+     37.6081242
+    ],
+    [
+     -77.6378267,
+     37.6081242
+    ]
+   ],
+   "height": 6,
+   "note": "Drawn over today's map where it stood (built with --with lost). Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ],
+   "switch": "lost"
+  },
+  {
+   "id": "b96-saunders-shaft-today",
+   "name": "Saunders Shaft head house",
+   "kind": "landmark",
+   "from": 2026,
+   "ring": [
+    [
+     -77.6383504,
+     37.6308538
+    ],
+    [
+     -77.6382596,
+     37.6308538
+    ],
+    [
+     -77.6382596,
+     37.6309262
+    ],
+    [
+     -77.6383504,
+     37.6309262
+    ]
+   ],
+   "height": 12,
+   "note": "Drawn over today's map where it stood (built with --with lost). Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ],
+   "switch": "lost"
+  },
+  {
+   "id": "b96-gayton-shaft-today",
+   "name": "Gayton Shaft head house",
+   "kind": "landmark",
+   "from": 2026,
+   "ring": [
+    [
+     -77.6380924,
+     37.6253738
+    ],
+    [
+     -77.6380016,
+     37.6253738
+    ],
+    [
+     -77.6380016,
+     37.6254462
+    ],
+    [
+     -77.6380924,
+     37.6254462
+    ]
+   ],
+   "height": 12,
+   "note": "Drawn over today's map where it stood (built with --with lost). Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ],
+   "switch": "lost"
+  },
+  {
+   "id": "b96-deep-shaft-today",
+   "name": "Deep Shaft head house",
+   "kind": "landmark",
+   "from": 2026,
+   "ring": [
+    [
+     -77.6384764,
+     37.6143208
+    ],
+    [
+     -77.6383856,
+     37.6143208
+    ],
+    [
+     -77.6383856,
+     37.6143932
+    ],
+    [
+     -77.6384764,
+     37.6143932
+    ]
+   ],
+   "height": 12,
+   "note": "Drawn over today's map where it stood (built with --with lost). Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ],
+   "switch": "lost"
+  },
+  {
+   "id": "b96-air-shaft-today",
+   "name": "Air Shaft head house",
+   "kind": "landmark",
+   "from": 2026,
+   "ring": [
+    [
+     -77.6382034,
+     37.6144638
+    ],
+    [
+     -77.6381126,
+     37.6144638
+    ],
+    [
+     -77.6381126,
+     37.6145362
+    ],
+    [
+     -77.6382034,
+     37.6145362
+    ]
+   ],
+   "height": 12,
+   "note": "Drawn over today's map where it stood (built with --with lost). Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ],
+   "switch": "lost"
+  },
+  {
+   "id": "b96-coalbrook-slope-head-today",
+   "name": "Coalbrook Slope head house",
+   "kind": "landmark",
+   "from": 2026,
+   "ring": [
+    [
+     -77.6394374,
+     37.6088788
+    ],
+    [
+     -77.6393466,
+     37.6088788
+    ],
+    [
+     -77.6393466,
+     37.6089512
+    ],
+    [
+     -77.6394374,
+     37.6089512
+    ]
+   ],
+   "height": 12,
+   "note": "Drawn over today's map where it stood (built with --with lost). Placed from the Brymer map of 1896, fitted to three shafts in the state AML inventory (residuals 40-120 m); size and height illustrative.",
+   "sources": [
+    "Library of Virginia, Special Collections, G3883.H4H9 1896 .B79: G. W. Brymer, Gayton, Va., March 10, 1896 (Rosetta IE4173533)"
+   ],
+   "switch": "lost"
+  }
+ ],
+ "rules": [
+  {
+   "where": {
+    "tag": "highway",
+    "is": [
+     "motorway",
+     "motorway_link",
+     "trunk",
+     "trunk_link",
+     "primary_link",
+     "secondary_link",
+     "tertiary_link"
+    ]
+   },
+   "eras": [
+    [
+     1944,
+     null
+    ]
+   ],
+   "note": "Interstates, Route 288 and every ramp: not on the USGS sheets of 1936 and 1943 (approximate year).",
+   "sources": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Midlothian_8031310_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Johnsons_Springs_185525_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Glen_Allen_185138_1936_24000_geo.tif"
+   ]
+  },
+  {
+   "where": {
+    "tag": "amenity",
+    "is": [
+     "parking"
+    ]
+   },
+   "eras": [
+    [
+     1944,
+     null
+    ]
+   ],
+   "note": "Parking: later than the 1943 sheets (approximate)."
+  },
+  {
+   "where": {
+    "tag": "natural",
+    "is": [
+     "sand"
+    ]
+   },
+   "eras": [
+    [
+     1944,
+     null
+    ]
+   ],
+   "note": "Sand in OSM here is golf bunkers and ball fields (approximate)."
+  },
+  {
+   "where": {
+    "tag": "landuse",
+    "is": [
+     "grass",
+     "recreation_ground",
+     "retail",
+     "commercial",
+     "industrial",
+     "residential"
+    ]
+   },
+   "eras": [
+    [
+     1944,
+     null
+    ]
+   ],
+   "note": "Suburban land use: approximate."
+  },
+  {
+   "where": {
+    "name": "Broad Street"
+   },
+   "eras": [
+    [
+     null,
+     null
+    ]
+   ],
+   "note": "A road on the USGS sheets of 1936 and 1943; drawn in every scene, though some may be later than 1896 (approximate).",
+   "sources": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Midlothian_8031310_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Johnsons_Springs_185525_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Glen_Allen_185138_1936_24000_geo.tif"
+   ]
+  },
+  {
+   "where": {
+    "name": "Three Chopt Road"
+   },
+   "eras": [
+    [
+     null,
+     null
+    ]
+   ],
+   "note": "A road on the USGS sheets of 1936 and 1943; drawn in every scene, though some may be later than 1896 (approximate).",
+   "sources": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Midlothian_8031310_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Johnsons_Springs_185525_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Glen_Allen_185138_1936_24000_geo.tif"
+   ]
+  },
+  {
+   "where": {
+    "name": "Patterson Avenue"
+   },
+   "eras": [
+    [
+     null,
+     null
+    ]
+   ],
+   "note": "A road on the USGS sheets of 1936 and 1943; drawn in every scene, though some may be later than 1896 (approximate).",
+   "sources": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Midlothian_8031310_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Johnsons_Springs_185525_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Glen_Allen_185138_1936_24000_geo.tif"
+   ]
+  },
+  {
+   "where": {
+    "name": "Quioccasin Road"
+   },
+   "eras": [
+    [
+     null,
+     null
+    ]
+   ],
+   "note": "A road on the USGS sheets of 1936 and 1943; drawn in every scene, though some may be later than 1896 (approximate).",
+   "sources": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Midlothian_8031310_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Johnsons_Springs_185525_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Glen_Allen_185138_1936_24000_geo.tif"
+   ]
+  },
+  {
+   "where": {
+    "name": "Gayton Road"
+   },
+   "eras": [
+    [
+     null,
+     null
+    ]
+   ],
+   "note": "A road on the USGS sheets of 1936 and 1943; drawn in every scene, though some may be later than 1896 (approximate).",
+   "sources": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Midlothian_8031310_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Johnsons_Springs_185525_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Glen_Allen_185138_1936_24000_geo.tif"
+   ]
+  },
+  {
+   "where": {
+    "name": "Pump Road"
+   },
+   "eras": [
+    [
+     null,
+     null
+    ]
+   ],
+   "note": "A road on the USGS sheets of 1936 and 1943; drawn in every scene, though some may be later than 1896 (approximate).",
+   "sources": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Midlothian_8031310_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Johnsons_Springs_185525_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Glen_Allen_185138_1936_24000_geo.tif"
+   ]
+  },
+  {
+   "where": {
+    "name": "Church Road"
+   },
+   "eras": [
+    [
+     null,
+     null
+    ]
+   ],
+   "note": "A road on the USGS sheets of 1936 and 1943; drawn in every scene, though some may be later than 1896 (approximate).",
+   "sources": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Midlothian_8031310_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Johnsons_Springs_185525_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Glen_Allen_185138_1936_24000_geo.tif"
+   ]
+  },
+  {
+   "where": {
+    "name": "Cox Road"
+   },
+   "eras": [
+    [
+     null,
+     null
+    ]
+   ],
+   "note": "A road on the USGS sheets of 1936 and 1943; drawn in every scene, though some may be later than 1896 (approximate).",
+   "sources": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Midlothian_8031310_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Johnsons_Springs_185525_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Glen_Allen_185138_1936_24000_geo.tif"
+   ]
+  },
+  {
+   "where": {
+    "name": "Gaskins Road"
+   },
+   "eras": [
+    [
+     null,
+     null
+    ]
+   ],
+   "note": "A road on the USGS sheets of 1936 and 1943; drawn in every scene, though some may be later than 1896 (approximate).",
+   "sources": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Midlothian_8031310_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Johnsons_Springs_185525_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Glen_Allen_185138_1936_24000_geo.tif"
+   ]
+  },
+  {
+   "where": {
+    "name": "Pemberton Road"
+   },
+   "eras": [
+    [
+     null,
+     null
+    ]
+   ],
+   "note": "A road on the USGS sheets of 1936 and 1943; drawn in every scene, though some may be later than 1896 (approximate).",
+   "sources": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Midlothian_8031310_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Johnsons_Springs_185525_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Glen_Allen_185138_1936_24000_geo.tif"
+   ]
+  },
+  {
+   "where": {
+    "name": "Sadler Road"
+   },
+   "eras": [
+    [
+     null,
+     null
+    ]
+   ],
+   "note": "A road on the USGS sheets of 1936 and 1943; drawn in every scene, though some may be later than 1896 (approximate).",
+   "sources": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Midlothian_8031310_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Johnsons_Springs_185525_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Glen_Allen_185138_1936_24000_geo.tif"
+   ]
+  },
+  {
+   "where": {
+    "name": "River Road"
+   },
+   "eras": [
+    [
+     null,
+     null
+    ]
+   ],
+   "note": "A road on the USGS sheets of 1936 and 1943; drawn in every scene, though some may be later than 1896 (approximate).",
+   "sources": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Midlothian_8031310_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Johnsons_Springs_185525_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Glen_Allen_185138_1936_24000_geo.tif"
+   ]
+  },
+  {
+   "where": {
+    "name": "Ashland Road"
+   },
+   "eras": [
+    [
+     null,
+     null
+    ]
+   ],
+   "note": "A road on the USGS sheets of 1936 and 1943; drawn in every scene, though some may be later than 1896 (approximate).",
+   "sources": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Midlothian_8031310_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Johnsons_Springs_185525_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Glen_Allen_185138_1936_24000_geo.tif"
+   ]
+  },
+  {
+   "where": {
+    "tag": "highway"
+   },
+   "eras": [
+    [
+     1944,
+     null
+    ]
+   ],
+   "note": "Every other road: not on the USGS sheets of 1936 and 1943, so drawn from 1944 (the suburbs came after 1950; the year is approximate).",
+   "sources": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Midlothian_8031310_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Johnsons_Springs_185525_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Glen_Allen_185138_1936_24000_geo.tif"
+   ]
+  },
+  {
+   "where": {
+    "tag": "railway",
+    "is": [
+     "abandoned",
+     "disused",
+     "razed",
+     "dismantled"
+    ]
+   },
+   "eras": [],
+   "note": "Lines out of use today: today only."
+  },
+  {
+   "where": {
+    "tag": "railway"
+   },
+   "eras": [
+    [
+     1880,
+     null
+    ]
+   ],
+   "note": "The Richmond and Alleghany laid its line along the James on the canal towpath in 1880 (Garlock).",
+   "sources": [
+    "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/Garlock_CoalMiningHistory_2ndEdition.pdf"
+   ]
+  },
+  {
+   "where": {
+    "name": "James River"
+   },
+   "eras": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "where": {
+    "tag": "water",
+    "is": [
+     "river",
+     "stream"
+    ]
+   },
+   "eras": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "where": {
+    "tag": "natural",
+    "is": [
+     "water"
+    ]
+   },
+   "eras": [
+    [
+     1944,
+     null
+    ]
+   ],
+   "note": "Ponds and lakes: nearly all are later dams (the 1943 sheets show a few farm ponds); approximate.",
+   "sources": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Midlothian_8031310_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Johnsons_Springs_185525_1943_24000_geo.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/VA/VA_Glen_Allen_185138_1936_24000_geo.tif"
+   ]
+  },
+  {
+   "where": {
+    "tag": "leisure",
+    "is": [
+     "golf_course",
+     "park",
+     "pitch",
+     "sports_centre",
+     "stadium",
+     "playground",
+     "garden",
+     "track",
+     "swimming_pool"
+    ]
+   },
+   "eras": [
+    [
+     1944,
+     null
+    ]
+   ],
+   "note": "Parks and courses of the suburbs: approximate."
+  }
+ ],
+ "dates": [],
+ "traced": []
+}

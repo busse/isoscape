@@ -124,3 +124,55 @@ November 21, 2026. Each step has a dated, numbered folder beside this log. Files
   it was redrawn without one.
 - Board: the story entry stays at research; the render is a rough draft of a story figure, not
   a plate, so it has no board entry of its own.
+
+## 2026-12-06, step 08: the set goes to working draft (12:50-)
+
+- 12:50 Chris: "this is definitely worth pursuing. People will be interested in the overall
+  holistic view, and the stories of interest. And of course, trains are always of interest."
+  That is the gate from rough draft to working draft for the image work. Questions put to him
+  with his answers: big map year "Both, as a pair" (1896 with today's later houses taken away,
+  and today with the lost works over it); trains "Steam switcher + coal cars at Coalbrook", "A
+  C&O train at Lorraine", "Henrico Railroad coal train" (all three).
+- The story itself stays at research: his words approve the images, and nobody said "take it
+  to an outline". Recorded as an open question in `for-chris.md`.
+- Board: new entry `set-henrico-coal-1896` (set map, working draft, 1.0.0-d1, round 1).
+- Region `regions/henrico-coal.json`: the wide frame carried south to the James so Lorraine is
+  in it (8.9 x 12 km, center 37.6130, -77.6178), with a `time` section.
+- Henrico YEAR_BUILT: the county's parcel layer (`Layers/Tax_Parcels_and_CAMA_Data_External`,
+  FeatureServer 0) answers only from the Mac. 34,746 parcels with a year in the frame, fetched
+  in 18 pages of 2,000 (the first try stopped after one page: the layer returns fewer than its
+  page size), saved as `raw/henrico-yearbuilt-2026-12-06.json` on the Mac (31 MB) and copied to
+  `data/henrico-coal/yearbuilt.json`. Only 10 parcels give a year before 1900 and 17 before 1915.
+  Goochland: no year-built source found; its buildings drop out of every past scene.
+- `research/tools/build_history.py` writes `history/henrico-coal.json`: the T&JR assembled from
+  measured and mapped pieces (lidar bank; USGS 1890; Brymer 1896 fit) with the Patterson Avenue to
+  Lorraine run guessed; the Henrico Railroad (1881-1885) from the Deep Run Park cut and the
+  Raintree bank, guessed beyond them; three trains on short pieces of line; eleven 1896 works from
+  the Brymer fit as landmarks (sizes illustrative); road rules from the 1936/1943 USGS sheets.
+  Henrico Railroad dates from Garlock pp. 143-144 (company formed 1881, stopped September 1884).
+- The 0-6-0 switcher: Garlock pp. 181-182 (two faded photographs at the Virginia Museum of
+  History and Culture, not seen; Board of Public Works reports list one freight locomotive).
+- Set file `sets/henrico-coal-1896.json`: nine boxes, each with sources.
+- OSM fetch for the bigger frame: 48 tiles; Overpass mirrors busy; the CLI's own loop plus a
+  three-way parallel fetch from the cloud workspace. The Mac dropped off the bridge at about
+  13:10, so files bound for it wait.
+- 13:20-13:35 DEM: the 1 m request was 63 pieces at about one a minute; the region now asks for
+  2 m (`terrain.demResolution: 2`, 20 pieces, about 9 minutes). The drawing grid is 6 m, so
+  nothing drawn changes. 4510 x 6060 grid, 31.5-107.5 m.
+- Builds (each archived in the explorer, with a note): 1896 round 1 (13:36) showed today's
+  ramps, parking and golf bunkers as pale shapes and the railroad as a hairline; round 2 dated
+  ramps, parking, sand and suburban land use from 1944 and drew track at 4x (the interchange
+  loops that remain are lidar ground: the ground is today's); round 3 (13:41-13:45) moved the C&O
+  train onto the station stretch (it stood 450 m east of the crop) and added the 1883 scene and
+  today's scene with the lost works switched on (`--with lost`).
+- `set.py prepare` and a 40 dpi menu proof. First try stopped: "stop 7 (lorraine) falls outside
+  the big map" (Short Pump at the top and Lorraine at the bottom span more than the menu's
+  map window). Box 1 changed from Short Pump to the Tuckahoe Canal at Broad Branch; the proof
+  then built (1 min 50 s).
+- Step folder `2026-12-06-08-set-d1/`: 01 the pair (1896; today with lost works), 02 menu proof,
+  03-04 Carbon Hill details, 05-07 the three trains. Full PNGs and SVGs (56-81 MB) stay in
+  `out/` and the explorer archive.
+- Seen in d1, for d2: nine boxes leave the menu's lower left empty (the layout is for up to
+  fourteen); trains read only in close crops; the Brymer works are specks at map scale; the lost
+  lines on today's map look like working track (want their own lost-work style); the runs
+  Patterson Avenue to Lorraine are guessed straight lines.
