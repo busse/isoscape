@@ -3788,7 +3788,7 @@
    "title": "isoscape vs. photoreal 3D, GIS and painted maps (a page on the design priorities)",
    "plate": null,
    "kind": "story",
-   "stage": "outline",
+   "stage": "fact check",
    "status": "active",
    "asset_version": null,
    "published_version": null,
@@ -3797,7 +3797,7 @@
    "orders": null,
    "rounds": 0,
    "waiting_on": "owner",
-   "decision": "Asked for by the owner on 2026-12-06 (handoff _xfer/HANDOFF-isoscape-vs.md). Unlisted until the owner approves the text; the planning session merges and publishes on his go.",
+   "decision": "Asked for by the owner on 2026-12-06 (handoff _xfer/HANDOFF-isoscape-vs.md). Outline and table approved 12:45 with an AI-chat column added. Draft 1 written, unlisted, every claim linked; waiting on the owner to approve the text. Then the planning session merges and publishes on his go.",
    "accepted_faults": [],
    "planned_edition": null,
    "last_inspected": null,
@@ -3808,7 +3808,8 @@
    ],
    "log": [
     "2026-12-06: rough draft -> research",
-    "2026-12-06: research -> outline"
+    "2026-12-06: research -> outline",
+    "2026-12-06: outline -> fact check"
    ]
   }
  }

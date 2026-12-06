@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 422" width="400" height="422" role="img" aria-labelledby="vs-t vs-d">
+<title id="vs-t">How real it looks, and what a reader needs to open it</title>
+<desc id="vs-d">A square chart. Across, from left to right: what a reader needs to open the result, from a GPU, an app or a live service to any browser and a plain file. Up, from bottom to top: from drawn to photoreal. Photoreal 3D tiles sit top left, Gaussian splats below them, desktop GIS and web 3D from open data lower left. Blender renders sit right of center and high, AI-painted tiles right of center and lower. isoscape sits bottom right: drawn, and opened as a plain file in any browser. The places are a reading of the comparison table on the page, not measurements.</desc>
+<style>
+text{font-family:ui-sans-serif, -apple-system, 'Segoe UI', system-ui, sans-serif}
+.h{font:600 12px ui-sans-serif, -apple-system, 'Segoe UI', system-ui, sans-serif;letter-spacing:.08em}
+.n{font:700 16px 'Libre Baskerville', Baskerville, Georgia, serif}
+.b{font-size:13.5px}
+.bb{font-size:13.5px;font-weight:600}
+.m{font:12.5px ui-monospace, SFMono-Regular, Menlo, monospace}
+.s{font-size:12.5px}
+.si{font-size:12.5px;font-style:italic}
+.bg{fill:#f4f1ea}.ink{fill:#2c2b33}.dim{fill:#6e6656}.card{fill:#faf7ef}.artist{fill:#f2c879}.agent{fill:#c3d3e2}.code{fill:#d3dfb9}.cache{fill:#a8cad8}.acc{fill:#b5392f}.edge{fill:none;stroke:#2c2b33;stroke-width:1.2}.thin{fill:none;stroke:#2c2b33;stroke-width:0.72}.edge.card{fill:#faf7ef}.edge.cache{fill:#a8cad8}.edge.artist{fill:#f2c879}.edge.agent{fill:#c3d3e2}.edge.code{fill:#d3dfb9}.mark{fill:#f4f1ea;stroke:#2c2b33;stroke-width:1.2}.mark.solid{fill:#2c2b33}.mark.dash{stroke-dasharray:2.6 1.7}.hl{fill:none;stroke:#b5392f;stroke-width:1.68;stroke-dasharray:6 4}
+@media (prefers-color-scheme: dark){.bg{fill:#14161d}.ink{fill:#c9d1e6}.dim{fill:#8a90a2}.card{fill:#1d2029}.artist{fill:#8a6f3c}.agent{fill:#34465a}.code{fill:#22302a}.cache{fill:#1b2e3b}.acc{fill:#e0614f}.edge{fill:none;stroke:#c9d1e6;stroke-width:1.2}.thin{fill:none;stroke:#c9d1e6;stroke-width:0.72}.edge.card{fill:#1d2029}.edge.cache{fill:#1b2e3b}.edge.artist{fill:#8a6f3c}.edge.agent{fill:#34465a}.edge.code{fill:#22302a}.mark{fill:#14161d;stroke:#c9d1e6;stroke-width:1.2}.mark.solid{fill:#c9d1e6}.mark.dash{stroke-dasharray:2.6 1.7}.hl{fill:none;stroke:#e0614f;stroke-width:1.68;stroke-dasharray:6 4}}
+</style>
+<rect width="400" height="422" class="bg"/>
+<rect x="74" y="58" width="310" height="310" class="edge card"/><circle cx="74" cy="58" r="2.9" class="ink"/><circle cx="384" cy="58" r="2.9" class="ink"/><circle cx="74" cy="368" r="2.9" class="ink"/><circle cx="384" cy="368" r="2.9" class="ink"/>
+<path d="M229 58L229 368M74 213L384 213" class="thin" style="opacity:.3"/>
+<text x="16" y="22" class="h dim">HOW REAL IT LOOKS, AND WHAT</text>
+<text x="16" y="40" class="h dim">A READER NEEDS TO OPEN IT</text>
+<text x="66" y="70" class="s ink" text-anchor="end">photoreal</text>
+<text x="66" y="366" class="s ink" text-anchor="end">drawn</text>
+<text x="74" y="390" class="s ink">a GPU, an app</text>
+<text x="74" y="408" class="s ink">or a live service</text>
+<text x="384" y="390" class="s ink" text-anchor="end">any browser,</text>
+<text x="384" y="408" class="s ink" text-anchor="end">a plain file</text>
+<circle cx="98.8" cy="89" r="6.4" class="mark solid"/>
+<text x="108.8" y="93.5" class="b ink">Photoreal 3D tiles</text>
+<circle cx="117.4" cy="144.8" r="6.4" class="mark solid"/>
+<text x="127.4" y="149.3" class="b ink">Gaussian splats</text>
+<circle cx="98.8" cy="231.6" r="6.4" class="mark solid"/>
+<text x="108.8" y="236.1" class="b ink">Desktop GIS</text>
+<circle cx="142.2" cy="287.4" r="6.4" class="mark solid"/>
+<text x="152.2" y="291.9" class="b ink">Web 3D from open data</text>
+<circle cx="359.2" cy="175.8" r="6.4" class="mark solid"/>
+<text x="349.2" y="180.3" class="b ink" text-anchor="end">Blender renders</text>
+<circle cx="359.2" cy="250.2" r="6.4" class="mark solid"/>
+<text x="349.2" y="254.7" class="b ink" text-anchor="end">AI-painted tiles</text>
+<circle cx="353" cy="337" r="9.9" class="acc"/>
+<circle cx="353" cy="337" r="9.9" class="edge" style="fill:none"/>
+<text x="339" y="342" class="n ink" text-anchor="end">isoscape</text>
+</svg>

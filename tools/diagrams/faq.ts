@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
- * The flat diagrams on the FAQ page, and the pipeline diagram that page shares with How it's
- * made, written as SVG into pages/:
+ * The flat diagrams on the FAQ page, the pipeline diagram that page shares with How it's made,
+ * and the chart on the "isoscape vs." page, written as SVG into pages/:
  *
  *   node tools/diagrams/faq.ts                 # pages/faq-*.svg and pages/pipeline.svg
  *   node tools/diagrams/faq.ts --social x.svg  # also the 1200 x 630 link-preview layout
@@ -391,6 +391,46 @@ export const social = (): string => {
 
 }
 
+// ---- isoscape vs. …: where seven ways of drawing a city sit --------------------------------------
+
+/**
+ * The 2x2 on the "isoscape vs." page: across, what a reader needs to open the result; up, how
+ * real it looks. Places are a reading of the page's own table, not measurements.
+ */
+const vsMap = (): string => {
+  const L = 74
+  const R = W - 16
+  const T = 58
+  const B = 368
+  const px = (u: number) => L + u * (R - L)
+  const py = (v: number) => B - v * (B - T)
+  const parts: string[] = [box(L, T, R - L, B - T, 'card')]
+  parts.push(`<path d="M${n(px(0.5))} ${n(T)}L${n(px(0.5))} ${n(B)}M${n(L)} ${n(py(0.5))}L${n(R)} ${n(py(0.5))}" class="thin" style="opacity:.3"/>`)
+  parts.push(t(16, 22, 'HOW REAL IT LOOKS, AND WHAT', 'h dim'), t(16, 40, 'A READER NEEDS TO OPEN IT', 'h dim'))
+  parts.push(t(L - 8, T + 12, 'photoreal', 's ink', 'end'), t(L - 8, B - 2, 'drawn', 's ink', 'end'))
+  parts.push(t(L, B + 22, 'a GPU, an app', 's ink'), t(L, B + 40, 'or a live service', 's ink'))
+  parts.push(t(R, B + 22, 'any browser,', 's ink', 'end'), t(R, B + 40, 'a plain file', 's ink', 'end'))
+  // [name, across, up, label anchor, label dx, label dy]
+  const pts: [string, number, number, 'start' | 'end', number, number][] = [
+    ['Photoreal 3D tiles', 0.08, 0.9, 'start', 10, 4.5],
+    ['Gaussian splats', 0.14, 0.72, 'start', 10, 4.5],
+    ['Desktop GIS', 0.08, 0.44, 'start', 10, 4.5],
+    ['Web 3D from open data', 0.22, 0.26, 'start', 10, 4.5],
+    ['Blender renders', 0.92, 0.62, 'end', -10, 4.5],
+    ['AI-painted tiles', 0.92, 0.38, 'end', -10, 4.5],
+  ]
+  for (const [name, u, v, a, dx, dy] of pts) {
+    parts.push(`<circle cx="${n(px(u))}" cy="${n(py(v))}" r="${n(DOT * 2.2)}" class="mark solid"/>`, t(px(u) + dx, py(v) + dy, name, 'b ink', a))
+  }
+  const ix = px(0.9)
+  const iy = py(0.1)
+  parts.push(`<circle cx="${n(ix)}" cy="${n(iy)}" r="${n(DOT * 3.4)}" class="acc"/>`, `<circle cx="${n(ix)}" cy="${n(iy)}" r="${n(DOT * 3.4)}" class="edge" style="fill:none"/>`)
+  parts.push(t(ix - 14, iy + 5, 'isoscape', 'n ink', 'end'))
+  return svg('vs', B + 54, 'How real it looks, and what a reader needs to open it',
+    'A square chart. Across, from left to right: what a reader needs to open the result, from a GPU, an app or a live service to any browser and a plain file. Up, from bottom to top: from drawn to photoreal. Photoreal 3D tiles sit top left, Gaussian splats below them, desktop GIS and web 3D from open data lower left. Blender renders sit right of center and high, AI-painted tiles right of center and lower. isoscape sits bottom right: drawn, and opened as a plain file in any browser. The places are a reading of the comparison table on the page, not measurements.',
+    parts.join('\n'))
+}
+
 /** Every file this script writes into pages/, by name. */
 export const DIAGRAMS: Readonly<Record<string, () => string>> = {
   'faq-who-does-what.svg': whoDoesWhat,
@@ -398,6 +438,7 @@ export const DIAGRAMS: Readonly<Record<string, () => string>> = {
   'pipeline.svg': pipeline,
   'faq-print.svg': toPrint,
   'faq-agent.svg': withAgent,
+  'isoscape-vs-map.svg': vsMap,
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
