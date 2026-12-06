@@ -26,3 +26,12 @@
   paragraph (the maker's own words; reworded), the downtown SVG size (16 MB, measured).
   The WebGL test's numbers are the planning session's (its branch is not on GitHub); the page
   links the demo page once it exists. Draft 1: `2026-12-06-03-draft-1/`.
+- 2026-12-06 13:30: Chris on draft 1: phrases like the deck ("Six other ways to make a 3D view of
+  a real place, what each one needs and gives, and where each one does better than isoscape")
+  read as AI-authored; revise every phrase like it. Draft 2 rewrites the whole page: the deck
+  names real tools; no repeated "Where it beats isoscape:" / "With an AI chat:" labels (each
+  section opens on its strength in plain prose); table lead-ins cut down; no punchline closers
+  ("The counts are not flattering", "through and through", "The terms shape what you can
+  make"); the "To X, use Y" list became a paragraph; the WebGL test is in Chris's voice; the
+  last section says who had the claims checked. Facts and links unchanged.
+  `2026-12-06-04-draft-2/`.
