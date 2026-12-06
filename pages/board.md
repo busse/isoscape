@@ -13,9 +13,11 @@ This page is generated from the project's board (`catalog/pipeline.json`) by `to
 
 | Stage | Entries |
 |---|---|
-| research | 4 |
+| research | 3 |
+| working draft | 1 |
 | final draft | 1 |
 | final production | 47 |
+| outline | 1 |
 | published | 2 |
 | in work | 8 |
 | owner test | 1 |
@@ -28,11 +30,11 @@ This page is generated from the project's board (`catalog/pipeline.json`) by `to
 
 - **Richmond's floods over time: how much went under, before and after the floodwall**: The series' drawings are published inside the story page (2026-11-26). The ten print sheets stay at final draft 1.0.0-rc3, passed by the independent recheck, not for sale: whether any are sold is the owner's decision, not yet made. Full-resolution sheets and the case study's images are on the Mac under ISO-TEST/isoscape-work/richmond-floods/.
 - **Downtown Richmond through time: its own page in the explorer (year view, timeline, compare two years)**: Merged and published 2026-11-23 (main cb7b545) on the owner's word to ship and review on production. Owner is reviewing the live page; not yet checked on a real phone (touch drag, pinch, iOS Safari).
+- **Coal in the west end: Carbon Hill, Deep Run and the railroads, Tuckahoe Creek to Gaskins Road (story)**: First draft written (pages/henrico-coal.md, unlisted). Next: fact check against the sources; owner to read the draft
 - **Shop: default to the unframed print, curated collections and sort order, story and set links, menu**: Reviewed 2026-11-22 (ISO-TEST/handoff/shop-review/REVIEW.md). Handed to the Opus 5.5 explorer session, which shows a change sheet first; nothing applied to the live store until the owner says yes.
 - **Explorer on a phone: no sideways scroll; compare sliders by thumb**: approved for production by the owner on 2026-11-21; merged and published. Tested in Chrome's phone emulation only: the owner's check on an iPhone is still worth doing (no sideways scroll; slider drag, tap and swipe; lightbox buttons).
 - **Richmond Underground: what lies under the city (research brief)**: Choose a form (or none) from drafts/richmond-underground/research/report.md and answer research/for-chris.md, including the sensitive items (burial grounds, the well, Lumpkin’s Jail, the tunnel).
 - **Figure index at the top of articles**: Try the figure strip under the deck on a few pages in the local preview (floods, Jackson Ward, a cutaway page) on desktop and phone. It appears on every page with three figures or more; say whether that default is right, then merge.
-- **Coal in the west end: Carbon Hill, Deep Run and the railroads, Tuckahoe Creek to Gaskins Road (story)**: Take it to an outline? Open items in drafts/henrico-coal/research/for-chris.md: Saunders Shaft placement, georeferencing Gilmer and Redd, which maps lead the then-and-now strip.
 
 ## Research
 
@@ -41,7 +43,12 @@ This page is generated from the project's board (`catalog/pipeline.json`) by `to
 | — | Our own transcription of Richmond's 48 HOLC area-description forms, from the public-domain scans | research | — | no |
 | — | Trace the 1952 streets of Navy Hill and Gilpin Court for the Jackson Ward views | research | — | no |
 | — | Richmond Underground: what lies under the city (research brief) | research | — | no |
-| — | Coal in the west end: Carbon Hill, Deep Run and the railroads, Tuckahoe Creek to Gaskins Road (story) | story | — | no |
+
+## Working draft
+
+| Plate | Title | Kind | Version | On sale |
+|---|---|---|---|---|
+| — | Coal in the West End, 1896 (set: the 1896 map and today's, with numbered places) | set map | 1.0.0-d1 | no |
 
 ## Final draft
 
@@ -100,6 +107,12 @@ This page is generated from the project's board (`catalog/pipeline.json`) by `to
 | STC·14 | Broad and Laurel, Richmond Streetcars 1925 | set box | 3.0.0 | yes, version 3 |
 | STC·M | Richmond's Streetcars, 1925: The System Map | set map | 4.0.0 | yes, version 4 |
 | — | Why does it always seem like there's a Dollar General on the edge of town? (editorial poster, 24x36) | print | 1.0.0 | no |
+
+## Outline
+
+| Plate | Title | Kind | Version | On sale |
+|---|---|---|---|---|
+| — | Coal in the west end: Carbon Hill, Deep Run and the railroads, Tuckahoe Creek to Gaskins Road (story) | story | — | no |
 
 ## Published
 

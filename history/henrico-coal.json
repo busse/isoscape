@@ -222,7 +222,7 @@
    "id": "lorraine-co-train",
    "name": "A C&O train at Lorraine",
    "kind": "rail",
-   "from": 1890,
+   "from": 1889,
    "to": 1922,
    "width": 3.0,
    "line": [
@@ -269,9 +269,10 @@
     "power": "steam",
     "kind": "freight"
    },
-   "note": "The Richmond and Alleghany laid its line on the canal towpath in 1880; the C&O took it over in 1890. Lorraine Station stood at the foot of today\u2019s South Gaskins Road and was still in the Official Guide of June 1918; the west leg of the wye was taken up in January 1922 (Garlock). The train and its place on the line are illustrative.",
+   "note": "The Richmond and Alleghany laid its line on the canal towpath in 1880; the C&O bought the R&A in 1889 (virginiaplaces.org). Lorraine Station stood at the foot of today\u2019s South Gaskins Road and was still in the Official Guide of June 1918; the west leg of the wye was taken up in January 1922 (Garlock). The train and its place on the line are illustrative.",
    "sources": [
-    "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/Garlock_CoalMiningHistory_2ndEdition.pdf"
+    "https://www.energy.virginia.gov/mineral-mining/images/MidlothianMinePark/Garlock_CoalMiningHistory_2ndEdition.pdf",
+    "https://www.virginiaplaces.org/rail/richmondalleghany.html"
    ]
   },
   {

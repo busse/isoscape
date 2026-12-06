@@ -3788,7 +3788,7 @@
    "title": "Coal in the west end: Carbon Hill, Deep Run and the railroads, Tuckahoe Creek to Gaskins Road (story)",
    "plate": null,
    "kind": "story",
-   "stage": "research",
+   "stage": "outline",
    "status": "active",
    "asset_version": null,
    "published_version": null,
@@ -3797,7 +3797,7 @@
    "orders": null,
    "rounds": 0,
    "waiting_on": "owner",
-   "decision": "Take it to an outline? Open items in drafts/henrico-coal/research/for-chris.md: Saunders Shaft placement, georeferencing Gilmer and Redd, which maps lead the then-and-now strip.",
+   "decision": "First draft written (pages/henrico-coal.md, unlisted). Next: fact check against the sources; owner to read the draft",
    "accepted_faults": [],
    "planned_edition": null,
    "last_inspected": null,
@@ -3806,13 +3806,18 @@
    "links": [
     "drafts/henrico-coal/research/report.md",
     "drafts/henrico-coal/research/for-chris.md",
-    "drafts/henrico-coal/outline.md"
+    "drafts/henrico-coal/outline.md",
+    "tools/stories/henrico-coal/story.md",
+    "pages/henrico-coal.md"
    ],
    "log": [
     "2026-12-06: research started (brief from the owner, handoff confirmed 08:52); first pass, lidar pass and outline on branch research/henrico-coal",
     "2026-12-06: rough draft -> research",
     "2026-12-06: area widened east to Gaskins Road (owner, 11:01); historic maps opened in Chrome and downloaded (owner approval 11:13)",
-    "2026-12-06: then-and-now strip first draft and the first isoscape rough render (regions/henrico-coal-wide.json) shown to the owner"
+    "2026-12-06: then-and-now strip first draft and the first isoscape rough render (regions/henrico-coal-wide.json) shown to the owner",
+    "2026-12-06: owner, 14:19: write the story now; full outline at 6-8k words, unconfirmed points said in the text",
+    "2026-12-06: research -> outline",
+    "2026-12-06: first draft of the page from the outline (about 6,400 words, 172 places, 50 sources)"
    ],
    "note": "Large files (DEM, hillshades, review tiles, source PDFs, reprojected USGS sheets) are on the Mac under ISO-TEST/isoscape-work/henrico-coal/. Mine locations are not sensitive (owner, 2026-12-06 07:23)."
   },

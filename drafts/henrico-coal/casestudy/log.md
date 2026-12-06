@@ -177,3 +177,26 @@ November 21, 2026. Each step has a dated, numbered folder beside this log. Files
   lines on today's map look like working track (want their own lost-work style); the runs
   Patterson Avenue to Lorraine are guessed straight lines.
 - 14:16 Copied the step folder and the full renders (1896 and 1883 PNG, today's as JPG q92, 7.6 MB) to the Mac: `ISO-TEST/isoscape-work/henrico-coal/casestudy/2026-12-06-08-set-d1/`, for Chris to open there.
+
+## 2026-12-06, step 09: the first draft of the page (14:19-15:10)
+
+- 14:19 Chris: "ok, are you ready to write the story now?" Questions put to him, with his
+  answers: length "Full outline, about 6-8k words"; the four unconfirmed points (Saunders, the
+  runs to Lorraine, the 1714-23 patents, the unplaced 1862 and 1901 maps) "Say so in the text".
+  Board: `story-henrico-coal` research -> outline.
+- `tools/stories/henrico-coal/story.md` (prose, about 6,400 words before the places table) and
+  `page.py`, which fills the table of all 172 gazetteer entries (coordinates at their sources'
+  precision) and the 50 sources, and stops if the text cites a short name the source list lacks.
+  Output `pages/henrico-coal.md`, unlisted, `shop: false`. 22 figures as webp beside it.
+- Checks while drafting, against Garlock's text (pdftotext): page numbers corrected for the
+  post office move (p. 113, not 120), the explosion summary (p. 240) and Lorraine (pp. 176-179).
+  The set note's claim that the Eggette Plant "pressed coal dust into fuel" had no source and
+  came out (set file and box 3). The C&O's purchase of the R&A is dated 1889 from Virginia
+  Places, not 1890 (history file, set note, page).
+- Wording pass for the house rules: no "by hand"; software given mechanical verbs ("code fits",
+  "code compares", "Claude wrote the first draft"); "How we know" renamed "How this is known".
+- Rendering: the static page `out/p/henrico-coal.html` screenshotted at 1200 px. Round 1 of the
+  places table had ten columns and clipped; round 2 five; round 3 four (the page's table box
+  scrolls sideways, as on the other story pages). Screens in `2026-12-06-09-first-draft/`.
+- Not done: the fact check (next stage), Gilmer and Redd placement, the section figure (form 3)
+  and the workings plate (form 2) from the outline; Wilkes's figures stay out (state copyright).

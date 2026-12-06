@@ -98,14 +98,14 @@ features = [
      'note': 'A loaded train bound for Lorraine on the bank past the Raintree pond. No record opened describes '
              "the Henrico Railroad's engines or cars: the train is illustrative.",
      'sources': [GARLOCK, HC4]},
-    {'id': 'lorraine-co-train', 'name': 'A C&O train at Lorraine', 'kind': 'rail', 'from': 1890, 'to': 1922,
+    {'id': 'lorraine-co-train', 'name': 'A C&O train at Lorraine', 'kind': 'rail', 'from': 1889, 'to': 1922,
      'width': 3.0, 'line': r7([(-77.611, 37.565866), (-77.613602, 37.565877), (-77.615469, 37.566014), (-77.617188, 37.566337), (-77.618969, 37.567122), (-77.620558, 37.568101), (-77.622289, 37.568834), (-77.624489, 37.569258), (-77.62899, 37.569288)]),  # on the OSM line (way 169734074), east end first: the engine leads toward Richmond
      'train': {'cars': 10, 'at': 620, 'power': 'steam', 'kind': 'freight'},
-     'note': 'The Richmond and Alleghany laid its line on the canal towpath in 1880; the C&O took it over in '
-             '1890. Lorraine Station stood at the foot of today’s South Gaskins Road and was still in the '
+     'note': 'The Richmond and Alleghany laid its line on the canal towpath in 1880; the C&O bought the R&A in '
+             '1889 (virginiaplaces.org). Lorraine Station stood at the foot of today’s South Gaskins Road and was still in the '
              'Official Guide of June 1918; the west leg of the wye was taken up in January 1922 (Garlock). '
              'The train and its place on the line are illustrative.',
-     'sources': [GARLOCK]},
+     'sources': [GARLOCK, 'https://www.virginiaplaces.org/rail/richmondalleghany.html']},
 ]
 
 # --- What the Brymer map of 1896 draws at the works: buildings and shafts, as fitted (about +/-40-120 m). ---
